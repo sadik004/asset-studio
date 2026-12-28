@@ -19,13 +19,13 @@ __pycache__/
 *.key
 
 # Large scraped datasets, thumbnails, quarantine & temporary artifacts
-components/
-monolith-web/
-atelier-forma/
-picked_components/
-qa_videos/
-quarantine/
-patches/
+/components/
+/monolith-web/
+/atelier-forma/
+/picked_components/
+/qa_videos/
+/quarantine/
+/patches/
 gemini_bridge/.gemini_replies/
 web/public/thumbs/
 web/public/colab_queue*.json*
