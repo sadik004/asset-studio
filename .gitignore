@@ -1,0 +1,38 @@
+# Dependencies & build caches
+node_modules/
+web/node_modules/
+web/.next/
+__pycache__/
+*.py[cod]
+*.bak
+*.r*.bak
+*.log
+*.db
+*.mp4
+*.zip
+*.gz
+
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+
+# Large scraped datasets, thumbnails, quarantine & temporary artifacts
+components/
+monolith-web/
+atelier-forma/
+picked_components/
+qa_videos/
+quarantine/
+patches/
+gemini_bridge/.gemini_replies/
+web/public/thumbs/
+web/public/colab_queue*.json*
+web/src/data/catalog.json
+verified/*.csv
+verified/*.csv.*
+verified/*.jsonl
+discovery/*.csv
+discovery/repos_allowed.json
+discovery/repos_all_meta.json

@@ -1,0 +1,545 @@
+{
+  "round": 15,
+  "strict_threshold": 9.0,
+  "total_candidates_evaluated": 500,
+  "visual_inspected_png_count": 76,
+  "accepted_9plus_count": 26,
+  "rejected_below_9_count": 474,
+  "unique_repos": 15,
+  "category_breakdown": {
+    "dashboard": 4,
+    "bento": 2,
+    "motion": 10,
+    "3d": 4,
+    "hero": 3,
+    "pricing": 1,
+    "shader": 2
+  },
+  "category_gaps": [
+    "navbar (0/5 met >= 9.0 gate)"
+  ],
+  "winners": [
+    {
+      "id": "anelkabag__bag-ui__dashboard-llm__2c4f4be198",
+      "name": "dashboard-llm",
+      "cat": "dashboard",
+      "repo": "anelkabag/bag-ui",
+      "stars": 584,
+      "jury_score": 9.6,
+      "panel": "B",
+      "jury_notes": "Flagship dark LLM pipeline observability dashboard uniting crisp sparkline KPI cards (124k prompts, 850ms latency, $452.10 cost, 2.4k blocked), a live API Gateway-to-model node flow (GPT-4o / Claude 3.5 Sonnet), and a right-hand Active Pipeline Architecture inspector."
+    },
+    {
+      "id": "WatermelonCorp__watermellon-registry__bento-9__00171a5d29",
+      "name": "bento-9",
+      "cat": "bento",
+      "repo": "WatermelonCorp/watermellon-registry",
+      "stars": 108,
+      "jury_score": 9.5,
+      "panel": "B",
+      "jury_notes": "Standout 6-card incident-monitoring bento grid showcasing bespoke dark mini-UI vignettes—SSL certificate check, Slack/AWS/Vercel integration cluster, live backup pill stack, and chronological incident log—framed in crisp low-contrast borders."
+    },
+    {
+      "id": "anelkabag__bag-ui__dashboard-docs__53a306601a",
+      "name": "dashboard-docs",
+      "cat": "dashboard",
+      "repo": "anelkabag/bag-ui",
+      "stars": 584,
+      "jury_score": 9.5,
+      "panel": "B",
+      "jury_notes": "Highly polished three-pane dark documentation workspace with KPI counter tiles, color-coded project rail, connected-source cards, and a clean right-hand Sprint Archives file details drawer with zero clipping or visual clutter."
+    },
+    {
+      "id": "easiblu__motion-brew-components__prism-carousel__3ddd79fdfc",
+      "name": "prism-carousel",
+      "cat": "motion",
+      "repo": "easiblu/motion-brew-components",
+      "stars": 27,
+      "jury_score": 9.5,
+      "panel": "A",
+      "jury_notes": "Flagship dark frosted-glass metric cards (99.98% Uptime, 728 Health score, 6.4% Conversion) backed by luminous prismatic color blooms, depth-blurred flanking cards, and crisp pagination dots."
+    },
+    {
+      "id": "pptt3300__ui-fx-kit__HeroScene__bcd12cadbc",
+      "name": "HeroScene",
+      "cat": "3d",
+      "repo": "pptt3300/ui-fx-kit",
+      "stars": 49,
+      "jury_score": 9.4,
+      "panel": "B",
+      "jury_notes": "Bold volumetric indigo-violet wireframe geodesic sphere hero framed against a subtle deep-space starfield, anchoring crisp high-contrast display typography ('Playground') with commanding spatial presence."
+    },
+    {
+      "id": "anelkabag__bag-ui__dashboard-analytic__18edf84dfe",
+      "name": "dashboard-analytic",
+      "cat": "dashboard",
+      "repo": "anelkabag/bag-ui",
+      "stars": 584,
+      "jury_score": 9.4,
+      "panel": "B",
+      "jury_notes": "Dense, well-balanced SaaS analytics shell pairing four clean KPI summary cards with a purple multi-point Revenue Flow area chart (annotated callout tooltip), Lead Sources donut ring, and crisp dark navigation chrome."
+    },
+    {
+      "id": "iurvish__uselayouts__polaroid-drag__6d6ba60b1e",
+      "name": "polaroid-drag",
+      "cat": "motion",
+      "repo": "iurvish/uselayouts",
+      "stars": 731,
+      "jury_score": 9.4,
+      "panel": "A",
+      "jury_notes": "Tactile tilted polaroid stack on a crisp gallery-white canvas with realistic soft drop shadows, balanced photography, and charming captions that immediately communicate draggable physics."
+    },
+    {
+      "id": "Rkj0123__motion-ui-skill__story-card__60431078bf",
+      "name": "story-card",
+      "cat": "motion",
+      "repo": "Rkj0123/motion-ui-skill",
+      "stars": 9,
+      "jury_score": 9.4,
+      "panel": "B",
+      "jury_notes": "Editorial expandable story accordion ('Annual letter 2025') combining moody architectural studio photography inside crisp rounded masks, tactile prev/next pagination controls, and sleek vertical collapsed sibling slots."
+    },
+    {
+      "id": "wppilot-labs__lerpaui__ThreeDProductWebGL__741e05e9a4",
+      "name": "ThreeDProductWebGL",
+      "cat": "3d",
+      "repo": "wppilot-labs/lerpaui",
+      "stars": 5,
+      "jury_score": 9.3,
+      "panel": "B",
+      "jury_notes": "Interactive hologram hardware showcase ('AURA Nebula 3D') pairing a translucent cyan-violet wireframe watch dial, spotlight coordinate HUD, rotation sector readout, and kinetic momentum/wireframe toggle switches."
+    },
+    {
+      "id": "zeus-12__uxie__bento-grid__ae6d65aced",
+      "name": "bento-grid",
+      "cat": "bento",
+      "repo": "zeus-12/uxie",
+      "stars": 197,
+      "jury_score": 9.3,
+      "panel": "B",
+      "jury_notes": "Crisp dark-mode AI learning bento grid featuring distinct interactive feature vignettes—highlighted PDF Q&A snippet, Notion-like AI completing editor, bionic RSVP reading mode selector, and quiz prompt—with disciplined typographic hierarchy."
+    },
+    {
+      "id": "WatermelonCorp__watermellon-registry__hero-4__8be50b7f1c",
+      "name": "hero-4",
+      "cat": "hero",
+      "repo": "WatermelonCorp/watermellon-registry",
+      "stars": 108,
+      "jury_score": 9.3,
+      "panel": "A",
+      "jury_notes": "Rich grainy indigo-violet shader backdrop with a frosted Luminary top navbar, striking 'Where Creativity Meets Brilliance' serif/italic orange accent hierarchy, and balanced dual CTAs."
+    },
+    {
+      "id": "wppilot-labs__lerpaui__InteractiveEngravingField__c4bece51af",
+      "name": "InteractiveEngravingField",
+      "cat": "motion",
+      "repo": "wppilot-labs/lerpaui",
+      "stars": 5,
+      "jury_score": 9.3,
+      "panel": "B",
+      "jury_notes": "Tactile live leather-bag foil engraving customizer rendering metallic gold 'EXPLORE' typography onto a clean studio product card alongside crisp Gold/Silver/Blind Deboss finishing pills and Serif/Sans/Script toggles."
+    },
+    {
+      "id": "eduardocornelsen__cv-educornelsen__AboutTorus__016cb3df46",
+      "name": "AboutTorus",
+      "cat": "3d",
+      "repo": "eduardocornelsen/cv-educornelsen",
+      "stars": 8,
+      "jury_score": 9.2,
+      "panel": "B",
+      "jury_notes": "Refined emerald-wireframe 3D torus centered on pure obsidian void with dual specular neon-green rim glows and restrained drifting particle depth."
+    },
+    {
+      "id": "eduardocornelsen__cv-educornelsen__TorusField__ba0286a12f",
+      "name": "TorusField",
+      "cat": "3d",
+      "repo": "eduardocornelsen/cv-educornelsen",
+      "stars": 8,
+      "jury_score": 9.2,
+      "panel": "B",
+      "jury_notes": "Atmospheric low-poly faceted cyan-emerald wireframe torus tilted cleanly in a subtle starfield void, demonstrating sculptural geometry and zero UI clutter."
+    },
+    {
+      "id": "anelkabag__bag-ui__dashboard-wallet__c535ac26ab",
+      "name": "dashboard-wallet",
+      "cat": "dashboard",
+      "repo": "anelkabag/bag-ui",
+      "stars": 584,
+      "jury_score": 9.2,
+      "panel": "B",
+      "jury_notes": "Sleek multi-currency fintech wallet dashboard combining USD/EUR/BDT/GBP balance cards, a sharp dark bar chart with an illuminated cobalt August peak ($38,200.00), and well-proportioned KPI summary tiles (minor tooltip proximity near filter pill)."
+    },
+    {
+      "id": "Aldhanekaa__ShadcnVaults__banking-3__8cd98c37aa",
+      "name": "banking-3",
+      "cat": "motion",
+      "repo": "Aldhanekaa/ShadcnVaults",
+      "stars": 82,
+      "jury_score": 9.2,
+      "panel": "A",
+      "jury_notes": "Ultra-sharp dark fintech transaction ledger with subtle amber/violet ambient glow, scannable Fee Breakdown columns, clean Failed/Completed/Pending status pills, and search/filter controls."
+    },
+    {
+      "id": "WatermelonCorp__watermellon-registry__hero-3__5685c3dd9e",
+      "name": "hero-3",
+      "cat": "hero",
+      "repo": "WatermelonCorp/watermellon-registry",
+      "stars": 108,
+      "jury_score": 9.1,
+      "panel": "A",
+      "jury_notes": "Cinematic orbital Earth horizon with night-side city lights, refined editorial headline ('Unleashing Potential Across The Cosmos.'), and clean dark top navigation; minor readability dip on the secondary button over bright lights keeps it just under 9.2."
+    },
+    {
+      "id": "pptt3300__ui-fx-kit__SpotlightCards__656eeda76a",
+      "name": "SpotlightCards",
+      "cat": "motion",
+      "repo": "pptt3300/ui-fx-kit",
+      "stars": 49,
+      "jury_score": 9.1,
+      "panel": "A",
+      "jury_notes": "Clean dark 3x2 feature bento grid with vibrant rounded icon badges, visible cursor-reactive radial spotlight illumination across the top cards, and disciplined typographic rhythm."
+    },
+    {
+      "id": "wppilot-labs__lerpaui__TeamDepartmentSwapper__f218b78013",
+      "name": "TeamDepartmentSwapper",
+      "cat": "motion",
+      "repo": "wppilot-labs/lerpaui",
+      "stars": 5,
+      "jury_score": 9.1,
+      "panel": "B",
+      "jury_notes": "Clean department-filterable 3x2 dark team roster grid ('Meet the Creative Squad') with crisp pill filter bar, high-contrast monochrome portrait avatars, role badges, and balanced card density."
+    },
+    {
+      "id": "wppilot-labs__lerpaui__PodiumPricingComparison__fbd23fa2b4",
+      "name": "PodiumPricingComparison",
+      "cat": "pricing",
+      "repo": "wppilot-labs/lerpaui",
+      "stars": 5,
+      "jury_score": 9.1,
+      "panel": "B",
+      "jury_notes": "Elevated 3-tier dark podium pricing table ($19/$49/$149) with a glowing cobalt-bordered Recommended Pro tier, crisp Monthly/Yearly -20% pill switch, and clean surface separation across Starter, Pro, and Enterprise cards."
+    },
+    {
+      "id": "bhaiG-de__jev-design-test__retro-grid__c39342b5d8",
+      "name": "retro-grid",
+      "cat": "shader",
+      "repo": "bhaiG-de/jev-design-test",
+      "stars": 36,
+      "jury_score": 9.1,
+      "panel": "B",
+      "jury_notes": "Razor-sharp receding perspective wireframe horizon grid dissolving smoothly into deep obsidian darkness with clean anti-aliasing and disciplined minimal framing."
+    },
+    {
+      "id": "anubhavxdev__Event-management-system-main__gradient-hero__5554c6cf80",
+      "name": "gradient-hero",
+      "cat": "hero",
+      "repo": "anubhavxdev/Event-management-system-main",
+      "stars": 73,
+      "jury_score": 9.0,
+      "panel": "A",
+      "jury_notes": "Disciplined dark SaaS hero with atmospheric violet bloom, crisp 'Run Events Smarter' headline hierarchy, clean integrated search pill, and tasteful browser-frame preview anchor below."
+    },
+    {
+      "id": "anubhavxdev__Event-management-system-main__feature-2__f7a0236492",
+      "name": "feature-2",
+      "cat": "motion",
+      "repo": "anubhavxdev/Event-management-system-main",
+      "stars": 73,
+      "jury_score": 9.0,
+      "panel": "A",
+      "jury_notes": "Well-proportioned dark 3-step showcase pairing crisp glowing active-step iconography on the left with a warm editorial wireframe-sketching photo on the right."
+    },
+    {
+      "id": "rajputomsingh__NextStep.io__footer__fc1bac46c1",
+      "name": "footer",
+      "cat": "motion",
+      "repo": "rajputomsingh/NextStep.io",
+      "stars": 20,
+      "jury_score": 9.0,
+      "panel": "A",
+      "jury_notes": "Sleek rounded dark glass footer panel framed by a subtle aurora rim gradient, balanced 4-column link grid, live status badge ('v2.1.0 Live'), and refined spacing."
+    },
+    {
+      "id": "moumen-soliman__uitripled__notion-blog-page-baseui__1d5a8fd9a9",
+      "name": "notion-blog-page-baseui",
+      "cat": "motion",
+      "repo": "moumen-soliman/uitripled",
+      "stars": 1387,
+      "jury_score": 9.0,
+      "panel": "A",
+      "jury_notes": "Polished dark Notion-style editorial header with a smooth monochrome-to-slate cover banner fade, clean pill badge ('Mindful Publishing Playbook'), and crisp long-form reading hierarchy."
+    },
+    {
+      "id": "devclub-nstru__component_library__ai-orb__054e843a4d",
+      "name": "ai-orb",
+      "cat": "shader",
+      "repo": "devclub-nstru/component_library",
+      "stars": 17,
+      "jury_score": 9.0,
+      "panel": "B",
+      "jury_notes": "Luminous violet-indigo radial shader orb with smooth atmospheric bloom and centered 'Generating' status label floating cleanly over an uncluttered obsidian backdrop."
+    }
+  ],
+  "items": [
+    {
+      "id": "anelkabag__bag-ui__dashboard-llm__2c4f4be198",
+      "name": "dashboard-llm",
+      "cat": "dashboard",
+      "repo": "anelkabag/bag-ui",
+      "stars": 584,
+      "jury_score": 9.6,
+      "panel": "B",
+      "jury_notes": "Flagship dark LLM pipeline observability dashboard uniting crisp sparkline KPI cards (124k prompts, 850ms latency, $452.10 cost, 2.4k blocked), a live API Gateway-to-model node flow (GPT-4o / Claude 3.5 Sonnet), and a right-hand Active Pipeline Architecture inspector."
+    },
+    {
+      "id": "WatermelonCorp__watermellon-registry__bento-9__00171a5d29",
+      "name": "bento-9",
+      "cat": "bento",
+      "repo": "WatermelonCorp/watermellon-registry",
+      "stars": 108,
+      "jury_score": 9.5,
+      "panel": "B",
+      "jury_notes": "Standout 6-card incident-monitoring bento grid showcasing bespoke dark mini-UI vignettes—SSL certificate check, Slack/AWS/Vercel integration cluster, live backup pill stack, and chronological incident log—framed in crisp low-contrast borders."
+    },
+    {
+      "id": "easiblu__motion-brew-components__prism-carousel__3ddd79fdfc",
+      "name": "prism-carousel",
+      "cat": "motion",
+      "repo": "easiblu/motion-brew-components",
+      "stars": 27,
+      "jury_score": 9.5,
+      "panel": "A",
+      "jury_notes": "Flagship dark frosted-glass metric cards (99.98% Uptime, 728 Health score, 6.4% Conversion) backed by luminous prismatic color blooms, depth-blurred flanking cards, and crisp pagination dots."
+    },
+    {
+      "id": "pptt3300__ui-fx-kit__HeroScene__bcd12cadbc",
+      "name": "HeroScene",
+      "cat": "3d",
+      "repo": "pptt3300/ui-fx-kit",
+      "stars": 49,
+      "jury_score": 9.4,
+      "panel": "B",
+      "jury_notes": "Bold volumetric indigo-violet wireframe geodesic sphere hero framed against a subtle deep-space starfield, anchoring crisp high-contrast display typography ('Playground') with commanding spatial presence."
+    },
+    {
+      "id": "iurvish__uselayouts__polaroid-drag__6d6ba60b1e",
+      "name": "polaroid-drag",
+      "cat": "motion",
+      "repo": "iurvish/uselayouts",
+      "stars": 731,
+      "jury_score": 9.4,
+      "panel": "A",
+      "jury_notes": "Tactile tilted polaroid stack on a crisp gallery-white canvas with realistic soft drop shadows, balanced photography, and charming captions that immediately communicate draggable physics."
+    },
+    {
+      "id": "Rkj0123__motion-ui-skill__story-card__60431078bf",
+      "name": "story-card",
+      "cat": "motion",
+      "repo": "Rkj0123/motion-ui-skill",
+      "stars": 9,
+      "jury_score": 9.4,
+      "panel": "B",
+      "jury_notes": "Editorial expandable story accordion ('Annual letter 2025') combining moody architectural studio photography inside crisp rounded masks, tactile prev/next pagination controls, and sleek vertical collapsed sibling slots."
+    },
+    {
+      "id": "wppilot-labs__lerpaui__ThreeDProductWebGL__741e05e9a4",
+      "name": "ThreeDProductWebGL",
+      "cat": "3d",
+      "repo": "wppilot-labs/lerpaui",
+      "stars": 5,
+      "jury_score": 9.3,
+      "panel": "B",
+      "jury_notes": "Interactive hologram hardware showcase ('AURA Nebula 3D') pairing a translucent cyan-violet wireframe watch dial, spotlight coordinate HUD, rotation sector readout, and kinetic momentum/wireframe toggle switches."
+    },
+    {
+      "id": "zeus-12__uxie__bento-grid__ae6d65aced",
+      "name": "bento-grid",
+      "cat": "bento",
+      "repo": "zeus-12/uxie",
+      "stars": 197,
+      "jury_score": 9.3,
+      "panel": "B",
+      "jury_notes": "Crisp dark-mode AI learning bento grid featuring distinct interactive feature vignettes—highlighted PDF Q&A snippet, Notion-like AI completing editor, bionic RSVP reading mode selector, and quiz prompt—with disciplined typographic hierarchy."
+    },
+    {
+      "id": "eduardocornelsen__cv-educornelsen__AboutTorus__016cb3df46",
+      "name": "AboutTorus",
+      "cat": "3d",
+      "repo": "eduardocornelsen/cv-educornelsen",
+      "stars": 8,
+      "jury_score": 9.2,
+      "panel": "B",
+      "jury_notes": "Refined emerald-wireframe 3D torus centered on pure obsidian void with dual specular neon-green rim glows and restrained drifting particle depth."
+    },
+    {
+      "id": "Aldhanekaa__ShadcnVaults__banking-3__8cd98c37aa",
+      "name": "banking-3",
+      "cat": "motion",
+      "repo": "Aldhanekaa/ShadcnVaults",
+      "stars": 82,
+      "jury_score": 9.2,
+      "panel": "A",
+      "jury_notes": "Ultra-sharp dark fintech transaction ledger with subtle amber/violet ambient glow, scannable Fee Breakdown columns, clean Failed/Completed/Pending status pills, and search/filter controls."
+    },
+    {
+      "id": "bhaiG-de__jev-design-test__retro-grid__c39342b5d8",
+      "name": "retro-grid",
+      "cat": "shader",
+      "repo": "bhaiG-de/jev-design-test",
+      "stars": 36,
+      "jury_score": 9.1,
+      "panel": "B",
+      "jury_notes": "Razor-sharp receding perspective wireframe horizon grid dissolving smoothly into deep obsidian darkness with clean anti-aliasing and disciplined minimal framing."
+    },
+    {
+      "id": "anubhavxdev__Event-management-system-main__gradient-hero__5554c6cf80",
+      "name": "gradient-hero",
+      "cat": "hero",
+      "repo": "anubhavxdev/Event-management-system-main",
+      "stars": 73,
+      "jury_score": 9.0,
+      "panel": "A",
+      "jury_notes": "Disciplined dark SaaS hero with atmospheric violet bloom, crisp 'Run Events Smarter' headline hierarchy, clean integrated search pill, and tasteful browser-frame preview anchor below."
+    },
+    {
+      "id": "rajputomsingh__NextStep.io__footer__fc1bac46c1",
+      "name": "footer",
+      "cat": "motion",
+      "repo": "rajputomsingh/NextStep.io",
+      "stars": 20,
+      "jury_score": 9.0,
+      "panel": "A",
+      "jury_notes": "Sleek rounded dark glass footer panel framed by a subtle aurora rim gradient, balanced 4-column link grid, live status badge ('v2.1.0 Live'), and refined spacing."
+    },
+    {
+      "id": "moumen-soliman__uitripled__notion-blog-page-baseui__1d5a8fd9a9",
+      "name": "notion-blog-page-baseui",
+      "cat": "motion",
+      "repo": "moumen-soliman/uitripled",
+      "stars": 1387,
+      "jury_score": 9.0,
+      "panel": "A",
+      "jury_notes": "Polished dark Notion-style editorial header with a smooth monochrome-to-slate cover banner fade, clean pill badge ('Mindful Publishing Playbook'), and crisp long-form reading hierarchy."
+    },
+    {
+      "id": "devclub-nstru__component_library__ai-orb__054e843a4d",
+      "name": "ai-orb",
+      "cat": "shader",
+      "repo": "devclub-nstru/component_library",
+      "stars": 17,
+      "jury_score": 9.0,
+      "panel": "B",
+      "jury_notes": "Luminous violet-indigo radial shader orb with smooth atmospheric bloom and centered 'Generating' status label floating cleanly over an uncluttered obsidian backdrop."
+    },
+    {
+      "id": "anelkabag__bag-ui__dashboard-docs__53a306601a",
+      "name": "dashboard-docs",
+      "cat": "dashboard",
+      "repo": "anelkabag/bag-ui",
+      "stars": 584,
+      "jury_score": 9.5,
+      "panel": "B",
+      "jury_notes": "Highly polished three-pane dark documentation workspace with KPI counter tiles, color-coded project rail, connected-source cards, and a clean right-hand Sprint Archives file details drawer with zero clipping or visual clutter."
+    },
+    {
+      "id": "anelkabag__bag-ui__dashboard-analytic__18edf84dfe",
+      "name": "dashboard-analytic",
+      "cat": "dashboard",
+      "repo": "anelkabag/bag-ui",
+      "stars": 584,
+      "jury_score": 9.4,
+      "panel": "B",
+      "jury_notes": "Dense, well-balanced SaaS analytics shell pairing four clean KPI summary cards with a purple multi-point Revenue Flow area chart (annotated callout tooltip), Lead Sources donut ring, and crisp dark navigation chrome."
+    },
+    {
+      "id": "WatermelonCorp__watermellon-registry__hero-4__8be50b7f1c",
+      "name": "hero-4",
+      "cat": "hero",
+      "repo": "WatermelonCorp/watermellon-registry",
+      "stars": 108,
+      "jury_score": 9.3,
+      "panel": "A",
+      "jury_notes": "Rich grainy indigo-violet shader backdrop with a frosted Luminary top navbar, striking 'Where Creativity Meets Brilliance' serif/italic orange accent hierarchy, and balanced dual CTAs."
+    },
+    {
+      "id": "wppilot-labs__lerpaui__InteractiveEngravingField__c4bece51af",
+      "name": "InteractiveEngravingField",
+      "cat": "motion",
+      "repo": "wppilot-labs/lerpaui",
+      "stars": 5,
+      "jury_score": 9.3,
+      "panel": "B",
+      "jury_notes": "Tactile live leather-bag foil engraving customizer rendering metallic gold 'EXPLORE' typography onto a clean studio product card alongside crisp Gold/Silver/Blind Deboss finishing pills and Serif/Sans/Script toggles."
+    },
+    {
+      "id": "eduardocornelsen__cv-educornelsen__TorusField__ba0286a12f",
+      "name": "TorusField",
+      "cat": "3d",
+      "repo": "eduardocornelsen/cv-educornelsen",
+      "stars": 8,
+      "jury_score": 9.2,
+      "panel": "B",
+      "jury_notes": "Atmospheric low-poly faceted cyan-emerald wireframe torus tilted cleanly in a subtle starfield void, demonstrating sculptural geometry and zero UI clutter."
+    },
+    {
+      "id": "anelkabag__bag-ui__dashboard-wallet__c535ac26ab",
+      "name": "dashboard-wallet",
+      "cat": "dashboard",
+      "repo": "anelkabag/bag-ui",
+      "stars": 584,
+      "jury_score": 9.2,
+      "panel": "B",
+      "jury_notes": "Sleek multi-currency fintech wallet dashboard combining USD/EUR/BDT/GBP balance cards, a sharp dark bar chart with an illuminated cobalt August peak ($38,200.00), and well-proportioned KPI summary tiles (minor tooltip proximity near filter pill)."
+    },
+    {
+      "id": "WatermelonCorp__watermellon-registry__hero-3__5685c3dd9e",
+      "name": "hero-3",
+      "cat": "hero",
+      "repo": "WatermelonCorp/watermellon-registry",
+      "stars": 108,
+      "jury_score": 9.1,
+      "panel": "A",
+      "jury_notes": "Cinematic orbital Earth horizon with night-side city lights, refined editorial headline ('Unleashing Potential Across The Cosmos.'), and clean dark top navigation; minor readability dip on the secondary button over bright lights keeps it just under 9.2."
+    },
+    {
+      "id": "pptt3300__ui-fx-kit__SpotlightCards__656eeda76a",
+      "name": "SpotlightCards",
+      "cat": "motion",
+      "repo": "pptt3300/ui-fx-kit",
+      "stars": 49,
+      "jury_score": 9.1,
+      "panel": "A",
+      "jury_notes": "Clean dark 3x2 feature bento grid with vibrant rounded icon badges, visible cursor-reactive radial spotlight illumination across the top cards, and disciplined typographic rhythm."
+    },
+    {
+      "id": "wppilot-labs__lerpaui__TeamDepartmentSwapper__f218b78013",
+      "name": "TeamDepartmentSwapper",
+      "cat": "motion",
+      "repo": "wppilot-labs/lerpaui",
+      "stars": 5,
+      "jury_score": 9.1,
+      "panel": "B",
+      "jury_notes": "Clean department-filterable 3x2 dark team roster grid ('Meet the Creative Squad') with crisp pill filter bar, high-contrast monochrome portrait avatars, role badges, and balanced card density."
+    },
+    {
+      "id": "wppilot-labs__lerpaui__PodiumPricingComparison__fbd23fa2b4",
+      "name": "PodiumPricingComparison",
+      "cat": "pricing",
+      "repo": "wppilot-labs/lerpaui",
+      "stars": 5,
+      "jury_score": 9.1,
+      "panel": "B",
+      "jury_notes": "Elevated 3-tier dark podium pricing table ($19/$49/$149) with a glowing cobalt-bordered Recommended Pro tier, crisp Monthly/Yearly -20% pill switch, and clean surface separation across Starter, Pro, and Enterprise cards."
+    },
+    {
+      "id": "anubhavxdev__Event-management-system-main__feature-2__f7a0236492",
+      "name": "feature-2",
+      "cat": "motion",
+      "repo": "anubhavxdev/Event-management-system-main",
+      "stars": 73,
+      "jury_score": 9.0,
+      "panel": "A",
+      "jury_notes": "Well-proportioned dark 3-step showcase pairing crisp glowing active-step iconography on the left with a warm editorial wireframe-sketching photo on the right."
+    }
+  ]
+}

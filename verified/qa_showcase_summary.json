@@ -1,0 +1,32 @@
+{
+  "total_tested": 90976,
+  "status_counts": {
+    "pass": 54529,
+    "error": 22308,
+    "empty_render": 3445,
+    "compile_error": 8975,
+    "no_component": 902,
+    "timeout": 817
+  },
+  "visual_pass_count": 42065,
+  "visual_pass_by_tier": {
+    "std": 35448,
+    "plus": 5779,
+    "pro": 838
+  },
+  "visual_pass_top_categories": {
+    "block": 20855,
+    "primitive": 4509,
+    "form": 4008,
+    "motion": 2687,
+    "dashboard": 2519,
+    "modal": 2078,
+    "hero": 1544,
+    "table": 1392,
+    "navbar": 1165,
+    "3d": 678,
+    "pricing": 418,
+    "shader": 122,
+    "bento": 90
+  }
+}
