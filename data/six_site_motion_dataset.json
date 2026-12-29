@@ -1,0 +1,5547 @@
+{
+  "mode": "no_local_vlm_public_zero_login_telemetry",
+  "elapsed_sec": 278.7,
+  "total_attempted": 96,
+  "total_http_200": 93,
+  "site_summary": {
+    "aceternity_ui": {
+      "pages_ok": 16,
+      "mean_entrance_delta": 27.251,
+      "mean_hover_delta": 3.927,
+      "canvas_pages": 2,
+      "transform3d_pages": 0,
+      "top_bgs": [
+        [
+          "rgb(255, 255, 255)",
+          16
+        ]
+      ],
+      "top_fonts": [
+        [
+          "__Local_x2wexs",
+          16
+        ],
+        [
+          "ui-monospace",
+          16
+        ]
+      ]
+    },
+    "cult_ui": {
+      "pages_ok": 15,
+      "mean_entrance_delta": 1.205,
+      "mean_hover_delta": 0.942,
+      "canvas_pages": 2,
+      "transform3d_pages": 0,
+      "top_bgs": [
+        [
+          "lab(100 0 0)",
+          15
+        ]
+      ],
+      "top_fonts": [
+        [
+          "ui-sans-serif",
+          15
+        ],
+        [
+          "GeistSans",
+          15
+        ],
+        [
+          "GeistPixelSquare",
+          15
+        ],
+        [
+          "GeistMono",
+          15
+        ]
+      ]
+    },
+    "magic_ui": {
+      "pages_ok": 16,
+      "mean_entrance_delta": 2.493,
+      "mean_hover_delta": 0.385,
+      "canvas_pages": 4,
+      "transform3d_pages": 0,
+      "top_bgs": [
+        [
+          "lab(100 0 0)",
+          16
+        ]
+      ],
+      "top_fonts": [
+        [
+          "Geist",
+          16
+        ],
+        [
+          "Geist Mono",
+          16
+        ]
+      ]
+    },
+    "motion_primitives": {
+      "pages_ok": 16,
+      "mean_entrance_delta": 0.015,
+      "mean_hover_delta": 0.023,
+      "canvas_pages": 0,
+      "transform3d_pages": 1,
+      "top_bgs": [
+        [
+          "rgb(255, 255, 255)",
+          16
+        ]
+      ],
+      "top_fonts": [
+        [
+          "ui-sans-serif",
+          16
+        ],
+        [
+          "Inter",
+          16
+        ],
+        [
+          "__GeistMono_c1e5c9",
+          15
+        ],
+        [
+          "GeistMono",
+          10
+        ]
+      ]
+    },
+    "reactbits": {
+      "pages_ok": 15,
+      "mean_entrance_delta": 5.957,
+      "mean_hover_delta": 8.845,
+      "canvas_pages": 15,
+      "transform3d_pages": 0,
+      "top_bgs": [
+        [
+          "rgb(11, 11, 12)",
+          15
+        ]
+      ],
+      "top_fonts": [
+        [
+          "Inter",
+          15
+        ],
+        [
+          "Geist",
+          15
+        ],
+        [
+          "SFMono-Regular",
+          15
+        ]
+      ]
+    },
+    "reactbits_pro_public": {
+      "pages_ok": 15,
+      "mean_entrance_delta": 5.447,
+      "mean_hover_delta": 1.276,
+      "canvas_pages": 0,
+      "transform3d_pages": 15,
+      "top_bgs": [
+        [
+          "rgb(10, 10, 10)",
+          15
+        ]
+      ],
+      "top_fonts": [
+        [
+          "ui-sans-serif",
+          15
+        ],
+        [
+          "JetBrains Mono",
+          3
+        ]
+      ]
+    }
+  },
+  "global_top_transitions": [
+    [
+      "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+      78
+    ],
+    [
+      "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+      44
+    ],
+    [
+      "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      35
+    ],
+    [
+      "0.2s linear",
+      31
+    ],
+    [
+      "0.15s cubic-bezier(0, 0, 0.2, 1)",
+      30
+    ],
+    [
+      "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+      17
+    ],
+    [
+      "0.3s cubic-bezier(0, 0, 0.2, 1)",
+      16
+    ],
+    [
+      "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+      15
+    ],
+    [
+      "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+      15
+    ],
+    [
+      "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+      15
+    ],
+    [
+      "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+      15
+    ],
+    [
+      "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+      15
+    ],
+    [
+      "0.25s, 0.25s ease, ease",
+      15
+    ],
+    [
+      "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+      15
+    ],
+    [
+      "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+      15
+    ],
+    [
+      "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+      15
+    ],
+    [
+      "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+      15
+    ],
+    [
+      "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+      15
+    ],
+    [
+      "0.2s cubic-bezier(0, 0, 0.2, 1)",
+      15
+    ],
+    [
+      "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+      15
+    ]
+  ],
+  "global_top_animations": [
+    [
+      "ping (1s cubic-bezier(0, 0, 0.2, 1))",
+      16
+    ],
+    [
+      "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))",
+      15
+    ],
+    [
+      "sale-flow (6s linear)",
+      15
+    ],
+    [
+      "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))",
+      15
+    ],
+    [
+      "docs-route-fade (0.24s ease-out)",
+      14
+    ],
+    [
+      "content-fade (0.25s ease-out)",
+      10
+    ],
+    [
+      "pulse (2s cubic-bezier(0.4, 0, 0.6, 1))",
+      1
+    ]
+  ],
+  "global_top_fonts": [
+    [
+      "ui-sans-serif",
+      46
+    ],
+    [
+      "Inter",
+      31
+    ],
+    [
+      "Geist",
+      31
+    ],
+    [
+      "GeistMono",
+      25
+    ],
+    [
+      "__Local_x2wexs",
+      16
+    ],
+    [
+      "ui-monospace",
+      16
+    ],
+    [
+      "Geist Mono",
+      16
+    ],
+    [
+      "SFMono-Regular",
+      15
+    ],
+    [
+      "__GeistMono_c1e5c9",
+      15
+    ],
+    [
+      "GeistSans",
+      15
+    ],
+    [
+      "GeistPixelSquare",
+      15
+    ],
+    [
+      "JetBrains Mono",
+      3
+    ]
+  ],
+  "global_top_radii": [
+    [
+      "10px",
+      62
+    ],
+    [
+      "8px",
+      48
+    ],
+    [
+      "4px",
+      48
+    ],
+    [
+      "5px",
+      46
+    ],
+    [
+      "3.35544e+07px",
+      36
+    ],
+    [
+      "12px",
+      33
+    ],
+    [
+      "7.6px",
+      32
+    ],
+    [
+      "9.6px",
+      32
+    ],
+    [
+      "7px",
+      31
+    ],
+    [
+      "9px",
+      16
+    ],
+    [
+      "5.6px",
+      16
+    ],
+    [
+      "11px",
+      15
+    ]
+  ],
+  "global_top_blurs": [
+    [
+      "blur(12px)",
+      17
+    ],
+    [
+      "blur(8px)",
+      15
+    ],
+    [
+      "blur(24px)",
+      1
+    ]
+  ],
+  "records": [
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/text-animations/decrypted-text",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 9.027,
+        "hover_delta": 5.16,
+        "total_motion_delta": 14.187,
+        "mean_brightness": 19.52,
+        "contrast_std": 26.45
+      },
+      "design_tokens": {
+        "final_url": "https://reactbits.dev/text-animations/decrypted-text",
+        "title": "Decrypted Text — React Text Animation | React Bits",
+        "h1": "Decrypted Text",
+        "body_bg": "rgb(11, 11, 12)",
+        "body_color": "rgb(250, 250, 250)",
+        "h1_size": "46px",
+        "h1_weight": "500",
+        "h1_tracking": "-1.932px",
+        "fonts": [
+          "Inter",
+          "Geist",
+          "SFMono-Regular"
+        ],
+        "transitions": [
+          "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+          "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+          "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.25s, 0.25s ease, ease",
+          "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+        ],
+        "animations": [
+          "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "11px",
+          "5px",
+          "1px",
+          "22px",
+          "12px",
+          "8px",
+          "7px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 2,
+        "max_canvas": {
+          "w": 924,
+          "h": 94
+        },
+        "svg_count": 55,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/animations/magnet",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.767,
+        "hover_delta": 7.689,
+        "total_motion_delta": 8.456,
+        "mean_brightness": 19.21,
+        "contrast_std": 28.74
+      },
+      "design_tokens": {
+        "final_url": "https://reactbits.dev/animations/magnet",
+        "title": "Magnet — React Animation Effect | React Bits",
+        "h1": "Magnet",
+        "body_bg": "rgb(11, 11, 12)",
+        "body_color": "rgb(250, 250, 250)",
+        "h1_size": "46px",
+        "h1_weight": "500",
+        "h1_tracking": "-1.932px",
+        "fonts": [
+          "Inter",
+          "Geist",
+          "SFMono-Regular"
+        ],
+        "transitions": [
+          "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+          "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+          "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.25s, 0.25s ease, ease",
+          "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+        ],
+        "animations": [
+          "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "11px",
+          "5px",
+          "1px",
+          "22px",
+          "12px",
+          "8px",
+          "7px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 2,
+        "max_canvas": {
+          "w": 924,
+          "h": 94
+        },
+        "svg_count": 52,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/text-animations/split-text",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.767,
+        "hover_delta": 9.722,
+        "total_motion_delta": 10.489,
+        "mean_brightness": 20.33,
+        "contrast_std": 30.57
+      },
+      "design_tokens": {
+        "final_url": "https://reactbits.dev/text-animations/split-text",
+        "title": "Split Text — React Text Animation | React Bits",
+        "h1": "Split Text",
+        "body_bg": "rgb(11, 11, 12)",
+        "body_color": "rgb(250, 250, 250)",
+        "h1_size": "46px",
+        "h1_weight": "500",
+        "h1_tracking": "-1.932px",
+        "fonts": [
+          "Inter",
+          "Geist",
+          "SFMono-Regular"
+        ],
+        "transitions": [
+          "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+          "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+          "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.25s, 0.25s ease, ease",
+          "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+        ],
+        "animations": [
+          "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "11px",
+          "5px",
+          "1px",
+          "22px",
+          "12px",
+          "8px",
+          "7px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 2,
+        "max_canvas": {
+          "w": 924,
+          "h": 94
+        },
+        "svg_count": 57,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/text-animations/shiny-text",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 8.717,
+        "hover_delta": 5.259,
+        "total_motion_delta": 13.976,
+        "mean_brightness": 19.3,
+        "contrast_std": 26.25
+      },
+      "design_tokens": {
+        "final_url": "https://reactbits.dev/text-animations/shiny-text",
+        "title": "Shiny Text — React Text Animation | React Bits",
+        "h1": "Shiny Text",
+        "body_bg": "rgb(11, 11, 12)",
+        "body_color": "rgb(250, 250, 250)",
+        "h1_size": "46px",
+        "h1_weight": "500",
+        "h1_tracking": "-1.932px",
+        "fonts": [
+          "Inter",
+          "Geist",
+          "SFMono-Regular"
+        ],
+        "transitions": [
+          "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+          "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+          "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.25s, 0.25s ease, ease",
+          "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+        ],
+        "animations": [
+          "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "11px",
+          "5px",
+          "1px",
+          "22px",
+          "12px",
+          "8px",
+          "7px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 2,
+        "max_canvas": {
+          "w": 924,
+          "h": 94
+        },
+        "svg_count": 50,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/text-animations/blur-text",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.767,
+        "hover_delta": 11.202,
+        "total_motion_delta": 11.969,
+        "mean_brightness": 21.77,
+        "contrast_std": 34.45
+      },
+      "design_tokens": {
+        "final_url": "https://reactbits.dev/text-animations/blur-text",
+        "title": "Blur Text — React Text Animation | React Bits",
+        "h1": "Blur Text",
+        "body_bg": "rgb(11, 11, 12)",
+        "body_color": "rgb(250, 250, 250)",
+        "h1_size": "46px",
+        "h1_weight": "500",
+        "h1_tracking": "-1.932px",
+        "fonts": [
+          "Inter",
+          "Geist",
+          "SFMono-Regular"
+        ],
+        "transitions": [
+          "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+          "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+          "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.25s, 0.25s ease, ease",
+          "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+        ],
+        "animations": [
+          "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "11px",
+          "5px",
+          "1px",
+          "22px",
+          "12px",
+          "8px",
+          "7px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 2,
+        "max_canvas": {
+          "w": 924,
+          "h": 94
+        },
+        "svg_count": 56,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/animations/splash-cursor",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 8.563,
+        "total_motion_delta": 8.563,
+        "mean_brightness": 19.03,
+        "contrast_std": 24.77
+      },
+      "design_tokens": {
+        "final_url": "https://reactbits.dev/animations/splash-cursor",
+        "title": "Splash Cursor — React Animation Effect | React Bits",
+        "h1": "Splash Cursor",
+        "body_bg": "rgb(11, 11, 12)",
+        "body_color": "rgb(250, 250, 250)",
+        "h1_size": "46px",
+        "h1_weight": "500",
+        "h1_tracking": "-1.932px",
+        "fonts": [
+          "Inter",
+          "Geist",
+          "SFMono-Regular"
+        ],
+        "transitions": [
+          "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+          "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+          "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.25s, 0.25s ease, ease",
+          "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+        ],
+        "animations": [
+          "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "11px",
+          "5px",
+          "1px",
+          "22px",
+          "12px",
+          "8px",
+          "7px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 3,
+        "max_canvas": {
+          "w": 1280,
+          "h": 800
+        },
+        "svg_count": 53,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/animations/click-spark",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 8.14,
+        "hover_delta": 0.0,
+        "total_motion_delta": 8.14,
+        "mean_brightness": 18.85,
+        "contrast_std": 25.03
+      },
+      "design_tokens": {
+        "final_url": "https://reactbits.dev/animations/click-spark",
+        "title": "Click Spark — React Animation Effect | React Bits",
+        "h1": "Click Spark",
+        "body_bg": "rgb(11, 11, 12)",
+        "body_color": "rgb(250, 250, 250)",
+        "h1_size": "46px",
+        "h1_weight": "500",
+        "h1_tracking": "-1.932px",
+        "fonts": [
+          "Inter",
+          "Geist",
+          "SFMono-Regular"
+        ],
+        "transitions": [
+          "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+          "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+          "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.25s, 0.25s ease, ease",
+          "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+        ],
+        "animations": [
+          "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "11px",
+          "5px",
+          "1px",
+          "22px",
+          "12px",
+          "8px",
+          "7px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 2,
+        "max_canvas": {
+          "w": 924,
+          "h": 94
+        },
+        "svg_count": 60,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/components/dock",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 8.087,
+        "hover_delta": 1.277,
+        "total_motion_delta": 9.364,
+        "mean_brightness": 18.77,
+        "contrast_std": 24.27
+      },
+      "design_tokens": {
+        "final_url": "https://reactbits.dev/components/dock",
+        "title": "Dock — React Component | React Bits",
+        "h1": "Dock",
+        "body_bg": "rgb(11, 11, 12)",
+        "body_color": "rgb(250, 250, 250)",
+        "h1_size": "46px",
+        "h1_weight": "500",
+        "h1_tracking": "-1.932px",
+        "fonts": [
+          "Inter",
+          "Geist",
+          "SFMono-Regular"
+        ],
+        "transitions": [
+          "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+          "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+          "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.25s, 0.25s ease, ease",
+          "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+        ],
+        "animations": [
+          "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "11px",
+          "5px",
+          "1px",
+          "22px",
+          "12px",
+          "8px",
+          "7px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 2,
+        "max_canvas": {
+          "w": 924,
+          "h": 94
+        },
+        "svg_count": 57,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/components/spotlight-card",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 9.307,
+        "hover_delta": 2.339,
+        "total_motion_delta": 11.646,
+        "mean_brightness": 21.06,
+        "contrast_std": 27.54
+      },
+      "design_tokens": {
+        "final_url": "https://reactbits.dev/components/spotlight-card",
+        "title": "Spotlight Card — React Component | React Bits",
+        "h1": "Spotlight Card",
+        "body_bg": "rgb(11, 11, 12)",
+        "body_color": "rgb(250, 250, 250)",
+        "h1_size": "46px",
+        "h1_weight": "500",
+        "h1_tracking": "-1.932px",
+        "fonts": [
+          "Inter",
+          "Geist",
+          "SFMono-Regular"
+        ],
+        "transitions": [
+          "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+          "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+          "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.25s, 0.25s ease, ease",
+          "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+        ],
+        "animations": [
+          "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "11px",
+          "5px",
+          "1px",
+          "22px",
+          "12px",
+          "8px",
+          "7px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 2,
+        "max_canvas": {
+          "w": 924,
+          "h": 94
+        },
+        "svg_count": 51,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/components/tilted-card",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 10.702,
+        "hover_delta": 8.978,
+        "total_motion_delta": 19.68,
+        "mean_brightness": 22.08,
+        "contrast_std": 30.44
+      },
+      "design_tokens": {
+        "final_url": "https://reactbits.dev/components/tilted-card",
+        "title": "Tilted Card — React Component | React Bits",
+        "h1": "Tilted Card",
+        "body_bg": "rgb(11, 11, 12)",
+        "body_color": "rgb(250, 250, 250)",
+        "h1_size": "46px",
+        "h1_weight": "500",
+        "h1_tracking": "-1.932px",
+        "fonts": [
+          "Inter",
+          "Geist",
+          "SFMono-Regular"
+        ],
+        "transitions": [
+          "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+          "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+          "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.25s, 0.25s ease, ease",
+          "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+        ],
+        "animations": [
+          "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "11px",
+          "5px",
+          "1px",
+          "22px",
+          "12px",
+          "8px",
+          "7px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 2,
+        "max_canvas": {
+          "w": 924,
+          "h": 94
+        },
+        "svg_count": 52,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/components/circular-gallery",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 11.413,
+        "hover_delta": 14.846,
+        "total_motion_delta": 26.259,
+        "mean_brightness": 31.48,
+        "contrast_std": 42.74
+      },
+      "design_tokens": {
+        "final_url": "https://reactbits.dev/components/circular-gallery",
+        "title": "Circular Gallery — React Component | React Bits",
+        "h1": "Circular Gallery",
+        "body_bg": "rgb(11, 11, 12)",
+        "body_color": "rgb(250, 250, 250)",
+        "h1_size": "46px",
+        "h1_weight": "500",
+        "h1_tracking": "-1.932px",
+        "fonts": [
+          "Inter",
+          "Geist",
+          "SFMono-Regular"
+        ],
+        "transitions": [
+          "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+          "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+          "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.25s, 0.25s ease, ease",
+          "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+        ],
+        "animations": [
+          "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "11px",
+          "5px",
+          "1px",
+          "22px",
+          "12px",
+          "8px",
+          "7px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 3,
+        "max_canvas": {
+          "w": 924,
+          "h": 488
+        },
+        "svg_count": 51,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/animations/blob-cursor",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 7.082,
+        "hover_delta": 3.079,
+        "total_motion_delta": 10.161,
+        "mean_brightness": 19.56,
+        "contrast_std": 27.12
+      },
+      "design_tokens": {
+        "final_url": "https://reactbits.dev/animations/blob-cursor",
+        "title": "Blob Cursor — React Animation Effect | React Bits",
+        "h1": "Blob Cursor",
+        "body_bg": "rgb(11, 11, 12)",
+        "body_color": "rgb(250, 250, 250)",
+        "h1_size": "46px",
+        "h1_weight": "500",
+        "h1_tracking": "-1.932px",
+        "fonts": [
+          "Inter",
+          "Geist",
+          "SFMono-Regular"
+        ],
+        "transitions": [
+          "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+          "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+          "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.25s, 0.25s ease, ease",
+          "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+        ],
+        "animations": [
+          "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "11px",
+          "5px",
+          "1px",
+          "22px",
+          "12px",
+          "8px",
+          "7px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 3,
+        "max_canvas": {
+          "w": 924,
+          "h": 488
+        },
+        "svg_count": 50,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/backgrounds/hyperspeed",
+      "http_status": -1,
+      "error": "Page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n"
+    },
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/backgrounds/silk",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 7.052,
+        "hover_delta": 20.35,
+        "total_motion_delta": 27.402,
+        "mean_brightness": 27.26,
+        "contrast_std": 32.78
+      },
+      "design_tokens": {
+        "final_url": "https://reactbits.dev/backgrounds/silk",
+        "title": "Silk — React Background | React Bits",
+        "h1": "Silk",
+        "body_bg": "rgb(11, 11, 12)",
+        "body_color": "rgb(250, 250, 250)",
+        "h1_size": "46px",
+        "h1_weight": "500",
+        "h1_tracking": "-1.932px",
+        "fonts": [
+          "Inter",
+          "Geist",
+          "SFMono-Regular"
+        ],
+        "transitions": [
+          "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+          "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+          "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.25s, 0.25s ease, ease",
+          "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+        ],
+        "animations": [
+          "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "11px",
+          "5px",
+          "1px",
+          "22px",
+          "12px",
+          "8px",
+          "7px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 3,
+        "max_canvas": {
+          "w": 924,
+          "h": 588
+        },
+        "svg_count": 60,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/backgrounds/aurora",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 4.582,
+        "hover_delta": 24.742,
+        "total_motion_delta": 29.324,
+        "mean_brightness": 41.48,
+        "contrast_std": 50.69
+      },
+      "design_tokens": {
+        "final_url": "https://reactbits.dev/backgrounds/aurora",
+        "title": "Aurora — React Background | React Bits",
+        "h1": "Aurora",
+        "body_bg": "rgb(11, 11, 12)",
+        "body_color": "rgb(250, 250, 250)",
+        "h1_size": "46px",
+        "h1_weight": "500",
+        "h1_tracking": "-1.932px",
+        "fonts": [
+          "Inter",
+          "Geist",
+          "SFMono-Regular"
+        ],
+        "transitions": [
+          "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+          "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+          "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.25s, 0.25s ease, ease",
+          "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+        ],
+        "animations": [
+          "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "11px",
+          "5px",
+          "1px",
+          "22px",
+          "12px",
+          "8px",
+          "7px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 3,
+        "max_canvas": {
+          "w": 924,
+          "h": 588
+        },
+        "svg_count": 61,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits",
+      "url": "https://reactbits.dev/backgrounds/iridescence",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 2.948,
+        "hover_delta": 9.467,
+        "total_motion_delta": 12.415,
+        "mean_brightness": 108.66,
+        "contrast_std": 89.02
+      },
+      "design_tokens": {
+        "final_url": "https://reactbits.dev/backgrounds/iridescence",
+        "title": "Iridescence — React Background | React Bits",
+        "h1": "Iridescence",
+        "body_bg": "rgb(11, 11, 12)",
+        "body_color": "rgb(250, 250, 250)",
+        "h1_size": "46px",
+        "h1_weight": "500",
+        "h1_tracking": "-1.932px",
+        "fonts": [
+          "Inter",
+          "Geist",
+          "SFMono-Regular"
+        ],
+        "transitions": [
+          "0.3s, 0.3s, 0.3s, 0.2s ease, ease, ease, ease",
+          "0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s, 0.12s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, ",
+          "0.18s, 0.12s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.25s, 0.25s ease, ease",
+          "0.16s, 0.16s, 0.16s ease, ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.24s cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.16s, 0.16s ease, cubic-bezier(0.23, 1, 0.32, 1)",
+          "0.15s, 0.15s cubic-bezier(0.23, 1, 0.32, 1), cubic-bezier(0.23, 1, 0.32, 1)"
+        ],
+        "animations": [
+          "ln-menu-fade-in (0.18s cubic-bezier(0.23, 1, 0.32, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "11px",
+          "5px",
+          "1px",
+          "22px",
+          "12px",
+          "8px",
+          "7px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 3,
+        "max_canvas": {
+          "w": 924,
+          "h": 588
+        },
+        "svg_count": 59,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/blocks/hero-section/hero-59",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 5.269,
+        "hover_delta": 0.004,
+        "total_motion_delta": 5.273,
+        "mean_brightness": 18.74,
+        "contrast_std": 30.31
+      },
+      "design_tokens": {
+        "final_url": "https://pro.reactbits.dev/docs/blocks/hero-section/hero-59",
+        "title": "Hero 59 – Hero Section | React Bits Pro",
+        "h1": "Hero 59",
+        "body_bg": "rgb(10, 10, 10)",
+        "body_color": "rgb(255, 255, 255)",
+        "h1_size": "40px",
+        "h1_weight": "600",
+        "h1_tracking": "-1.6px",
+        "fonts": [
+          "ui-sans-serif"
+        ],
+        "transitions": [
+          "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+          "0.2s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.33, 1, 0.68, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s linear",
+          "0.2s ease"
+        ],
+        "animations": [
+          "sale-flow (6s linear)",
+          "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))",
+          "docs-route-fade (0.24s ease-out)"
+        ],
+        "backdrop_blurs": [
+          "blur(8px)"
+        ],
+        "radii": [
+          "5px",
+          "10.8px",
+          "12.8px",
+          "8.8px",
+          "12.8px 0px 0px 12.8px",
+          "0px 12.8px 12.8px 0px",
+          "20px",
+          "12px"
+        ],
+        "transform3d_nodes": 3,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 34,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/blocks/bento",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 1.559,
+        "hover_delta": 0.159,
+        "total_motion_delta": 1.718,
+        "mean_brightness": 20.64,
+        "contrast_std": 28.29
+      },
+      "design_tokens": {
+        "final_url": "https://pro.reactbits.dev/docs/blocks/bento",
+        "title": "Bento | React Bits Pro",
+        "h1": "Bento",
+        "body_bg": "rgb(10, 10, 10)",
+        "body_color": "rgb(255, 255, 255)",
+        "h1_size": "40px",
+        "h1_weight": "600",
+        "h1_tracking": "-1.6px",
+        "fonts": [
+          "ui-sans-serif"
+        ],
+        "transitions": [
+          "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+          "0.2s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.33, 1, 0.68, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s linear",
+          "0.2s ease"
+        ],
+        "animations": [
+          "sale-flow (6s linear)",
+          "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))",
+          "docs-route-fade (0.24s ease-out)",
+          "content-fade (0.25s ease-out)"
+        ],
+        "backdrop_blurs": [
+          "blur(8px)"
+        ],
+        "radii": [
+          "5px",
+          "10.8px",
+          "12.8px",
+          "8.8px",
+          "12.8px 0px 0px 12.8px",
+          "0px 12.8px 12.8px 0px",
+          "20px",
+          "12px"
+        ],
+        "transform3d_nodes": 3,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 108,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/blocks/hero-section/hero-57",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 4.633,
+        "hover_delta": 0.008,
+        "total_motion_delta": 4.641,
+        "mean_brightness": 18.14,
+        "contrast_std": 28.37
+      },
+      "design_tokens": {
+        "final_url": "https://pro.reactbits.dev/docs/blocks/hero-section/hero-57",
+        "title": "Hero 57 – Hero Section | React Bits Pro",
+        "h1": "Hero 57",
+        "body_bg": "rgb(10, 10, 10)",
+        "body_color": "rgb(255, 255, 255)",
+        "h1_size": "40px",
+        "h1_weight": "600",
+        "h1_tracking": "-1.6px",
+        "fonts": [
+          "ui-sans-serif"
+        ],
+        "transitions": [
+          "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+          "0.2s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.33, 1, 0.68, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s linear",
+          "0.2s ease"
+        ],
+        "animations": [
+          "sale-flow (6s linear)",
+          "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))",
+          "docs-route-fade (0.24s ease-out)"
+        ],
+        "backdrop_blurs": [
+          "blur(8px)"
+        ],
+        "radii": [
+          "5px",
+          "10.8px",
+          "12.8px",
+          "8.8px",
+          "12.8px 0px 0px 12.8px",
+          "0px 12.8px 12.8px 0px",
+          "20px",
+          "12px"
+        ],
+        "transform3d_nodes": 3,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 34,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/blocks/hero-section/hero-58",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 18.459,
+        "hover_delta": 2.866,
+        "total_motion_delta": 21.325,
+        "mean_brightness": 33.08,
+        "contrast_std": 31.12
+      },
+      "design_tokens": {
+        "final_url": "https://pro.reactbits.dev/docs/blocks/hero-section/hero-58",
+        "title": "Hero 58 – Hero Section | React Bits Pro",
+        "h1": "Hero 58",
+        "body_bg": "rgb(10, 10, 10)",
+        "body_color": "rgb(255, 255, 255)",
+        "h1_size": "40px",
+        "h1_weight": "600",
+        "h1_tracking": "-1.6px",
+        "fonts": [
+          "ui-sans-serif"
+        ],
+        "transitions": [
+          "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+          "0.2s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.33, 1, 0.68, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s linear",
+          "0.2s ease"
+        ],
+        "animations": [
+          "sale-flow (6s linear)",
+          "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))",
+          "docs-route-fade (0.24s ease-out)"
+        ],
+        "backdrop_blurs": [
+          "blur(8px)"
+        ],
+        "radii": [
+          "5px",
+          "10.8px",
+          "12.8px",
+          "8.8px",
+          "12.8px 0px 0px 12.8px",
+          "0px 12.8px 12.8px 0px",
+          "20px",
+          "12px"
+        ],
+        "transform3d_nodes": 3,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 34,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/blocks/hero-section/hero-56",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 4.59,
+        "hover_delta": 0.094,
+        "total_motion_delta": 4.684,
+        "mean_brightness": 19.02,
+        "contrast_std": 30.58
+      },
+      "design_tokens": {
+        "final_url": "https://pro.reactbits.dev/docs/blocks/hero-section/hero-56",
+        "title": "Hero 56 – Hero Section | React Bits Pro",
+        "h1": "Hero 56",
+        "body_bg": "rgb(10, 10, 10)",
+        "body_color": "rgb(255, 255, 255)",
+        "h1_size": "40px",
+        "h1_weight": "600",
+        "h1_tracking": "-1.6px",
+        "fonts": [
+          "ui-sans-serif"
+        ],
+        "transitions": [
+          "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+          "0.2s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.33, 1, 0.68, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s linear",
+          "0.2s ease"
+        ],
+        "animations": [
+          "sale-flow (6s linear)",
+          "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))",
+          "docs-route-fade (0.24s ease-out)"
+        ],
+        "backdrop_blurs": [
+          "blur(8px)"
+        ],
+        "radii": [
+          "5px",
+          "10.8px",
+          "12.8px",
+          "8.8px",
+          "12.8px 0px 0px 12.8px",
+          "0px 12.8px 12.8px 0px",
+          "20px",
+          "12px"
+        ],
+        "transform3d_nodes": 3,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 34,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/blocks/features",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 8.443,
+        "hover_delta": 0.194,
+        "total_motion_delta": 8.637,
+        "mean_brightness": 19.21,
+        "contrast_std": 23.24
+      },
+      "design_tokens": {
+        "final_url": "https://pro.reactbits.dev/docs/blocks/features",
+        "title": "Features | React Bits Pro",
+        "h1": "Features",
+        "body_bg": "rgb(10, 10, 10)",
+        "body_color": "rgb(255, 255, 255)",
+        "h1_size": "40px",
+        "h1_weight": "600",
+        "h1_tracking": "-1.6px",
+        "fonts": [
+          "ui-sans-serif"
+        ],
+        "transitions": [
+          "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+          "0.2s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.33, 1, 0.68, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s linear",
+          "0.2s ease"
+        ],
+        "animations": [
+          "sale-flow (6s linear)",
+          "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))",
+          "docs-route-fade (0.24s ease-out)",
+          "content-fade (0.25s ease-out)"
+        ],
+        "backdrop_blurs": [
+          "blur(8px)"
+        ],
+        "radii": [
+          "5px",
+          "10.8px",
+          "12.8px",
+          "8.8px",
+          "12.8px 0px 0px 12.8px",
+          "0px 12.8px 12.8px 0px",
+          "20px",
+          "12px"
+        ],
+        "transform3d_nodes": 3,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 68,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/blocks/pricing",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 4.776,
+        "hover_delta": 0.195,
+        "total_motion_delta": 4.971,
+        "mean_brightness": 19.21,
+        "contrast_std": 25.02
+      },
+      "design_tokens": {
+        "final_url": "https://pro.reactbits.dev/docs/blocks/pricing",
+        "title": "Pricing | React Bits Pro",
+        "h1": "Pricing",
+        "body_bg": "rgb(10, 10, 10)",
+        "body_color": "rgb(255, 255, 255)",
+        "h1_size": "40px",
+        "h1_weight": "600",
+        "h1_tracking": "-1.6px",
+        "fonts": [
+          "ui-sans-serif"
+        ],
+        "transitions": [
+          "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+          "0.2s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.33, 1, 0.68, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s linear",
+          "0.2s ease"
+        ],
+        "animations": [
+          "sale-flow (6s linear)",
+          "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))",
+          "docs-route-fade (0.24s ease-out)",
+          "content-fade (0.25s ease-out)"
+        ],
+        "backdrop_blurs": [
+          "blur(8px)"
+        ],
+        "radii": [
+          "5px",
+          "10.8px",
+          "12.8px",
+          "8.8px",
+          "12.8px 0px 0px 12.8px",
+          "0px 12.8px 12.8px 0px",
+          "20px",
+          "12px"
+        ],
+        "transform3d_nodes": 3,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 60,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/blocks/navigation",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 1.578,
+        "hover_delta": 0.202,
+        "total_motion_delta": 1.78,
+        "mean_brightness": 17.34,
+        "contrast_std": 22.94
+      },
+      "design_tokens": {
+        "final_url": "https://pro.reactbits.dev/docs/blocks/navigation",
+        "title": "Navigation | React Bits Pro",
+        "h1": "Navigation",
+        "body_bg": "rgb(10, 10, 10)",
+        "body_color": "rgb(255, 255, 255)",
+        "h1_size": "40px",
+        "h1_weight": "600",
+        "h1_tracking": "-1.6px",
+        "fonts": [
+          "ui-sans-serif"
+        ],
+        "transitions": [
+          "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+          "0.2s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.33, 1, 0.68, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s linear",
+          "0.2s ease"
+        ],
+        "animations": [
+          "sale-flow (6s linear)",
+          "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))",
+          "docs-route-fade (0.24s ease-out)",
+          "content-fade (0.25s ease-out)"
+        ],
+        "backdrop_blurs": [
+          "blur(8px)"
+        ],
+        "radii": [
+          "5px",
+          "10.8px",
+          "12.8px",
+          "8.8px",
+          "12.8px 0px 0px 12.8px",
+          "0px 12.8px 12.8px 0px",
+          "20px",
+          "12px"
+        ],
+        "transform3d_nodes": 3,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 58,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/blocks/cta",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 1.563,
+        "hover_delta": 0.189,
+        "total_motion_delta": 1.752,
+        "mean_brightness": 19.98,
+        "contrast_std": 25.35
+      },
+      "design_tokens": {
+        "final_url": "https://pro.reactbits.dev/docs/blocks/cta",
+        "title": "Call To Action | React Bits Pro",
+        "h1": "Call To Action",
+        "body_bg": "rgb(10, 10, 10)",
+        "body_color": "rgb(255, 255, 255)",
+        "h1_size": "40px",
+        "h1_weight": "600",
+        "h1_tracking": "-1.6px",
+        "fonts": [
+          "ui-sans-serif"
+        ],
+        "transitions": [
+          "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+          "0.2s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.33, 1, 0.68, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s linear",
+          "0.2s ease"
+        ],
+        "animations": [
+          "sale-flow (6s linear)",
+          "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))",
+          "docs-route-fade (0.24s ease-out)",
+          "content-fade (0.25s ease-out)"
+        ],
+        "backdrop_blurs": [
+          "blur(8px)"
+        ],
+        "radii": [
+          "5px",
+          "10.8px",
+          "12.8px",
+          "8.8px",
+          "12.8px 0px 0px 12.8px",
+          "0px 12.8px 12.8px 0px",
+          "20px",
+          "12px"
+        ],
+        "transform3d_nodes": 3,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 58,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/blocks/social-proof",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 4.087,
+        "hover_delta": 0.195,
+        "total_motion_delta": 4.282,
+        "mean_brightness": 19.41,
+        "contrast_std": 23.86
+      },
+      "design_tokens": {
+        "final_url": "https://pro.reactbits.dev/docs/blocks/social-proof",
+        "title": "Social Proof | React Bits Pro",
+        "h1": "Social Proof",
+        "body_bg": "rgb(10, 10, 10)",
+        "body_color": "rgb(255, 255, 255)",
+        "h1_size": "40px",
+        "h1_weight": "600",
+        "h1_tracking": "-1.6px",
+        "fonts": [
+          "ui-sans-serif"
+        ],
+        "transitions": [
+          "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+          "0.2s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.33, 1, 0.68, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s linear",
+          "0.2s ease"
+        ],
+        "animations": [
+          "sale-flow (6s linear)",
+          "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))",
+          "docs-route-fade (0.24s ease-out)",
+          "content-fade (0.25s ease-out)"
+        ],
+        "backdrop_blurs": [
+          "blur(8px)"
+        ],
+        "radii": [
+          "5px",
+          "10.8px",
+          "12.8px",
+          "8.8px",
+          "12.8px 0px 0px 12.8px",
+          "0px 12.8px 12.8px 0px",
+          "20px",
+          "12px"
+        ],
+        "transform3d_nodes": 3,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 64,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/app-ui/ai-chat",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 6.951,
+        "hover_delta": 0.867,
+        "total_motion_delta": 7.818,
+        "mean_brightness": 18.19,
+        "contrast_std": 21.91
+      },
+      "design_tokens": {
+        "final_url": "https://pro.reactbits.dev/docs/app-ui/ai-chat",
+        "title": "AI Chat – Application UI | React Bits Pro",
+        "h1": "AI Chat",
+        "body_bg": "rgb(10, 10, 10)",
+        "body_color": "rgb(255, 255, 255)",
+        "h1_size": "40px",
+        "h1_weight": "600",
+        "h1_tracking": "-1.6px",
+        "fonts": [
+          "ui-sans-serif",
+          "JetBrains Mono"
+        ],
+        "transitions": [
+          "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+          "0.2s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.33, 1, 0.68, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s linear",
+          "0.2s ease"
+        ],
+        "animations": [
+          "sale-flow (6s linear)",
+          "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))",
+          "docs-route-fade (0.24s ease-out)",
+          "content-fade (0.25s ease-out)"
+        ],
+        "backdrop_blurs": [
+          "blur(8px)"
+        ],
+        "radii": [
+          "5px",
+          "10.8px",
+          "12.8px",
+          "8.8px",
+          "12.8px 0px 0px 12.8px",
+          "0px 12.8px 12.8px 0px",
+          "20px",
+          "12px"
+        ],
+        "transform3d_nodes": 3,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 111,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/app-ui/agent-activity",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 6.9,
+        "hover_delta": 1.498,
+        "total_motion_delta": 8.398,
+        "mean_brightness": 18.98,
+        "contrast_std": 22.97
+      },
+      "design_tokens": {
+        "final_url": "https://pro.reactbits.dev/docs/app-ui/agent-activity",
+        "title": "Agent Activity – Application UI | React Bits Pro",
+        "h1": "Agent Activity",
+        "body_bg": "rgb(10, 10, 10)",
+        "body_color": "rgb(255, 255, 255)",
+        "h1_size": "40px",
+        "h1_weight": "600",
+        "h1_tracking": "-1.6px",
+        "fonts": [
+          "ui-sans-serif",
+          "JetBrains Mono"
+        ],
+        "transitions": [
+          "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+          "0.2s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.33, 1, 0.68, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s linear",
+          "0.2s ease"
+        ],
+        "animations": [
+          "sale-flow (6s linear)",
+          "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))",
+          "docs-route-fade (0.24s ease-out)",
+          "content-fade (0.25s ease-out)"
+        ],
+        "backdrop_blurs": [
+          "blur(8px)"
+        ],
+        "radii": [
+          "5px",
+          "10.8px",
+          "12.8px",
+          "8.8px",
+          "12.8px 0px 0px 12.8px",
+          "0px 12.8px 12.8px 0px",
+          "20px",
+          "12px"
+        ],
+        "transform3d_nodes": 3,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 99,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/app-ui/prompt-input",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 2.355,
+        "hover_delta": 0.195,
+        "total_motion_delta": 2.55,
+        "mean_brightness": 17.85,
+        "contrast_std": 22.45
+      },
+      "design_tokens": {
+        "final_url": "https://pro.reactbits.dev/docs/app-ui/prompt-input",
+        "title": "Prompt Input – Application UI | React Bits Pro",
+        "h1": "Prompt Input",
+        "body_bg": "rgb(10, 10, 10)",
+        "body_color": "rgb(255, 255, 255)",
+        "h1_size": "40px",
+        "h1_weight": "600",
+        "h1_tracking": "-1.6px",
+        "fonts": [
+          "ui-sans-serif"
+        ],
+        "transitions": [
+          "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+          "0.2s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.33, 1, 0.68, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s linear",
+          "0.2s ease"
+        ],
+        "animations": [
+          "sale-flow (6s linear)",
+          "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))",
+          "docs-route-fade (0.24s ease-out)",
+          "content-fade (0.25s ease-out)"
+        ],
+        "backdrop_blurs": [
+          "blur(8px)"
+        ],
+        "radii": [
+          "5px",
+          "10.8px",
+          "12.8px",
+          "8.8px",
+          "12.8px 0px 0px 12.8px",
+          "0px 12.8px 12.8px 0px",
+          "20px",
+          "12px"
+        ],
+        "transform3d_nodes": 3,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 97,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/components/grain-mass",
+      "http_status": -1,
+      "error": "Page.screenshot: Timeout 30000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n"
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/app-ui/command-menu",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 2.949,
+        "hover_delta": 0.194,
+        "total_motion_delta": 3.143,
+        "mean_brightness": 17.99,
+        "contrast_std": 23.05
+      },
+      "design_tokens": {
+        "final_url": "https://pro.reactbits.dev/docs/app-ui/command-menu",
+        "title": "Command Menu – Application UI | React Bits Pro",
+        "h1": "Command Menu",
+        "body_bg": "rgb(10, 10, 10)",
+        "body_color": "rgb(255, 255, 255)",
+        "h1_size": "40px",
+        "h1_weight": "600",
+        "h1_tracking": "-1.6px",
+        "fonts": [
+          "ui-sans-serif",
+          "JetBrains Mono"
+        ],
+        "transitions": [
+          "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+          "0.2s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.33, 1, 0.68, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s linear",
+          "0.2s ease"
+        ],
+        "animations": [
+          "sale-flow (6s linear)",
+          "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))",
+          "docs-route-fade (0.24s ease-out)",
+          "content-fade (0.25s ease-out)"
+        ],
+        "backdrop_blurs": [
+          "blur(8px)"
+        ],
+        "radii": [
+          "5px",
+          "10.8px",
+          "12.8px",
+          "8.8px",
+          "12.8px 0px 0px 12.8px",
+          "0px 12.8px 12.8px 0px",
+          "20px",
+          "12px"
+        ],
+        "transform3d_nodes": 3,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 98,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/3d-card-effect",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 34.389,
+        "hover_delta": 1.362,
+        "total_motion_delta": 35.751,
+        "mean_brightness": 216.14,
+        "contrast_std": 74.43
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/3d-card-effect",
+        "title": "3D Card Hover Tilt Effect for React | Aceternity UI",
+        "h1": "3D Card Effect",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 85,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/aurora-background",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 33.639,
+        "hover_delta": 4.096,
+        "total_motion_delta": 37.735,
+        "mean_brightness": 222.9,
+        "contrast_std": 67.87
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/aurora-background",
+        "title": "Aurora Background Animation for Tailwind CSS | Aceternity UI",
+        "h1": "Aurora Background",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 78,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "reactbits_pro_public",
+      "url": "https://pro.reactbits.dev/docs/components/ascii-stream",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 7.592,
+        "hover_delta": 12.276,
+        "total_motion_delta": 19.868,
+        "mean_brightness": 29.25,
+        "contrast_std": 35.97
+      },
+      "design_tokens": {
+        "final_url": "https://pro.reactbits.dev/docs/components/ascii-stream",
+        "title": "ASCII Stream | React Bits Pro",
+        "h1": "ASCII Stream",
+        "body_bg": "rgb(10, 10, 10)",
+        "body_color": "rgb(255, 255, 255)",
+        "h1_size": "40px",
+        "h1_weight": "600",
+        "h1_tracking": "-1.6px",
+        "fonts": [
+          "ui-sans-serif"
+        ],
+        "transitions": [
+          "0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+          "0.2s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.5s cubic-bezier(0.33, 1, 0.68, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.2s linear",
+          "0.2s ease"
+        ],
+        "animations": [
+          "sale-flow (6s linear)",
+          "home-settle (0.7s cubic-bezier(0.22, 1, 0.36, 1))"
+        ],
+        "backdrop_blurs": [
+          "blur(8px)"
+        ],
+        "radii": [
+          "5px",
+          "10.8px",
+          "12.8px",
+          "8.8px",
+          "12.8px 0px 0px 12.8px",
+          "0px 12.8px 12.8px 0px",
+          "20px",
+          "12px"
+        ],
+        "transform3d_nodes": 3,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 44,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/background-beams",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 29.599,
+        "hover_delta": 5.508,
+        "total_motion_delta": 35.107,
+        "mean_brightness": 192.55,
+        "contrast_std": 96.0
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/background-beams",
+        "title": "Background Beams Animation for React | Aceternity UI",
+        "h1": "Background Beams",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 78,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/bento-grid",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 30.94,
+        "hover_delta": 2.575,
+        "total_motion_delta": 33.515,
+        "mean_brightness": 227.52,
+        "contrast_std": 60.98
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/bento-grid",
+        "title": "Bento Grid Component for React & Tailwind | Aceternity UI",
+        "h1": "Bento Grid",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 109,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/floating-dock",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 24.794,
+        "hover_delta": 3.896,
+        "total_motion_delta": 28.69,
+        "mean_brightness": 228.96,
+        "contrast_std": 61.24
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/floating-dock",
+        "title": "Floating Dock | Aceternity UI",
+        "h1": "Floating Dock",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 84,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/spotlight",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 36.131,
+        "hover_delta": 4.352,
+        "total_motion_delta": 40.483,
+        "mean_brightness": 198.44,
+        "contrast_std": 91.77
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/spotlight",
+        "title": "Spotlight Effect for React & Tailwind CSS | Aceternity UI",
+        "h1": "Spotlight",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 79,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/lamp-effect",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 30.423,
+        "hover_delta": 7.921,
+        "total_motion_delta": 38.344,
+        "mean_brightness": 191.69,
+        "contrast_std": 93.5
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/lamp-effect",
+        "title": "Lamp Section Header | Aceternity UI",
+        "h1": "Lamp Section Header",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 77,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/text-generate-effect",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 1.568,
+        "hover_delta": 10.36,
+        "total_motion_delta": 11.928,
+        "mean_brightness": 222.75,
+        "contrast_std": 68.39
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/text-generate-effect",
+        "title": "Text Generate Effect | Aceternity UI",
+        "h1": "Text Generate Effect",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 77,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/hero-parallax",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 24.362,
+        "hover_delta": 7.921,
+        "total_motion_delta": 32.283,
+        "mean_brightness": 225.99,
+        "contrast_std": 66.75
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/hero-parallax",
+        "title": "Hero Parallax | Aceternity UI",
+        "h1": "Hero Parallax",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 77,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/moving-border",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 22.768,
+        "hover_delta": 1.199,
+        "total_motion_delta": 23.967,
+        "mean_brightness": 233.98,
+        "contrast_std": 53.87
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/moving-border",
+        "title": "Moving Border Animation for React & Tailwind | Aceternity UI",
+        "h1": "Moving Border",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 78,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/sparkles",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 34.127,
+        "hover_delta": 2.068,
+        "total_motion_delta": 36.195,
+        "mean_brightness": 198.09,
+        "contrast_std": 94.92
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/sparkles",
+        "title": "Sparkles: Animated Particle Effect for React | Aceternity UI",
+        "h1": "Sparkles",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 2,
+        "max_canvas": {
+          "w": 502,
+          "h": 800
+        },
+        "svg_count": 85,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/wobble-card",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 26.194,
+        "hover_delta": 2.062,
+        "total_motion_delta": 28.256,
+        "mean_brightness": 213.77,
+        "contrast_std": 66.56
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/wobble-card",
+        "title": "Wobble Card | Aceternity UI",
+        "h1": "Wobble Card",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 77,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/macbook-scroll",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 22.825,
+        "hover_delta": 1.127,
+        "total_motion_delta": 23.952,
+        "mean_brightness": 233.76,
+        "contrast_std": 54.22
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/macbook-scroll",
+        "title": "MacBook Scroll Animation for React | Aceternity UI",
+        "h1": "Fey.com Macbook Scroll",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 101,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/apple-cards-carousel",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 7.91,
+        "hover_delta": 2.801,
+        "total_motion_delta": 10.711,
+        "mean_brightness": 221.6,
+        "contrast_std": 67.47
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/apple-cards-carousel",
+        "title": "Apple Cards Carousel | Aceternity UI",
+        "h1": "Apple Cards Carousel",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 101,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/vortex",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 43.182,
+        "hover_delta": 1.439,
+        "total_motion_delta": 44.621,
+        "mean_brightness": 199.57,
+        "contrast_std": 92.01
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/vortex",
+        "title": "Vortex Background | Aceternity UI",
+        "h1": "Vortex Background",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 2,
+        "max_canvas": {
+          "w": 1280,
+          "h": 800
+        },
+        "svg_count": 85,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "aceternity_ui",
+      "url": "https://ui.aceternity.com/components/tracing-beam",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 33.159,
+        "hover_delta": 4.144,
+        "total_motion_delta": 37.303,
+        "mean_brightness": 220.52,
+        "contrast_std": 65.2
+      },
+      "design_tokens": {
+        "final_url": "https://ui.aceternity.com/components/tracing-beam",
+        "title": "Tracing Beam | Aceternity UI",
+        "h1": "Tracing Beam",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "30px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.75px",
+        "fonts": [
+          "__Local_x2wexs",
+          "ui-monospace"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "7.6px",
+          "9.6px",
+          "4px",
+          "9px",
+          "7px",
+          "5px",
+          "10px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 78,
+        "iframe_count": 1,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/bento-grid",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.546,
+        "hover_delta": 0.848,
+        "total_motion_delta": 1.394,
+        "mean_brightness": 238.92,
+        "contrast_std": 43.06
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/bento-grid",
+        "title": "Bento Grid | React Components & Templates",
+        "h1": "Bento Grid",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 63,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/marquee",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 1.599,
+        "hover_delta": 1.487,
+        "total_motion_delta": 3.086,
+        "mean_brightness": 239.57,
+        "contrast_std": 42.78
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/marquee",
+        "title": "Marquee | React Components & Templates",
+        "h1": "Marquee",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 1,
+        "max_canvas": {
+          "w": 598,
+          "h": 112
+        },
+        "svg_count": 304,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/border-beam",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.126,
+        "hover_delta": 0.034,
+        "total_motion_delta": 0.16,
+        "mean_brightness": 239.13,
+        "contrast_std": 44.07
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/border-beam",
+        "title": "Border Beam | React Components & Templates",
+        "h1": "Border Beam",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 53,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/animated-beam",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.011,
+        "hover_delta": 0.018,
+        "total_motion_delta": 0.029,
+        "mean_brightness": 239.55,
+        "contrast_std": 43.86
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/animated-beam",
+        "title": "Animated Beam | React Components & Templates",
+        "h1": "Animated Beam",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 133,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/dock",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.109,
+        "hover_delta": 0.047,
+        "total_motion_delta": 0.156,
+        "mean_brightness": 239.49,
+        "contrast_std": 43.89
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/dock",
+        "title": "Dock | React Components & Templates",
+        "h1": "Dock",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 65,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/globe",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.114,
+        "hover_delta": 0.074,
+        "total_motion_delta": 0.188,
+        "mean_brightness": 223.47,
+        "contrast_std": 70.36
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/globe",
+        "title": "Globe | React Components & Templates",
+        "h1": "Globe",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 7,
+        "max_canvas": {
+          "w": 960,
+          "h": 436
+        },
+        "svg_count": 42,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/magic-card",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.022,
+        "hover_delta": 0.094,
+        "total_motion_delta": 0.116,
+        "mean_brightness": 237.01,
+        "contrast_std": 48.58
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/magic-card",
+        "title": "Magic Card | React Components & Templates",
+        "h1": "Magic Card",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 51,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/orbiting-circles",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 1.028,
+        "hover_delta": 1.565,
+        "total_motion_delta": 2.593,
+        "mean_brightness": 239.44,
+        "contrast_std": 43.61
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/orbiting-circles",
+        "title": "Orbiting Circles | React Components & Templates",
+        "h1": "Orbiting Circles",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 47,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/shimmer-button",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.084,
+        "hover_delta": 0.076,
+        "total_motion_delta": 0.16,
+        "mean_brightness": 238.92,
+        "contrast_std": 46.11
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/shimmer-button",
+        "title": "Shimmer Button | React Components & Templates",
+        "h1": "Shimmer Button",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 68,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/number-ticker",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.759,
+        "hover_delta": 0.114,
+        "total_motion_delta": 0.873,
+        "mean_brightness": 239.17,
+        "contrast_std": 45.1
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/number-ticker",
+        "title": "Number Ticker | React Components & Templates",
+        "h1": "Number Ticker",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 41,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/particles",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.138,
+        "hover_delta": 0.113,
+        "total_motion_delta": 0.251,
+        "mean_brightness": 237.49,
+        "contrast_std": 46.91
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/particles",
+        "title": "Particles | React Components & Templates",
+        "h1": "Particles",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 1,
+        "max_canvas": {
+          "w": 596,
+          "h": 498
+        },
+        "svg_count": 36,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/blur-fade",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 33.103,
+        "hover_delta": 0.092,
+        "total_motion_delta": 33.195,
+        "mean_brightness": 205.77,
+        "contrast_std": 79.94
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/blur-fade",
+        "title": "Blur Fade | React Components & Templates",
+        "h1": "Blur Fade",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 41,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/meteors",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.163,
+        "hover_delta": 0.199,
+        "total_motion_delta": 0.362,
+        "mean_brightness": 238.67,
+        "contrast_std": 44.92
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/meteors",
+        "title": "Meteors | React Components & Templates",
+        "h1": "Meteors",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 34,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/text-animate",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.191,
+        "hover_delta": 0.095,
+        "total_motion_delta": 0.286,
+        "mean_brightness": 240.46,
+        "contrast_std": 42.63
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/text-animate",
+        "title": "Text Animate | React Components & Templates",
+        "h1": "Text Animate",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 71,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/animated-list",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 1.001,
+        "hover_delta": 1.104,
+        "total_motion_delta": 2.105,
+        "mean_brightness": 238.54,
+        "contrast_std": 43.61
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/animated-list",
+        "title": "Animated List | React Components & Templates",
+        "h1": "Animated List",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 31,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "magic_ui",
+      "url": "https://magicui.design/docs/components/retro-grid",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.892,
+        "hover_delta": 0.193,
+        "total_motion_delta": 1.085,
+        "mean_brightness": 238.49,
+        "contrast_std": 43.56
+      },
+      "design_tokens": {
+        "final_url": "https://magicui.design/docs/components/retro-grid",
+        "title": "Retro Grid | React Components & Templates",
+        "h1": "Retro Grid",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(2.75381 0 0)",
+        "h1_size": "36px",
+        "h1_weight": "600",
+        "h1_tracking": "-0.9px",
+        "fonts": [
+          "Geist",
+          "Geist Mono"
+        ],
+        "transitions": [
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s linear"
+        ],
+        "animations": [
+          "ping (1s cubic-bezier(0, 0, 0.2, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "4px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 1,
+        "max_canvas": {
+          "w": 596,
+          "h": 498
+        },
+        "svg_count": 34,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/text-morph",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.017,
+        "total_motion_delta": 0.017,
+        "mean_brightness": 250.89,
+        "contrast_std": 20.55
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/text-morph",
+        "title": "Text Morph - Motion-Primitives",
+        "h1": "Text Morph",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "__GeistMono_c1e5c9"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px",
+          "3.35544e+07px",
+          "7.6px 7.6px 0px 0px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 10,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/text-effect",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.167,
+        "hover_delta": 0.0,
+        "total_motion_delta": 0.167,
+        "mean_brightness": 250.75,
+        "contrast_std": 15.76
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/text-effect",
+        "title": "Text Effect - Motion-Primitives",
+        "h1": "Text Effect",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 24,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/text-shimmer",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.02,
+        "hover_delta": 0.029,
+        "total_motion_delta": 0.049,
+        "mean_brightness": 251.88,
+        "contrast_std": 13.9
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/text-shimmer",
+        "title": "Text Shimmer - Motion-Primitives",
+        "h1": "Text Shimmer",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "__GeistMono_c1e5c9",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px",
+          "7.6px 7.6px 0px 0px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 10,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/morphing-dialog",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.017,
+        "total_motion_delta": 0.017,
+        "mean_brightness": 246.98,
+        "contrast_std": 21.97
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/morphing-dialog",
+        "title": "Morphing Dialog - Motion-Primitives",
+        "h1": "Morphing Dialog",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "__GeistMono_c1e5c9"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px",
+          "12px",
+          "7.6px 7.6px 0px 0px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 12,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/dock",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.028,
+        "total_motion_delta": 0.028,
+        "mean_brightness": 251.47,
+        "contrast_std": 14.27
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/dock",
+        "title": "Dock - Motion-Primitives",
+        "h1": "Dock",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "__GeistMono_c1e5c9",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px",
+          "16px",
+          "3.35544e+07px",
+          "7.6px 7.6px 0px 0px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 17,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/magnetic",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.017,
+        "total_motion_delta": 0.017,
+        "mean_brightness": 251.79,
+        "contrast_std": 14.44
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/magnetic",
+        "title": "Magnetic - Motion-Primitives",
+        "h1": "Magnetic",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "GeistMono",
+          "__GeistMono_c1e5c9"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px",
+          "7.6px 7.6px 0px 0px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 10,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/spotlight",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.017,
+        "total_motion_delta": 0.017,
+        "mean_brightness": 251.8,
+        "contrast_std": 14.16
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/spotlight",
+        "title": "Spotlight - Motion-Primitives",
+        "h1": "Spotlight",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "GeistMono",
+          "__GeistMono_c1e5c9"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px",
+          "3.35544e+07px",
+          "13.6px",
+          "7.6px 7.6px 0px 0px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 13,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/tilt",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.017,
+        "total_motion_delta": 0.017,
+        "mean_brightness": 243.64,
+        "contrast_std": 39.59
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/tilt",
+        "title": "Tilt - Motion-Primitives",
+        "h1": "Tilt",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "__GeistMono_c1e5c9"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.7s ease"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px",
+          "12px",
+          "3.35544e+07px",
+          "7.6px 7.6px 0px 0px"
+        ],
+        "transform3d_nodes": 2,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 10,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/glow-effect",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.017,
+        "total_motion_delta": 0.017,
+        "mean_brightness": 240.04,
+        "contrast_std": 53.24
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/glow-effect",
+        "title": "Glow Effect - Motion-Primitives",
+        "h1": "Glow Effect",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "GeistMono",
+          "__GeistMono_c1e5c9"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px",
+          "7.6px 7.6px 0px 0px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 13,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/border-trail",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.053,
+        "hover_delta": 0.118,
+        "total_motion_delta": 0.171,
+        "mean_brightness": 250.13,
+        "contrast_std": 15.39
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/border-trail",
+        "title": "Border Trail - Motion-Primitives",
+        "h1": "Border Trail",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "__GeistMono_c1e5c9"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [
+          "pulse (2s cubic-bezier(0.4, 0, 0.6, 1))"
+        ],
+        "backdrop_blurs": [],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px",
+          "7.6px 7.6px 0px 0px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 11,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/animated-background",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.0,
+        "total_motion_delta": 0.0,
+        "mean_brightness": 250.78,
+        "contrast_std": 16.13
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/animated-background",
+        "title": "Animated background - Motion-Primitives",
+        "h1": "Animated Background",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "__GeistMono_c1e5c9",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px",
+          "13.6px",
+          "8px",
+          "7.6px 7.6px 0px 0px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 16,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/accordion",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.0,
+        "total_motion_delta": 0.0,
+        "mean_brightness": 250.77,
+        "contrast_std": 15.86
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/accordion",
+        "title": "Accordion - Motion-Primitives",
+        "h1": "Accordion",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "GeistMono",
+          "__GeistMono_c1e5c9"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px",
+          "7.6px 7.6px 0px 0px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 19,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/carousel",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.017,
+        "total_motion_delta": 0.017,
+        "mean_brightness": 251.31,
+        "contrast_std": 14.87
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/carousel",
+        "title": "Carousel - Motion-Primitives",
+        "h1": "Carousel",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "GeistMono",
+          "__GeistMono_c1e5c9"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px",
+          "3.35544e+07px",
+          "7.6px 7.6px 0px 0px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 18,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/cursor",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.028,
+        "total_motion_delta": 0.028,
+        "mean_brightness": 251.25,
+        "contrast_std": 14.83
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/cursor",
+        "title": "Cursor - Motion-Primitives",
+        "h1": "Cursor",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "__GeistMono_c1e5c9",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(12px)"
+        ],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px",
+          "24px",
+          "8px",
+          "12px",
+          "7.6px 7.6px 0px 0px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 11,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/scroll-progress",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.017,
+        "total_motion_delta": 0.017,
+        "mean_brightness": 249.49,
+        "contrast_std": 16.26
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/scroll-progress",
+        "title": "Scroll Progress - Motion-Primitives",
+        "h1": "Scroll Progress",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "__GeistMono_c1e5c9"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [
+          "blur(24px)"
+        ],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px",
+          "7.6px 7.6px 0px 0px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 11,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "motion_primitives",
+      "url": "https://motion-primitives.com/docs/sliding-number",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.004,
+        "hover_delta": 0.025,
+        "total_motion_delta": 0.029,
+        "mean_brightness": 251.99,
+        "contrast_std": 13.93
+      },
+      "design_tokens": {
+        "final_url": "https://motion-primitives.com/docs/sliding-number",
+        "title": "Sliding Number - Motion-Primitives",
+        "h1": "Sliding Number",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(9, 9, 11)",
+        "h1_size": "24px",
+        "h1_weight": "600",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "Inter",
+          "__GeistMono_c1e5c9"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+          "0.2s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "5.6px",
+          "4px",
+          "9.6px",
+          "7.6px",
+          "7.6px 7.6px 0px 0px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 12,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/texture-card",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.0,
+        "total_motion_delta": 0.0,
+        "mean_brightness": 236.39,
+        "contrast_std": 53.98
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/texture-card",
+        "title": "Texture Card · Cult UI",
+        "h1": "Texture Card",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(7.78201 -0.0000149012 0)",
+        "h1_size": "48px",
+        "h1_weight": "450",
+        "h1_tracking": "-2.88px",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "GeistPixelSquare",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 26,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/dynamic-island",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 3.019,
+        "hover_delta": 8.954,
+        "total_motion_delta": 11.973,
+        "mean_brightness": 227.43,
+        "contrast_std": 66.57
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/dynamic-island",
+        "title": "Dynamic Island · Cult UI",
+        "h1": "Dynamic Island",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(7.78201 -0.0000149012 0)",
+        "h1_size": "48px",
+        "h1_weight": "450",
+        "h1_tracking": "-2.88px",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "GeistPixelSquare",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 27,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/expandable-card",
+      "http_status": 404,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.0,
+        "total_motion_delta": 0.0,
+        "mean_brightness": 254.83,
+        "contrast_std": 3.4
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/expandable-card",
+        "title": "Cult UI – Shadcn UI Components, Blocks & Templates",
+        "h1": "404",
+        "body_bg": "rgb(255, 255, 255)",
+        "body_color": "rgb(0, 0, 0)",
+        "h1_size": "24px",
+        "h1_weight": "500",
+        "h1_tracking": "normal",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "system-ui"
+        ],
+        "transitions": [],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 0,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/floating-panel",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.0,
+        "total_motion_delta": 0.0,
+        "mean_brightness": 236.09,
+        "contrast_std": 54.79
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/floating-panel",
+        "title": "Floating Panel · Cult UI",
+        "h1": "Floating Panel",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(7.78201 -0.0000149012 0)",
+        "h1_size": "48px",
+        "h1_weight": "450",
+        "h1_tracking": "-2.88px",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "GeistPixelSquare",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 31,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/popover-form",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.0,
+        "total_motion_delta": 0.0,
+        "mean_brightness": 238.23,
+        "contrast_std": 53.36
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/popover-form",
+        "title": "Popover Form · Cult UI",
+        "h1": "Popover Form",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(7.78201 -0.0000149012 0)",
+        "h1_size": "48px",
+        "h1_weight": "450",
+        "h1_tracking": "-2.88px",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "GeistPixelSquare",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 23,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/family-button",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.0,
+        "total_motion_delta": 0.0,
+        "mean_brightness": 238.32,
+        "contrast_std": 53.3
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/family-button",
+        "title": "Family Button · Cult UI",
+        "h1": "Family Button",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(7.78201 -0.0000149012 0)",
+        "h1_size": "48px",
+        "h1_weight": "450",
+        "h1_tracking": "-2.88px",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "GeistPixelSquare",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 22,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/direction-aware-tabs",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 3.897,
+        "hover_delta": 0.069,
+        "total_motion_delta": 3.966,
+        "mean_brightness": 235.55,
+        "contrast_std": 56.27
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/direction-aware-tabs",
+        "title": "Direction Aware Tabs · Cult UI",
+        "h1": "Direction Aware Tabs",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(7.78201 -0.0000149012 0)",
+        "h1_size": "48px",
+        "h1_weight": "450",
+        "h1_tracking": "-2.88px",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "GeistPixelSquare",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 21,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/shift-card",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.0,
+        "total_motion_delta": 0.0,
+        "mean_brightness": 237.5,
+        "contrast_std": 53.92
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/shift-card",
+        "title": "Shift Card · Cult UI",
+        "h1": "Shift Card",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(7.78201 -0.0000149012 0)",
+        "h1_size": "48px",
+        "h1_weight": "450",
+        "h1_tracking": "-2.88px",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "GeistPixelSquare",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 25,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/text-animate",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 2.011,
+        "hover_delta": 0.0,
+        "total_motion_delta": 2.011,
+        "mean_brightness": 236.54,
+        "contrast_std": 55.82
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/text-animate",
+        "title": "Text Animate · Cult UI",
+        "h1": "Text Animate",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(7.78201 -0.0000149012 0)",
+        "h1_size": "48px",
+        "h1_weight": "450",
+        "h1_tracking": "-2.88px",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "GeistPixelSquare",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 23,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/typewriter",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.0,
+        "total_motion_delta": 0.0,
+        "mean_brightness": 226.26,
+        "contrast_std": 70.69
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/typewriter",
+        "title": "Typewriter · Cult UI",
+        "h1": "Typewriter",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(7.78201 -0.0000149012 0)",
+        "h1_size": "48px",
+        "h1_weight": "450",
+        "h1_tracking": "-2.88px",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "GeistPixelSquare",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 21,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/shader-lens-blur",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 4.86,
+        "hover_delta": 4.983,
+        "total_motion_delta": 9.843,
+        "mean_brightness": 213.48,
+        "contrast_std": 71.01
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/shader-lens-blur",
+        "title": "Shader Lens Blur · Cult UI",
+        "h1": "Shader Lens Blur",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(7.78201 -0.0000149012 0)",
+        "h1_size": "48px",
+        "h1_weight": "450",
+        "h1_tracking": "-2.88px",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "GeistPixelSquare",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 1,
+        "max_canvas": {
+          "w": 608,
+          "h": 400
+        },
+        "svg_count": 28,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/minimal-card",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.0,
+        "total_motion_delta": 0.0,
+        "mean_brightness": 232.42,
+        "contrast_std": 57.96
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/minimal-card",
+        "title": "Minimal Card · Cult UI",
+        "h1": "Minimal Card",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(7.78201 -0.0000149012 0)",
+        "h1_size": "48px",
+        "h1_weight": "450",
+        "h1_tracking": "-2.88px",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "GeistPixelSquare",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 22,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/side-panel",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 3.565,
+        "hover_delta": 0.0,
+        "total_motion_delta": 3.565,
+        "mean_brightness": 234.78,
+        "contrast_std": 58.94
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/side-panel",
+        "title": "Side Panel · Cult UI",
+        "h1": "Side Panel",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(7.78201 -0.0000149012 0)",
+        "h1_size": "48px",
+        "h1_weight": "450",
+        "h1_tracking": "-2.88px",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "GeistPixelSquare",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 21,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/canvas-fractal-grid",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.403,
+        "hover_delta": 0.039,
+        "total_motion_delta": 0.442,
+        "mean_brightness": 235.89,
+        "contrast_std": 53.91
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/canvas-fractal-grid",
+        "title": "Canvas Fractal Grid · Cult UI",
+        "h1": "Canvas Fractal Grid",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(7.78201 -0.0000149012 0)",
+        "h1_size": "48px",
+        "h1_weight": "450",
+        "h1_tracking": "-2.88px",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "GeistPixelSquare",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 1,
+        "max_canvas": {
+          "w": 544,
+          "h": 500
+        },
+        "svg_count": 27,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/gradient-heading",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.0,
+        "hover_delta": 0.0,
+        "total_motion_delta": 0.0,
+        "mean_brightness": 234.84,
+        "contrast_std": 56.36
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/gradient-heading",
+        "title": "Gradient Heading · Cult UI",
+        "h1": "Gradient Heading",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(7.78201 -0.0000149012 0)",
+        "h1_size": "48px",
+        "h1_weight": "450",
+        "h1_tracking": "-2.88px",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "GeistPixelSquare",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 21,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    },
+    {
+      "site": "cult_ui",
+      "url": "https://www.cult-ui.com/docs/components/bg-animate-button",
+      "http_status": 200,
+      "motion": {
+        "entrance_delta": 0.313,
+        "hover_delta": 0.078,
+        "total_motion_delta": 0.391,
+        "mean_brightness": 235.19,
+        "contrast_std": 55.19
+      },
+      "design_tokens": {
+        "final_url": "https://www.cult-ui.com/docs/components/bg-animate-button",
+        "title": "Background Animate Button · Cult UI",
+        "h1": "Background Animate Button",
+        "body_bg": "lab(100 0 0)",
+        "body_color": "lab(7.78201 -0.0000149012 0)",
+        "h1_size": "48px",
+        "h1_weight": "450",
+        "h1_tracking": "-2.88px",
+        "fonts": [
+          "ui-sans-serif",
+          "GeistSans",
+          "GeistPixelSquare",
+          "GeistMono"
+        ],
+        "transitions": [
+          "0.15s cubic-bezier(0, 0, 0.2, 1)",
+          "0.15s cubic-bezier(0.4, 0, 0.2, 1)"
+        ],
+        "animations": [],
+        "backdrop_blurs": [],
+        "radii": [
+          "10px",
+          "8px",
+          "3.35544e+07px"
+        ],
+        "transform3d_nodes": 0,
+        "canvas_count": 0,
+        "max_canvas": {
+          "w": 0,
+          "h": 0
+        },
+        "svg_count": 21,
+        "iframe_count": 0,
+        "video_count": 0
+      }
+    }
+  ]
+}
