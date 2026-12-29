@@ -260,6 +260,7 @@ export function loadVerifiedStore(): {
       const baseCat = baseCatRaw || "block";
       const fineCat = classifyComponent(name, file_path, baseCat);
       const hasThumb = thumbSet.has(id);
+      if (!hasThumb) continue;
       const sig = `${repo.trim().toLowerCase()}|${name.trim().toLowerCase()}`;
 
       const entry: CatalogComponent = {
@@ -332,9 +333,17 @@ export interface VerifiedQuery {
   limit?: number;
 }
 
+function normalizeSearch(text: string): string {
+  return text
+    .replace(CAMEL_RE, "$1 $2")
+    .replace(/[-_/\\.]+/g, " ")
+    .toLowerCase();
+}
+
 export function queryVerifiedComponents(params: VerifiedQuery) {
   const { items, categories } = loadVerifiedStore();
   const q = (params.q || "").trim().toLowerCase();
+  const qTokens = q ? normalizeSearch(q).split(/\s+/).filter(Boolean) : [];
   const cat = (params.cat || "").trim().toLowerCase();
   const tier = (params.tier || "all").trim().toLowerCase();
   const cliOnly = Boolean(params.cliOnly);
@@ -351,20 +360,35 @@ export function queryVerifiedComponents(params: VerifiedQuery) {
     if (cliOnly && !c.cli_install_cmd) return false;
     if (previewOnly && !c.thumbnail_url) return false;
     if (q) {
-      const hay = `${c.name} ${c.repo} ${c.category} ${c.cli_install_cmd}`.toLowerCase();
-      if (!hay.includes(q)) return false;
+      const rawHay = `${c.name} ${c.repo} ${c.category} ${c.base_category || ""} ${c.file_path} ${c.cli_install_cmd} ${c.id}`.toLowerCase();
+      if (!rawHay.includes(q)) {
+        const normHay = normalizeSearch(rawHay);
+        if (!qTokens.every((tok) => normHay.includes(tok))) return false;
+      }
     }
     return true;
   });
 
+  const nameMatchScore = (c: CatalogComponent): number => {
+    if (!q) return 0;
+    const rawName = c.name.toLowerCase();
+    const normName = normalizeSearch(c.name);
+    const normQ = qTokens.join(" ");
+    if (rawName === q || normName === normQ) return 3;
+    if (rawName.startsWith(q) || normName.startsWith(normQ)) return 2;
+    if (rawName.includes(q) || qTokens.every((tok) => normName.includes(tok))) return 1;
+    return 0;
+  };
+
   if (sort === "stars") {
-    filtered.sort((a, b) => b.stars - a.stars);
+    filtered.sort((a, b) => nameMatchScore(b) - nameMatchScore(a) || b.stars - a.stars);
   } else if (sort === "dom") {
-    filtered.sort((a, b) => b.dom_nodes - a.dom_nodes);
+    filtered.sort((a, b) => nameMatchScore(b) - nameMatchScore(a) || b.dom_nodes - a.dom_nodes);
   } else {
     const rank = { pro: 0, plus: 1, std: 2 } as const;
     filtered.sort(
       (a, b) =>
+        nameMatchScore(b) - nameMatchScore(a) ||
         (a.thumbnail_url ? 0 : 1) - (b.thumbnail_url ? 0 : 1) ||
         rank[a.tier] - rank[b.tier] ||
         b.stars - a.stars ||

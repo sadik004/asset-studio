@@ -24,10 +24,11 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { formatCount, ownerOf } from "@/lib/catalog";
+import { formatCount, labelOf, ownerOf } from "@/lib/catalog";
 import type { LiveStats } from "@/lib/live-manifest";
 import type { CatalogComponent, CatalogManifest } from "@/lib/types";
 import { ComponentThumbnail } from "./component-thumbnail";
+import { HeroIsometricShadow } from "./hero-isometric-shadow";
 import {
   AiChatDemo,
   CommandDemo,
@@ -47,10 +48,10 @@ export interface MarqueeRepo {
 const SPRING_EASE = [0.22, 1, 0.36, 1] as const;
 
 const HERO_SWATCHES: { id: HeroTheme; label: string; color: string }[] = [
-  { id: "white", label: "Studio Paper", color: "#f8f8f6" },
-  { id: "yellow", label: "Archival Ochre", color: "#d7b261" },
-  { id: "sky", label: "Ceramic Sky", color: "#7baac6" },
-  { id: "black", label: "Obsidian Ink", color: "#0e0e10" },
+  { id: "yellow", label: "Studio Yellow", color: "#fde047" },
+  { id: "black", label: "Obsidian Ink", color: "#0a0a0a" },
+  { id: "sky", label: "Sky Blue", color: "#7dd3fc" },
+  { id: "white", label: "Studio Paper", color: "#ffffff" },
 ];
 
 const HERO_DEMOS = [
@@ -204,16 +205,19 @@ export function HomeClient({
   topRepos,
   featuredPro,
   curatedShowcase,
+  galleryWall = [],
+  verifiedCategories = {},
 }: {
   manifest: CatalogManifest;
   liveStats: LiveStats | null;
   topRepos: MarqueeRepo[];
   featuredPro: CatalogComponent[];
   curatedShowcase?: CatalogComponent[];
+  galleryWall?: CatalogComponent[];
+  verifiedCategories?: Record<string, number>;
 }) {
-  const [heroTheme, setHeroTheme] = useState<HeroTheme>("white");
+  const [heroTheme, setHeroTheme] = useState<HeroTheme>("yellow");
   const [heroDemoIdx, setHeroDemoIdx] = useState(0);
-  const [heroCardHovered, setHeroCardHovered] = useState(false);
   const [isoPressed, setIsoPressed] = useState(false);
   const [activeTab, setActiveTab] = useState(0);
   const [tabPaused, setTabPaused] = useState(false);
@@ -335,6 +339,7 @@ export function HomeClient({
           className="pointer-events-none absolute inset-0"
           style={{ background: "var(--hero-scrim)" }}
         />
+        <HeroIsometricShadow theme={heroTheme} />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 pb-16 pt-11 sm:px-6 lg:pb-24 lg:pt-14">
           <motion.div
@@ -504,68 +509,44 @@ export function HomeClient({
               </motion.div>
             </div>
 
-            {/* Interactive Multi-Layer Hero Sandbox with Parallax Badges */}
-            <motion.div className="relative lg:col-span-6" style={{ y: isoY, rotate: isoRotate }}>
-              {/* Floating Parallax Badge Top-Left */}
+            {/* Clean White Swiss Neo-Brutalist Hero Interactive Preview Card with 3D Stacked Plates */}
+            <motion.div
+              className="relative lg:col-span-6"
+              style={{ y: isoY, rotate: isoRotate }}
+            >
               <motion.div
-                style={{ y: badgeLeftY }}
-                initial={{ opacity: 0, scale: 0.85 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: 0.45, duration: 0.5, ease: SPRING_EASE }}
-                className="absolute -left-2 -top-5 z-20 hidden rounded-xl border border-slate-900/15 bg-[#f4efe3] px-3 py-1.5 font-mono text-[11px] font-bold text-slate-950 studio-shadow-sm sm:flex sm:items-center sm:gap-1.5"
-              >
-                <Sparkles className="h-3.5 w-3.5" />
-                PRO TIER · {proCount.toLocaleString()}
-              </motion.div>
-
-              {/* Floating Parallax Badge Bottom-Right */}
-              <motion.div
-                style={{ y: badgeRightY }}
-                initial={{ opacity: 0, scale: 0.85 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: 0.55, duration: 0.5, ease: SPRING_EASE }}
-                className="absolute -bottom-6 right-2 z-20 hidden rounded-xl border border-slate-900/15 bg-white px-3 py-1.5 font-mono text-[11px] font-bold text-emerald-700 studio-shadow-sm sm:flex sm:items-center sm:gap-1.5"
-              >
-                <CheckCircle2 className="h-3.5 w-3.5" />
-                {passRate}% Vite Build Pass
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, scale: 0.92, y: 24 }}
+                initial={{ opacity: 0, scale: 0.94, y: 24 }}
                 animate={{ opacity: 1, scale: 1, y: 0 }}
-                transition={{ duration: 0.7, delay: 0.14, ease: SPRING_EASE }}
+                transition={{ duration: 0.65, delay: 0.14, ease: SPRING_EASE }}
                 className="relative mx-auto max-w-lg select-none"
-                onMouseEnter={() => setHeroCardHovered(true)}
                 onMouseDown={() => setIsoPressed(true)}
                 onMouseUp={() => setIsoPressed(false)}
-                onMouseLeave={() => {
-                  setIsoPressed(false);
-                  setHeroCardHovered(false);
-                }}
+                onMouseLeave={() => setIsoPressed(false)}
               >
+                {/* 3D Stacked Depth Plates — crisp white sheets with bold black architectural lines */}
                 <motion.div
                   style={{ x: plateOffset, y: plateOffset }}
-                  className="absolute -bottom-3 -right-3 h-full w-full rounded-2xl border border-slate-900/15 bg-[#f4efe3]"
+                  className="absolute -bottom-3 -right-3 h-full w-full rounded-2xl border-2 border-slate-950 bg-white shadow-[3px_3px_0px_#0a0a0a]"
                 />
-                <div className="absolute -bottom-1.5 -right-1.5 h-full w-full rounded-2xl border border-slate-900/15 bg-[#edf2f5]" />
+                <div className="absolute -bottom-1.5 -right-1.5 h-full w-full rounded-2xl border-2 border-slate-950 bg-slate-50" />
 
                 <motion.div
-                  animate={
-                    isoPressed
-                      ? { y: 6, x: 6 }
-                      : { y: 0, x: 0 }
-                  }
+                  animate={isoPressed ? { y: 6, x: 6 } : { y: 0, x: 0 }}
                   transition={{ type: "spring", stiffness: 450, damping: 28 }}
-                  className="relative overflow-hidden rounded-2xl border border-slate-900/15 bg-[#141413] p-4 text-white"
+                  className="relative rounded-2xl border-2 border-slate-900 bg-white p-5 text-slate-950"
                 >
-                  {/* Interactive Demo Switcher Header */}
-                  <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-2.5">
-                    <div className="flex items-center gap-1.5">
-                      <span className="h-2.5 w-2.5 rounded-full bg-[#ef4444]" />
-                      <span className="h-2.5 w-2.5 rounded-full bg-[#f4efe3]" />
-                      <span className="h-2.5 w-2.5 rounded-full bg-[#22c55e]" />
+                  {/* Card Header — matches /categories header bar */}
+                  <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3">
+                    <div className="flex items-center gap-2">
+                      <h2 className="font-heading text-[16px] font-extrabold text-slate-950">
+                        Live Sandbox
+                      </h2>
+                      <span className="rounded border border-slate-900 bg-[#fde047] px-2 py-0.5 font-mono text-[10.5px] font-bold text-slate-950">
+                        PRO · {proCount.toLocaleString()}
+                      </span>
                     </div>
-                    <div className="flex items-center gap-1 rounded-lg bg-white/5 p-0.5">
+
+                    <div className="flex items-center gap-1.5">
                       {HERO_DEMOS.map((d, idx) => (
                         <button
                           key={d.id}
@@ -575,10 +556,10 @@ export function HomeClient({
                             e.stopPropagation();
                             setHeroDemoIdx(idx);
                           }}
-                          className={`rounded-md px-2.5 py-1 font-mono text-[10px] font-bold transition ${
+                          className={`rounded-lg border px-2.5 py-1 text-[11.5px] font-semibold transition ${
                             heroDemoIdx === idx
-                              ? "bg-[#f4efe3] text-slate-950"
-                              : "text-slate-400 hover:text-white"
+                              ? "border-slate-900 bg-[#fde047] text-slate-950"
+                              : "border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-900 hover:bg-[#7dd3fc] hover:text-slate-950"
                           }`}
                         >
                           {d.label}
@@ -587,26 +568,35 @@ export function HomeClient({
                     </div>
                   </div>
 
-                  <div className="relative h-64 overflow-hidden rounded-xl border border-white/10">
+                  {/* Inner Clean Light Preview Canvas */}
+                  <div className="relative h-64 overflow-hidden rounded-xl border border-slate-200 bg-slate-50">
                     <AnimatePresence mode="wait">
                       <motion.div
                         key={HERO_DEMOS[heroDemoIdx].id}
-                        initial={{ opacity: 0, scale: 0.97 }}
-                        animate={{ opacity: 1, scale: 1 }}
-                        exit={{ opacity: 0, scale: 0.97 }}
-                        transition={{ duration: 0.24, ease: SPRING_EASE }}
+                        initial={{ opacity: 0, y: 6 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0, y: -6 }}
+                        transition={{ duration: 0.22, ease: SPRING_EASE }}
                         className="h-full w-full"
                       >
-                        <ActiveHeroDemo />
+                        <ActiveHeroDemo light />
                       </motion.div>
                     </AnimatePresence>
                   </div>
 
-                  <div className="mt-3 flex items-center justify-between font-mono text-[11px] text-slate-400">
-                    <span className="flex items-center gap-1.5 text-emerald-400">
+                  {/* Card Footer — crisp /categories pill styling */}
+                  <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-slate-200 pt-3">
+                    <span className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-emerald-700">
                       <Check className="h-3.5 w-3.5" /> Live interactive preview
                     </span>
-                    <span className="text-[#67c2e8]">65 categories · 0 dupes</span>
+                    <div className="flex items-center gap-1.5">
+                      <span className="rounded border border-slate-900 bg-[#7dd3fc] px-2 py-0.5 font-mono text-[10.5px] font-bold text-slate-950">
+                        65 categories
+                      </span>
+                      <span className="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10.5px] font-semibold text-slate-700">
+                        {passRate}% Vite Pass
+                      </span>
+                    </div>
                   </div>
                 </motion.div>
               </motion.div>
@@ -679,6 +669,123 @@ export function HomeClient({
           })}
         </div>
       </section>
+
+      {/* 2B. CLEAN SWISS STUDIO SHOWCASE — MATCHING /categories VISUAL LANGUAGE */}
+      {galleryWall.length >= 6 && (() => {
+        const showcaseItems = (curatedShowcase && curatedShowcase.length >= 6 ? curatedShowcase : galleryWall).slice(0, 6);
+        const categoryHighlights = [
+          { slug: "hero", label: "Hero Sections", stack: "SaaS · Landing · Motion" },
+          { slug: "motion", label: "Framer Motion", stack: "Springs · Gestures · Layout" },
+          { slug: "dashboard", label: "Dashboards", stack: "Charts · KPIs · Tables" },
+          { slug: "ai-chat", label: "AI & Chat UI", stack: "Streaming · Prompts · Agents" },
+          { slug: "pricing", label: "Pricing Tables", stack: "Toggles · Tiers · SaaS" },
+          { slug: "3d", label: "3D & Shaders", stack: "WebGL · Canvas · FX" },
+        ];
+
+        return (
+          <section className="bg-grid-light border-b-2 border-slate-900 py-16">
+            <div className="mx-auto max-w-7xl px-4 sm:px-6">
+              <div className="mb-10 flex flex-col justify-between gap-5 md:flex-row md:items-end">
+                <div>
+                  <span className="inline-flex items-center gap-1.5 rounded-md border-2 border-slate-900 bg-[#fde047] px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-slate-950">
+                    <Sparkles className="h-3 w-3" /> Verified Component Showcase
+                  </span>
+                  <h2 className="font-heading mt-3 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">
+                    Real components, ready to copy.
+                  </h2>
+                  <p className="mt-2.5 max-w-xl text-[15px] leading-relaxed text-slate-600">
+                    Every card below is a real Vite-verified UI screenshot from top open-source
+                    repos. Click any component to open its live 1280px interactive sandbox.
+                  </p>
+                </div>
+                <Link
+                  href="/explore"
+                  className="inline-flex h-11 shrink-0 items-center gap-2 rounded-xl border-2 border-slate-900 bg-slate-950 px-5 text-[13.5px] font-bold text-white studio-shadow-sm transition hover:bg-[#fde047] hover:text-slate-950"
+                >
+                  Open Full Explorer <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+
+              {/* Crisp 3-Column Swiss Grid matching /categories cards */}
+              <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                {showcaseItems.map((comp) => (
+                  <Link
+                    key={comp.id}
+                    href={`/c/${encodeURIComponent(comp.id)}`}
+                    className="group flex flex-col overflow-hidden rounded-2xl border-2 border-slate-900 bg-white studio-shadow-sm transition hover:-translate-y-1"
+                  >
+                    <div className="relative aspect-[16/10] w-full overflow-hidden border-b-2 border-slate-900 bg-[#0b0e14]">
+                      <ComponentThumbnail item={comp} />
+                      <div className="absolute left-3 top-3 flex items-center gap-1.5">
+                        {comp.tier === "pro" && (
+                          <span className="rounded border border-slate-900 bg-[#fde047] px-1.5 py-0.5 font-mono text-[10px] font-bold uppercase text-slate-950">
+                            PRO
+                          </span>
+                        )}
+                        <span className="rounded border border-slate-900 bg-white/95 px-2 py-0.5 font-mono text-[10px] font-bold uppercase text-slate-950">
+                          {comp.category}
+                        </span>
+                      </div>
+                    </div>
+                    <div className="flex flex-1 flex-col justify-between p-4">
+                      <div className="flex items-start justify-between gap-2">
+                        <div className="min-w-0">
+                          <div className="truncate font-heading text-[16px] font-extrabold text-slate-950 group-hover:text-[#1d4ed8]">
+                            {comp.name}
+                          </div>
+                          <div className="mt-0.5 truncate font-mono text-[11.5px] text-slate-500">
+                            {comp.repo}
+                          </div>
+                        </div>
+                        <span className="inline-flex shrink-0 items-center gap-1 rounded-md border border-slate-900 bg-[#fde047]/40 px-2 py-0.5 font-mono text-[11px] font-bold text-slate-950">
+                          <Star className="h-3 w-3 fill-amber-500 text-amber-600" />
+                          {formatCount(comp.stars)}
+                        </span>
+                      </div>
+                      <div className="mt-3 flex items-center justify-between border-t border-slate-200 pt-2.5 font-mono text-[11px] font-semibold text-slate-600">
+                        <span>✓ {comp.dom_nodes} nodes · {comp.license}</span>
+                        <span className="inline-flex items-center gap-1 font-bold text-slate-950 group-hover:text-[#1d4ed8]">
+                          Preview <ArrowUpRight className="h-3.5 w-3.5" />
+                        </span>
+                      </div>
+                    </div>
+                  </Link>
+                ))}
+              </div>
+
+              {/* Clean 6-Category Quick Access Bar matching /categories cards */}
+              <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
+                {categoryHighlights.map((ch, idx) => {
+                  const cnt = verifiedCategories[ch.slug] ?? 0;
+                  return (
+                    <Link
+                      key={ch.slug}
+                      href={`/explore?cat=${encodeURIComponent(ch.slug)}`}
+                      className="group flex flex-col justify-between rounded-2xl border-2 border-slate-900 bg-white p-4 studio-shadow-sm transition hover:-translate-y-0.5 hover:bg-[#fde047]"
+                    >
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-heading text-[14px] font-extrabold text-slate-950">
+                          {ch.label}
+                        </span>
+                        <span
+                          className={`rounded border border-slate-900 px-1.5 py-0.5 font-mono text-[10.5px] font-bold text-slate-950 ${
+                            idx % 2 === 0 ? "bg-[#fde047] group-hover:bg-white" : "bg-[#7dd3fc] group-hover:bg-white"
+                          }`}
+                        >
+                          {cnt.toLocaleString()}
+                        </span>
+                      </div>
+                      <div className="mt-2 truncate font-mono text-[10.5px] text-slate-500 group-hover:text-slate-900">
+                        {ch.stack}
+                      </div>
+                    </Link>
+                  );
+                })}
+              </div>
+            </div>
+          </section>
+        );
+      })()}
 
       {/* 3. WHY ASSET STUDIO — 4 Engineering Pillars */}
       <section className="border-b border-slate-900/12 bg-white py-20">

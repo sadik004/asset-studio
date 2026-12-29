@@ -26,19 +26,19 @@
   --text-muted: var(--ink-secondary);
   --text-dim: var(--ink-tertiary);
 
-  /* Restrained Editorial Accents (Zero neon #fde047 / #7dd3fc spam) */
-  --accent-primary: #141413;
+  /* Rich Studio Accents */
+  --accent-primary: #0f0e0a;
   --accent-live: #15803d;
-  --accent-ochre: #9a6b16;
-  --accent-ochre-soft: rgba(180, 128, 24, 0.10);
-  --accent-ochre-border: rgba(180, 128, 24, 0.24);
-  --accent-sky: #0369a1;
-  --accent-sky-soft: rgba(14, 116, 144, 0.08);
-  --accent-sky-border: rgba(14, 116, 144, 0.20);
+  --accent-ochre: #b45309;
+  --accent-ochre-soft: rgba(234, 179, 8, 0.18);
+  --accent-ochre-border: rgba(180, 83, 9, 0.35);
+  --accent-sky: #0284c7;
+  --accent-sky-soft: rgba(2, 132, 199, 0.14);
+  --accent-sky-border: rgba(2, 132, 199, 0.30);
   --accent-blue: #1d4ed8;
-  --accent-cyan: #0369a1;
-  --accent-yellow: #d7b261;
-  --accent-dark: #0e0e10;
+  --accent-cyan: #0284c7;
+  --accent-yellow: #f5c518;
+  --accent-dark: #09090d;
 
   /* Signature Motion Curves */
   --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
@@ -138,64 +138,67 @@ body {
 }
 
 .bg-grid-yellow {
-  background-color: #f4efe3;
-  background-image: radial-gradient(circle, rgba(74, 53, 14, 0.11) 1px, transparent 1px);
-  background-size: 24px 24px;
+  background-color: #fde047;
+  background-image:
+    linear-gradient(to right, rgba(10, 10, 10, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(10, 10, 10, 0.08) 1px, transparent 1px);
+  background-size: 40px 40px;
 }
 
 .bg-grid-dark {
-  background-color: #0e0e10;
-  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
-  background-size: 24px 24px;
+  background-color: #0a0a0a;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
 }
 
-/* 4 Editorial Hero Themes (Studio Paper / Archival Ochre / Ceramic Sky / Obsidian Ink) */
+/* 4 Crisp Studio Hero Themes (Yellow / Obsidian / Sky / Paper) */
 .hero-theme-wrap {
-  --hero-bg: #f8f8f6;
+  --hero-bg: #ffffff;
   --hero-surface: #ffffff;
-  --hero-fg: #141413;
-  --hero-sub: #575752;
-  --hero-accent: #141413;
-  --hero-grid: rgba(20, 20, 19, 0.065);
-  --hero-scrim: radial-gradient(ellipse 68% 58% at 50% 38%, rgba(248, 248, 246, 0.92) 0%, rgba(248, 248, 246, 0.48) 60%, rgba(248, 248, 246, 0) 100%);
+  --hero-fg: #0f172a;
+  --hero-sub: #475569;
+  --hero-accent: #1d4ed8;
+  --hero-grid: rgba(14, 165, 233, 0.14);
+  --hero-scrim: radial-gradient(ellipse 68% 58% at 50% 42%, rgba(255, 255, 255, 0.90) 0%, rgba(255, 255, 255, 0.48) 60%, rgba(255, 255, 255, 0) 100%);
   background-color: var(--hero-bg);
   color: var(--hero-fg);
-  background-image: radial-gradient(circle, var(--hero-grid) 1px, transparent 1px);
-  background-size: 24px 24px;
-  transition: background-color 420ms var(--ease-editorial), color 320ms var(--ease-editorial);
+  background-image:
+    linear-gradient(to right, var(--hero-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--hero-grid) 1px, transparent 1px);
+  background-size: 44px 44px;
+  transition: background-color 320ms var(--ease-editorial), color 280ms var(--ease-editorial);
 }
 
 .hero-theme-wrap[data-theme="yellow"] {
-  /* Archival Ochre — warm museum vellum */
-  --hero-bg: #f4efe3;
-  --hero-surface: #faf7f0;
-  --hero-fg: #241d10;
-  --hero-sub: #65573d;
-  --hero-accent: #9a6b16;
-  --hero-grid: rgba(74, 53, 14, 0.10);
-  --hero-scrim: radial-gradient(ellipse 68% 58% at 50% 38%, rgba(244, 239, 227, 0.90) 0%, rgba(244, 239, 227, 0.45) 60%, rgba(244, 239, 227, 0) 100%);
+  --hero-bg: #fde047;
+  --hero-surface: #fef08a;
+  --hero-fg: #0a0a0a;
+  --hero-sub: #1e293b;
+  --hero-accent: #1d4ed8;
+  --hero-grid: rgba(10, 10, 10, 0.08);
+  --hero-scrim: radial-gradient(ellipse 68% 58% at 50% 42%, rgba(253, 224, 71, 0.88) 0%, rgba(253, 224, 71, 0.45) 60%, rgba(253, 224, 71, 0) 100%);
 }
 
 .hero-theme-wrap[data-theme="sky"] {
-  /* Ceramic Sky — calm porcelain slate */
-  --hero-bg: #edf2f5;
-  --hero-surface: #f7fafc;
-  --hero-fg: #10202b;
-  --hero-sub: #4b6170;
-  --hero-accent: #0369a1;
-  --hero-grid: rgba(16, 48, 70, 0.09);
-  --hero-scrim: radial-gradient(ellipse 68% 58% at 50% 38%, rgba(237, 242, 245, 0.90) 0%, rgba(237, 242, 245, 0.45) 60%, rgba(237, 242, 245, 0) 100%);
+  --hero-bg: #7dd3fc;
+  --hero-surface: #e0f2fe;
+  --hero-fg: #0a0a0a;
+  --hero-sub: #0f172a;
+  --hero-accent: #0a0a0a;
+  --hero-grid: rgba(255, 255, 255, 0.35);
+  --hero-scrim: radial-gradient(ellipse 68% 58% at 50% 42%, rgba(125, 211, 252, 0.85) 0%, rgba(125, 211, 252, 0.42) 60%, rgba(125, 211, 252, 0) 100%);
 }
 
 .hero-theme-wrap[data-theme="black"] {
-  /* Obsidian Ink — deep matte graphite studio */
-  --hero-bg: #0e0e10;
-  --hero-surface: #161619;
-  --hero-fg: #f4f4f2;
-  --hero-sub: #9e9e99;
-  --hero-accent: #e5b85b;
-  --hero-grid: rgba(255, 255, 255, 0.08);
-  --hero-scrim: radial-gradient(ellipse 68% 58% at 50% 38%, rgba(14, 14, 16, 0.90) 0%, rgba(14, 14, 16, 0.46) 60%, rgba(14, 14, 16, 0) 100%);
+  --hero-bg: #0a0a0a;
+  --hero-surface: #141416;
+  --hero-fg: #ffffff;
+  --hero-sub: #cbd5e1;
+  --hero-accent: #fde047;
+  --hero-grid: rgba(56, 189, 248, 0.14);
+  --hero-scrim: radial-gradient(ellipse 68% 58% at 50% 42%, rgba(10, 10, 10, 0.88) 0%, rgba(10, 10, 10, 0.46) 60%, rgba(10, 10, 10, 0) 100%);
 }
 
 /* Layered optical elevation */
@@ -258,6 +261,29 @@ body {
   display: flex;
   width: max-content;
   animation: marqueeRun 36s linear infinite;
+}
+.marquee-track-slow {
+  display: flex;
+  width: max-content;
+  animation: marqueeRun 52s linear infinite;
+}
+.marquee-track-reverse {
+  display: flex;
+  width: max-content;
+  animation: marqueeRunReverse 56s linear infinite;
+}
+.marquee-track:hover,
+.marquee-track-slow:hover,
+.marquee-track-reverse:hover {
+  animation-play-state: paused;
+}
+@keyframes marqueeRunReverse {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
 }
 .marquee-track:hover {
   animation-play-state: paused;

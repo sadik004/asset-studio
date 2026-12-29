@@ -7,15 +7,16 @@ import {
   ChevronRight,
   Columns3,
   Grid,
-  Image as ImageIcon,
   LayoutGrid,
   Loader2,
   Search,
   SlidersHorizontal,
+  Sparkles,
   X,
 } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ComponentCard } from "@/components/component-card";
+import { ReactBitsPanel } from "@/components/react-bits-panel";
 import { formatCount, labelOf } from "@/lib/catalog";
 import type { CatalogComponent, CatalogManifest } from "@/lib/types";
 
@@ -33,6 +34,7 @@ interface Props {
   manifest: CatalogManifest;
   initialCategory?: string;
   initialPreviewOnly?: boolean;
+  initialReactBits?: boolean;
 }
 
 
@@ -45,6 +47,7 @@ export function ExploreClient({
   manifest,
   initialCategory = "",
   initialPreviewOnly = true,
+  initialReactBits = false,
 }: Props) {
   const [items, setItems] = useState<CatalogComponent[]>(initialItems);
   const [total, setTotal] = useState(initialTotal);
@@ -62,7 +65,12 @@ export function ExploreClient({
   const [cliOnly, setCliOnly] = useState(false);
   const [previewOnly, setPreviewOnly] = useState(initialPreviewOnly);
   const [savedOnly, setSavedOnly] = useState(false);
+  const [reactBitsCat, setReactBitsCat] = useState<string | null>(initialReactBits ? "all" : null);
   const [colCount, setColCount] = useState(3);
+
+  useEffect(() => {
+    setReactBitsCat(initialReactBits ? "all" : null);
+  }, [initialReactBits]);
   const [sortBy, setSortBy] = useState<"best" | "stars" | "dom">("best");
   const [viewMode, setViewMode] = useState<"masonry" | "grid">("masonry");
   const [collapsed, setCollapsed] = useState<Record<string, boolean>>({});
@@ -327,11 +335,12 @@ export function ExploreClient({
           type="button"
           onClick={() => {
             setSavedOnly(false);
+            setReactBitsCat(null);
             setCategory("");
             if (closeOnSelect) setMobileDrawerOpen(false);
           }}
           className={`flex w-full items-center justify-between rounded-xl border px-3 py-2 text-[12.5px] font-bold transition ${
-            !savedOnly && !category
+            !savedOnly && !reactBitsCat && !category
               ? "border-slate-900 bg-[#f4efe3] text-slate-950 studio-shadow-sm"
               : "border-transparent text-slate-600 hover:border-slate-200 hover:bg-slate-50 hover:text-slate-950"
           }`}
@@ -347,11 +356,12 @@ export function ExploreClient({
           type="button"
           onClick={() => {
             setSavedOnly(true);
+            setReactBitsCat(null);
             setCategory("");
             if (closeOnSelect) setMobileDrawerOpen(false);
           }}
           className={`flex w-full items-center justify-between rounded-xl border px-3 py-2 text-[12.5px] font-bold transition ${
-            savedOnly
+            savedOnly && !reactBitsCat
               ? "border-slate-900 bg-[#edf2f5] text-slate-950 studio-shadow-sm"
               : "border-transparent text-slate-600 hover:border-slate-200 hover:bg-slate-50 hover:text-slate-950"
           }`}
@@ -410,7 +420,7 @@ export function ExploreClient({
               {!isCol && (
                 <div className="mt-1 space-y-0.5">
                   {visibleSlugs.map((slug) => {
-                    const active = !savedOnly && category === slug;
+                    const active = !savedOnly && !reactBitsCat && category === slug;
                     const cnt = verifiedCategories[slug] || 0;
                     return (
                       <button
@@ -418,6 +428,7 @@ export function ExploreClient({
                         type="button"
                         onClick={() => {
                           setSavedOnly(false);
+                          setReactBitsCat(null);
                           setCategory(slug);
                           if (closeOnSelect) setMobileDrawerOpen(false);
                         }}
@@ -439,6 +450,49 @@ export function ExploreClient({
             </div>
           );
         })}
+
+        {/* React Bits Section (right after Categories) */}
+        <div className="border-t border-slate-900/10 pt-3.5">
+          <div className="flex items-center justify-between px-2 py-1 font-mono text-[10.5px] font-bold uppercase tracking-wider text-slate-900">
+            <span className="flex items-center gap-1.5">
+              <Sparkles className="h-3 w-3 text-[#b58d37]" /> REACT BITS
+            </span>
+            <span className="text-[10px] text-slate-400">237</span>
+          </div>
+          <div className="mt-1 space-y-0.5">
+            {[
+              ["all", "All React Bits", 237],
+              ["backgrounds", "Backgrounds", 66],
+              ["micro", "Micro Interactions", 50],
+              ["components", "Components", 49],
+              ["animations", "Animations", 39],
+              ["text-animations", "Text Animations", 33],
+            ].map(([slug, label, cnt]) => {
+              const s = String(slug);
+              const active = reactBitsCat === s;
+              return (
+                <button
+                  key={s}
+                  type="button"
+                  onClick={() => {
+                    setSavedOnly(false);
+                    setCategory("");
+                    setReactBitsCat(s);
+                    if (closeOnSelect) setMobileDrawerOpen(false);
+                  }}
+                  className={`flex w-full items-center justify-between rounded-lg px-2.5 py-1.5 text-[12.5px] transition ${
+                    active
+                      ? "border border-slate-900 bg-[#f4efe3] font-bold text-slate-950"
+                      : "font-medium text-slate-600 hover:bg-slate-100 hover:text-slate-950"
+                  }`}
+                >
+                  <span className="truncate">{label}</span>
+                  <span className="font-mono text-[10px] text-slate-400">{cnt}</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
       </div>
     </>
   );
@@ -483,6 +537,13 @@ export function ExploreClient({
 
       {/* Main Content */}
       <main className="px-4 py-7 sm:px-8">
+        {reactBitsCat !== null ? (
+          <ReactBitsPanel
+            activeSubCat={reactBitsCat}
+            onSelectSubCat={(c) => setReactBitsCat(c)}
+          />
+        ) : (
+        <>
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <span className="inline-flex items-center gap-1.5 rounded-md border border-slate-900/15 bg-[#f4efe3] px-2.5 py-0.5 font-mono text-[10.5px] font-bold uppercase tracking-wider text-slate-950">
@@ -543,7 +604,16 @@ export function ExploreClient({
               ref={searchInputRef}
               type="search"
               value={query}
-              onChange={(e) => setQuery(e.target.value)}
+              onChange={(e) => {
+                const next = e.target.value;
+                setQuery(next);
+                if (next.trim()) {
+                  if (category) setCategory("");
+                  if (savedOnly) setSavedOnly(false);
+                  if (tier !== "all") setTier("all");
+                  if (cliOnly) setCliOnly(false);
+                }
+              }}
               placeholder={`Search all ${totalVerified.toLocaleString()} verified components...`}
               className="h-9 w-full rounded-lg border border-slate-900/10 bg-slate-50 pl-9 pr-14 text-[13px] font-medium text-slate-950 placeholder:text-slate-400 outline-none focus:border-slate-900 focus:bg-white"
             />
@@ -595,26 +665,6 @@ export function ExploreClient({
                 </button>
               ))}
             </div>
-
-
-            <button
-              type="button"
-              onClick={() => setPreviewOnly((p) => !p)}
-              aria-pressed={previewOnly}
-              title={
-                previewOnly
-                  ? "Showing 100% real captured UI cards only. Click to include uncaptured items."
-                  : "Showing all items including uncaptured fallbacks. Click to show real UI cards only."
-              }
-              className={`inline-flex h-9 items-center gap-1.5 rounded-lg border px-3 text-[12px] font-bold transition ${
-                previewOnly
-                  ? "border-slate-900 bg-[#f4efe3] text-slate-950 studio-shadow-sm"
-                  : "border-slate-900 bg-white text-slate-900 hover:bg-slate-100"
-              }`}
-            >
-              <ImageIcon className="h-3.5 w-3.5" />
-              {previewOnly ? "Real Previews Only" : "Showing Uncaptured"}
-            </button>
 
 
             <button
@@ -721,20 +771,11 @@ export function ExploreClient({
             <p className="mt-1 text-[13.5px] text-slate-500">
               {savedOnly
                 ? "Hover any card and click the bookmark icon to save it here."
-                : previewOnly
-                  ? "No captured previews match these filters yet — you can include uncaptured items."
-                  : "Try clearing search or switching tier/category."}
+                : "Try clearing search or switching tier/category."}
             </p>
-            {!savedOnly && previewOnly && (
-              <button
-                type="button"
-                onClick={() => setPreviewOnly(false)}
-                className="mt-4 inline-flex h-9 items-center gap-1.5 rounded-lg border border-slate-900/15 bg-[#f4efe3] px-4 text-[12px] font-bold text-slate-950 transition hover:bg-[#edf2f5]"
-              >
-                Include Uncaptured Items
-              </button>
-            )}
           </div>
+        )}
+        </>
         )}
       </main>
     </div>

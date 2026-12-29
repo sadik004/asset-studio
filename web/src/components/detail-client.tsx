@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import {
   Check,
   Code2,
@@ -24,24 +23,78 @@ const PREVIEW_READY_TIMEOUT_MS = 12000;
 const PREVIEW_PING_INTERVAL_MS = 600;
 const PREVIEW_LEGACY_REVEAL_MS = 3500;
 
+const DESKTOP_LOGICAL_WIDTH = 1280;
+const DESKTOP_MIN_LOGICAL_HEIGHT = 720;
+const DESKTOP_VISUAL_HEIGHT = 560;
+const COMPACT_VISUAL_HEIGHT = 540;
+const MIN_SCALE_FACTOR = 0.25;
+
 export function DetailClient({ item }: { item: CatalogComponent }) {
   const [tab, setTab] = useState<"preview" | "code">("preview");
   const [viewport, setViewport] = useState<"desktop" | "tablet" | "mobile">("desktop");
-  const [canvasTheme, setCanvasTheme] = useState<"light" | "dark">("light");
+  const [canvasTheme, setCanvasTheme] = useState<"light" | "dark">("dark");
+  const [stageWidth, setStageWidth] = useState<number>(DESKTOP_LOGICAL_WIDTH);
   const [iframeLoaded, setIframeLoaded] = useState(false);
   const [previewReady, setPreviewReady] = useState(false);
   const [previewErr, setPreviewErr] = useState<string | null>(null);
   const [retryNonce, setRetryNonce] = useState(0);
   const [copiedCli, setCopiedCli] = useState(false);
   const [copiedCode, setCopiedCode] = useState(false);
+
   const iframeRef = useRef<HTMLIFrameElement>(null);
+  const stageContainerRef = useRef<HTMLDivElement>(null);
   const sentVisibleForRef = useRef<string | null>(null);
+  const pendingReplayRef = useRef<boolean>(false);
   const previewPhaseRef = useRef<"loading" | "ready" | "failed">("loading");
   const emptyGraceTimerRef = useRef<number | null>(null);
 
   const previewUrl = `/api/preview/${encodeURIComponent(item.id)}?theme=${canvasTheme}`;
   const previewInstanceKey = `${previewUrl}#${retryNonce}`;
   const showSnapshotFallback = Boolean(previewErr && item.thumbnail_url);
+
+  const isDesktop = viewport === "desktop";
+  const scaleFactor = isDesktop
+    ? stageWidth > 0
+      ? Math.min(1, Math.max(MIN_SCALE_FACTOR, stageWidth / DESKTOP_LOGICAL_WIDTH))
+      : 1
+    : 1;
+  const desktopLogicalHeight = Math.max(
+    DESKTOP_MIN_LOGICAL_HEIGHT,
+    Math.round(DESKTOP_VISUAL_HEIGHT / scaleFactor),
+  );
+  const desktopVisualHeight = Math.round(desktopLogicalHeight * scaleFactor);
+
+  // Measure desktop stage width so the iframe renders at true 1280px logical width and scales proportionally
+  useEffect(() => {
+    if (tab !== "preview" || viewport !== "desktop") return;
+    const node = stageContainerRef.current;
+    if (!node) return;
+
+    const updateWidth = () => {
+      const nextWidth = Math.round(node.getBoundingClientRect().width);
+      if (nextWidth > 0) {
+        setStageWidth((prev) => (prev === nextWidth ? prev : nextWidth));
+      }
+    };
+
+    updateWidth();
+
+    if (typeof ResizeObserver === "function") {
+      const observer = new ResizeObserver((entries) => {
+        const entry = entries[0];
+        if (!entry) return;
+        const measured = Math.round(entry.contentRect.width);
+        if (measured > 0) {
+          setStageWidth((prev) => (prev === measured ? prev : measured));
+        }
+      });
+      observer.observe(node);
+      return () => observer.disconnect();
+    }
+
+    window.addEventListener("resize", updateWidth);
+    return () => window.removeEventListener("resize", updateWidth);
+  }, [tab, viewport]);
 
   useEffect(() => {
     previewPhaseRef.current = "loading";
@@ -54,6 +107,7 @@ export function DetailClient({ item }: { item: CatalogComponent }) {
     setPreviewErr(null);
     setRetryNonce(0);
     sentVisibleForRef.current = null;
+    pendingReplayRef.current = false;
   }, [item.id]);
 
   useEffect(() => {
@@ -137,18 +191,27 @@ export function DetailClient({ item }: { item: CatalogComponent }) {
     return () => window.clearInterval(interval);
   }, [tab, item.id, canvasTheme, retryNonce, iframeLoaded, previewReady, previewErr]);
 
-  // Notify iframe ONCE when loading overlay hides so entrance animations play visibly
+  // Notify iframe ONCE when loading overlay hides so entrance animations play visibly,
+  // and flush any replay request queued before the iframe became ready.
   useEffect(() => {
     if (tab !== "preview" || !iframeLoaded || !previewReady || previewErr) return;
-    if (sentVisibleForRef.current === previewInstanceKey) return;
-    sentVisibleForRef.current = previewInstanceKey;
-    try {
-      iframeRef.current?.contentWindow?.postMessage(
-        { type: "preview-visible", componentId: item.id },
-        "*",
-      );
-    } catch {
-      // ignore cross-origin transient errors
+    const win = iframeRef.current?.contentWindow;
+    if (!win) return;
+    if (sentVisibleForRef.current !== previewInstanceKey) {
+      sentVisibleForRef.current = previewInstanceKey;
+      try {
+        win.postMessage({ type: "preview-visible", componentId: item.id }, "*");
+      } catch {
+        // ignore cross-origin transient errors
+      }
+    }
+    if (pendingReplayRef.current) {
+      pendingReplayRef.current = false;
+      try {
+        win.postMessage({ type: "preview-replay", componentId: item.id }, "*");
+      } catch {
+        // ignore cross-origin transient errors
+      }
     }
   }, [tab, item.id, previewInstanceKey, iframeLoaded, previewReady, previewErr]);
 
@@ -177,6 +240,7 @@ export function DetailClient({ item }: { item: CatalogComponent }) {
       emptyGraceTimerRef.current = null;
     }
     sentVisibleForRef.current = null;
+    pendingReplayRef.current = false;
     setPreviewErr(null);
     setPreviewReady(false);
     setIframeLoaded(false);
@@ -185,7 +249,7 @@ export function DetailClient({ item }: { item: CatalogComponent }) {
 
   const handleReplayMotion = () => {
     const win = iframeRef.current?.contentWindow;
-    if (previewReady && iframeLoaded && !previewErr && win) {
+    if (iframeLoaded && !previewErr && win) {
       try {
         win.postMessage({ type: "preview-replay", componentId: item.id }, "*");
         return;
@@ -193,11 +257,29 @@ export function DetailClient({ item }: { item: CatalogComponent }) {
         // Fall through to full iframe reload if postMessage fails
       }
     }
+    if (!previewErr && !iframeLoaded) {
+      pendingReplayRef.current = true;
+      return;
+    }
     handleRetryLive();
   };
 
+  const handleToggleCanvasTheme = () => {
+    previewPhaseRef.current = "loading";
+    if (emptyGraceTimerRef.current !== null) {
+      window.clearTimeout(emptyGraceTimerRef.current);
+      emptyGraceTimerRef.current = null;
+    }
+    sentVisibleForRef.current = null;
+    pendingReplayRef.current = false;
+    setIframeLoaded(false);
+    setPreviewReady(false);
+    setPreviewErr(null);
+    setCanvasTheme((t) => (t === "light" ? "dark" : "light"));
+  };
+
   const widthClass =
-    viewport === "mobile" ? "max-w-[390px]" : viewport === "tablet" ? "max-w-[768px]" : "w-full";
+    viewport === "mobile" ? "max-w-[390px] w-full" : viewport === "tablet" ? "max-w-[768px] w-full" : "w-full";
 
   const copyCli = async () => {
     if (!item.cli_install_cmd) return;
@@ -220,6 +302,8 @@ export function DetailClient({ item }: { item: CatalogComponent }) {
       // clipboard unavailable
     }
   };
+
+  const canvasBgClass = canvasTheme === "light" ? "bg-white" : "bg-[#090d16]";
 
   return (
     <div className="space-y-5">
@@ -257,7 +341,7 @@ export function DetailClient({ item }: { item: CatalogComponent }) {
                 <button
                   type="button"
                   onClick={() => setViewport("desktop")}
-                  title="Desktop"
+                  title="Desktop (1280px logical width)"
                   className={`rounded p-1.5 ${viewport === "desktop" ? "bg-[#f4efe3] text-slate-950" : "text-slate-500"}`}
                 >
                   <Monitor className="h-3.5 w-3.5" />
@@ -265,7 +349,7 @@ export function DetailClient({ item }: { item: CatalogComponent }) {
                 <button
                   type="button"
                   onClick={() => setViewport("tablet")}
-                  title="Tablet"
+                  title="Tablet (768px)"
                   className={`rounded p-1.5 ${viewport === "tablet" ? "bg-[#f4efe3] text-slate-950" : "text-slate-500"}`}
                 >
                   <Tablet className="h-3.5 w-3.5" />
@@ -273,7 +357,7 @@ export function DetailClient({ item }: { item: CatalogComponent }) {
                 <button
                   type="button"
                   onClick={() => setViewport("mobile")}
-                  title="Mobile"
+                  title="Mobile (390px)"
                   className={`rounded p-1.5 ${viewport === "mobile" ? "bg-[#f4efe3] text-slate-950" : "text-slate-500"}`}
                 >
                   <Smartphone className="h-3.5 w-3.5" />
@@ -321,17 +405,14 @@ export function DetailClient({ item }: { item: CatalogComponent }) {
         <div className="relative overflow-hidden rounded-2xl border border-slate-200/90 bg-slate-950/95 p-2.5 studio-shadow">
           <div className="mb-2 flex items-center justify-between px-1.5 text-[11px] font-mono text-slate-400">
             <span>
-              {viewport.toUpperCase()} · {showSnapshotFallback ? "VERIFIED SNAPSHOT" : "LIVE SANDBOX"}
+              {viewport.toUpperCase()}
+              {isDesktop ? ` · ${DESKTOP_LOGICAL_WIDTH}×${desktopLogicalHeight}` : viewport === "tablet" ? " · 768px" : " · 390px"}
+              {" · "}
+              {showSnapshotFallback ? "VERIFIED SNAPSHOT" : "LIVE SANDBOX"}
             </span>
             <button
               type="button"
-              onClick={() => {
-                sentVisibleForRef.current = null;
-                setIframeLoaded(false);
-                setPreviewReady(false);
-                setPreviewErr(null);
-                setCanvasTheme((t) => (t === "light" ? "dark" : "light"));
-              }}
+              onClick={handleToggleCanvasTheme}
               className="inline-flex items-center gap-1.5 rounded-md border border-white/15 bg-white/5 px-2 py-0.5 text-[11px] font-medium text-slate-200 transition hover:bg-white/10"
             >
               {canvasTheme === "light" ? (
@@ -342,13 +423,12 @@ export function DetailClient({ item }: { item: CatalogComponent }) {
               {canvasTheme === "light" ? "Light Canvas" : "Dark Canvas"}
             </button>
           </div>
-          <div className="flex justify-center">
-            <motion.div
-              layout
-              transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-              className={`relative h-[540px] overflow-hidden rounded-xl border border-white/10 ${
-                canvasTheme === "light" ? "bg-white" : "bg-[#141413]"
-              } ${widthClass}`}
+          <div ref={stageContainerRef} className="flex w-full justify-center">
+            <div
+              className={`relative overflow-hidden rounded-xl border border-white/10 ${canvasBgClass} ${widthClass}`}
+              style={{
+                height: isDesktop ? `${desktopVisualHeight}px` : `${COMPACT_VISUAL_HEIGHT}px`,
+              }}
             >
               {showSnapshotFallback ? (
                 <div className="relative flex h-full w-full items-center justify-center bg-[#090c14] p-4">
@@ -405,7 +485,7 @@ export function DetailClient({ item }: { item: CatalogComponent }) {
                   )}
                   <iframe
                     ref={iframeRef}
-                    key={`${previewUrl}#${retryNonce}`}
+                    key={previewInstanceKey}
                     src={previewUrl}
                     title={`Live preview of ${item.name}`}
                     onLoad={() => {
@@ -419,12 +499,28 @@ export function DetailClient({ item }: { item: CatalogComponent }) {
                         // ignore
                       }
                     }}
-                    className="h-full w-full border-0 bg-transparent"
+                    style={
+                      isDesktop
+                        ? {
+                            width: `${DESKTOP_LOGICAL_WIDTH}px`,
+                            height: `${desktopLogicalHeight}px`,
+                            transform: `scale(${scaleFactor})`,
+                            transformOrigin: "top left",
+                            position: "absolute",
+                            top: 0,
+                            left: 0,
+                          }
+                        : {
+                            width: "100%",
+                            height: "100%",
+                          }
+                    }
+                    className="border-0 bg-transparent"
                     sandbox="allow-scripts allow-forms"
                   />
                 </>
               )}
-            </motion.div>
+            </div>
           </div>
         </div>
       ) : (

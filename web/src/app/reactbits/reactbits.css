@@ -1,0 +1,208 @@
+.rb-theme {
+  --rb-canvas: #060010;
+  --rb-stage: #06040d;
+  --rb-surface: #0d0716;
+  --rb-surface-2: #130b20;
+  --rb-control: #1a1128;
+  --rb-border: #271e37;
+  --rb-border-hover: rgba(180, 151, 207, 0.34);
+  --rb-brand: #5227ff;
+  --rb-brand-glow: rgba(82, 39, 255, 0.35);
+  --rb-lavender: #b497cf;
+  --rb-magenta: #b84dff;
+  --rb-pink: #ff9ffc;
+  --rb-ink: #ffffff;
+  --rb-ink-soft: #ececef;
+  --rb-ink-muted: #9e95b0;
+
+  background-color: var(--rb-canvas);
+  color: var(--rb-ink);
+  font-family: var(--font-figtree), var(--font-inter), system-ui, sans-serif;
+}
+
+.rb-theme ::selection {
+  background: rgba(82, 39, 255, 0.45);
+  color: #ffffff;
+}
+
+.rb-aurora-bg {
+  background-color: #060010;
+  background-image:
+    radial-gradient(ellipse 70% 50% at 50% -10%, rgba(82, 39, 255, 0.42), transparent 72%),
+    radial-gradient(ellipse 46% 34% at 84% 12%, rgba(184, 77, 255, 0.24), transparent 68%),
+    radial-gradient(ellipse 40% 30% at 14% 20%, rgba(255, 159, 252, 0.16), transparent 65%);
+}
+
+.rb-dot-grid {
+  background-image: radial-gradient(rgba(180, 151, 207, 0.22) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.rb-dot-grid-light {
+  background-image: radial-gradient(rgba(39, 30, 55, 0.16) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.rb-headline-gradient {
+  background: linear-gradient(180deg, #ffffff 15%, #e2d4f8 72%, #b497cf 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.rb-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.rb-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.rb-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(180, 151, 207, 0.18);
+  border-radius: 9999px;
+}
+
+.rb-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(180, 151, 207, 0.35);
+}
+
+/* 0ms Compositor-Only Animated Obsidian-Aurora Hero Backdrop */
+@keyframes rb-aurora-drift-a {
+  0%,
+  100% {
+    transform: translate3d(-6%, -4%, 0) scale(1) rotate(-4deg);
+  }
+  50% {
+    transform: translate3d(7%, 5%, 0) scale(1.12) rotate(3deg);
+  }
+}
+
+@keyframes rb-aurora-drift-b {
+  0%,
+  100% {
+    transform: translate3d(5%, -6%, 0) scale(1.06) rotate(4deg);
+  }
+  50% {
+    transform: translate3d(-7%, 6%, 0) scale(0.96) rotate(-3deg);
+  }
+}
+
+@keyframes rb-aurora-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.rb-aurora-mesh {
+  position: absolute;
+  inset: -20%;
+  pointer-events: none;
+  filter: blur(72px);
+  will-change: transform, opacity;
+}
+
+.rb-aurora-mesh--a {
+  background:
+    radial-gradient(ellipse 52% 42% at 28% 24%, rgba(82, 39, 255, 0.52), transparent 68%),
+    radial-gradient(ellipse 38% 32% at 62% 18%, rgba(6, 182, 212, 0.22), transparent 66%);
+  animation: rb-aurora-drift-a 16s ease-in-out infinite;
+}
+
+.rb-aurora-mesh--b {
+  background:
+    radial-gradient(ellipse 48% 38% at 72% 30%, rgba(184, 77, 255, 0.42), transparent 68%),
+    radial-gradient(ellipse 36% 28% at 40% 42%, rgba(255, 159, 252, 0.20), transparent 64%);
+  animation:
+    rb-aurora-drift-b 21s ease-in-out infinite,
+    rb-aurora-pulse 9s ease-in-out infinite;
+}
+
+.rb-hero-preset-iridescence .rb-aurora-mesh--a {
+  background:
+    radial-gradient(ellipse 52% 42% at 28% 24%, rgba(6, 182, 212, 0.46), transparent 68%),
+    radial-gradient(ellipse 38% 32% at 62% 18%, rgba(255, 159, 252, 0.30), transparent 66%);
+}
+
+.rb-hero-preset-silk .rb-aurora-mesh--a {
+  background:
+    radial-gradient(ellipse 56% 42% at 32% 24%, rgba(124, 58, 237, 0.48), transparent 68%),
+    radial-gradient(ellipse 40% 34% at 68% 26%, rgba(180, 151, 207, 0.28), transparent 66%);
+}
+
+/* Generative Bento Card & Boot Shimmer Animations */
+@keyframes rb-gen-aurora-drift {
+  0%,
+  100% {
+    transform: translate3d(-4%, -2%, 0) scale(1.04) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(4%, 3%, 0) scale(1.1) rotate(6deg);
+  }
+}
+
+@keyframes rb-gen-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rb-shimmer-sweep {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.rb-gen-aurora {
+  background:
+    radial-gradient(
+      ellipse 65% 55% at 28% 35%,
+      color-mix(in srgb, var(--rb-accent, #5227ff) 45%, transparent),
+      transparent 65%
+    ),
+    radial-gradient(
+      ellipse 60% 55% at 72% 68%,
+      color-mix(in srgb, var(--rb-secondary, #b84dff) 38%, transparent),
+      transparent 65%
+    );
+  filter: blur(22px);
+  animation: rb-gen-aurora-drift 10s ease-in-out infinite;
+}
+
+.rb-gen-spin-slow {
+  animation: rb-gen-spin 18s linear infinite;
+}
+
+.rb-gen-spin-reverse {
+  animation: rb-gen-spin 11s linear infinite reverse;
+}
+
+.rb-shimmer {
+  background-image: linear-gradient(
+    110deg,
+    rgba(6, 0, 16, 0.35) 20%,
+    rgba(180, 151, 207, 0.14) 50%,
+    rgba(6, 0, 16, 0.35) 80%
+  );
+  background-size: 200% 100%;
+  animation: rb-shimmer-sweep 1.6s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rb-aurora-mesh--a,
+  .rb-aurora-mesh--b,
+  .rb-gen-aurora,
+  .rb-gen-spin-slow,
+  .rb-gen-spin-reverse,
+  .rb-shimmer {
+    animation: none;
+  }
+}

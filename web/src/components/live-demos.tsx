@@ -21,7 +21,45 @@ import {
 import { useState } from "react";
 
 /** 1. Live Interactive AI Chat Demo */
-export function AiChatDemo() {
+export function AiChatDemo({ light = false }: { light?: boolean } = {}) {
+  if (light) {
+    return (
+      <div className="flex h-full w-full flex-col justify-between bg-slate-50 p-4 text-slate-950">
+        <div className="flex items-center justify-between border-b border-slate-200 pb-2">
+          <div className="flex items-center gap-1.5 text-[11.5px] font-bold text-slate-800">
+            <span className="h-2 w-2 rounded-full bg-emerald-500" />
+            Assistant · Ready
+          </div>
+          <span className="rounded border border-slate-900 bg-[#7dd3fc] px-1.5 py-0.5 font-mono text-[9.5px] font-bold text-slate-950">
+            AI
+          </span>
+        </div>
+
+        <div className="my-2 space-y-2">
+          <div className="ml-auto max-w-[82%] rounded-xl rounded-br-sm border border-slate-900 bg-[#fde047] px-3 py-1.5 text-[11px] font-semibold text-slate-950">
+            Build a pricing card with motion
+          </div>
+          <motion.div
+            initial={{ opacity: 0.85 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 1.4, repeat: Infinity, repeatType: "reverse" }}
+            className="max-w-[92%] rounded-xl rounded-bl-sm border border-slate-200 bg-white px-3 py-2 text-[11px] leading-relaxed text-slate-700"
+          >
+            <span className="font-mono font-bold text-emerald-600">✓</span> Generated{" "}
+            <span className="font-mono font-semibold text-slate-950">PricingCard.tsx</span> with
+            spring toggle &amp; Tailwind tokens.
+          </motion.div>
+        </div>
+
+        <div className="flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-2.5 py-1.5">
+          <span className="flex-1 text-[11px] text-slate-400">Ask to refine layout...</span>
+          <span className="flex h-5 w-5 items-center justify-center rounded-md bg-slate-950 text-white">
+            <Send className="h-2.5 w-2.5" />
+          </span>
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="flex h-full w-full flex-col justify-between bg-[#0a0a0e] p-4 text-zinc-100">
       <div className="flex items-center justify-between border-b border-white/[0.06] pb-2">
@@ -57,7 +95,7 @@ export function AiChatDemo() {
 }
 
 /** 2. Live Dashboard Analytics & Bar Chart Demo */
-export function DashboardDemo() {
+export function DashboardDemo({ light = false }: { light?: boolean } = {}) {
   const bars = [
     { label: "M", val: 42 },
     { label: "T", val: 68 },
@@ -67,6 +105,43 @@ export function DashboardDemo() {
     { label: "S", val: 96 },
     { label: "S", val: 81 },
   ];
+  if (light) {
+    return (
+      <div className="flex h-full w-full flex-col justify-between bg-slate-50 p-4 text-slate-950">
+        <div className="flex items-start justify-between">
+          <div>
+            <div className="font-mono text-[10px] font-bold uppercase tracking-wider text-slate-500">
+              Monthly Revenue
+            </div>
+            <div className="font-heading mt-0.5 text-2xl font-extrabold tracking-tight tabular-nums text-slate-950">
+              $48,920
+            </div>
+          </div>
+          <span className="inline-flex items-center gap-1 rounded-md border border-slate-900 bg-[#fde047] px-2 py-0.5 font-mono text-[10.5px] font-bold text-slate-950">
+            <TrendingUp className="h-3 w-3" /> +24.8%
+          </span>
+        </div>
+
+        <div className="mt-2 flex h-32 items-end gap-2 rounded-xl border border-slate-200 bg-white p-3">
+          {bars.map((b, i) => (
+            <div key={i} className="flex h-full flex-1 flex-col items-center justify-end gap-1.5">
+              <motion.div
+                initial={{ height: "0%" }}
+                animate={{ height: `${b.val}%` }}
+                transition={{ duration: 0.7, delay: i * 0.06, ease: [0.22, 1, 0.36, 1] }}
+                className={`w-full rounded-t-md border border-slate-900 ${
+                  i % 2 === 0 ? "bg-[#7dd3fc]" : "bg-[#fde047]"
+                }`}
+              />
+              <span className="font-mono text-[9.5px] font-semibold text-slate-500">
+                {b.label}
+              </span>
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="flex h-full w-full flex-col justify-between bg-[#0a0a0e] p-4 text-zinc-100">
       <div className="flex items-start justify-between">
@@ -159,12 +234,44 @@ export function PricingDemo() {
 }
 
 /** 5. Live Command Palette (⌘K) Demo */
-export function CommandDemo() {
+export function CommandDemo({ light = false }: { light?: boolean } = {}) {
   const rows = [
     { icon: Terminal, label: "Install pricing-card", key: "↵" },
     { icon: Layers, label: "Browse 3D shaders", key: "⌘S" },
     { icon: Compass, label: "Open Vite sandbox", key: "⌘L" },
   ];
+  if (light) {
+    return (
+      <div className="flex h-full w-full items-center justify-center bg-slate-50 p-3.5 text-slate-950">
+        <div className="w-full max-w-[260px] overflow-hidden rounded-xl border-2 border-slate-900 bg-white studio-shadow-sm">
+          <div className="flex items-center gap-2 border-b border-slate-200 px-3 py-2 text-[11px] font-medium text-slate-500">
+            <Search className="h-3.5 w-3.5 text-slate-400" />
+            <span className="flex-1">Type a command...</span>
+            <span className="rounded border border-slate-300 bg-slate-50 px-1.5 py-0.5 font-mono text-[9px] font-bold text-slate-700">
+              ⌘K
+            </span>
+          </div>
+          <div className="p-1.5 space-y-1">
+            {rows.map(({ icon: Icon, label, key }, i) => (
+              <div
+                key={label}
+                className={`flex items-center justify-between rounded-lg px-2.5 py-1.5 text-[11px] font-semibold ${
+                  i === 0
+                    ? "border border-slate-900 bg-[#fde047] text-slate-950"
+                    : "text-slate-700"
+                }`}
+              >
+                <span className="flex items-center gap-2">
+                  <Icon className="h-3.5 w-3.5" /> {label}
+                </span>
+                <span className="font-mono text-[9.5px] opacity-70">{key}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="flex h-full w-full items-center justify-center bg-[#08080c] p-3.5 text-zinc-100">
       <div className="w-full max-w-[245px] overflow-hidden rounded-xl border border-white/15 bg-[#121218] shadow-2xl">

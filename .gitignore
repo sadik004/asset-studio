@@ -5,7 +5,10 @@ web/.next/
 __pycache__/
 *.py[cod]
 *.bak
+*.bak.*
 *.r*.bak
+tsconfig.tsbuildinfo
+reactbits_missing_ids.json
 *.log
 *.db
 *.mp4

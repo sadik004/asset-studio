@@ -1,0 +1,3352 @@
+{
+  "total_components": 237,
+  "total_source_files": 237,
+  "categories": {
+    "text-animations": 33,
+    "animations": 39,
+    "components": 49,
+    "micro": 50,
+    "backgrounds": 66
+  },
+  "components": [
+    {
+      "id": "reactbits__animations__animatedcontent-ts-tw",
+      "slug": "animated-content",
+      "title": "AnimatedContent",
+      "category": "animations",
+      "description": "Wrapper that reveals its content on scroll with slides, blur, 3D tilts, soft wipes and staggered children.",
+      "dependencies": [
+        "gsap@^3.13.0"
+      ],
+      "line_count": 250,
+      "files": [
+        "animations/AnimatedContent/AnimatedContent.tsx"
+      ],
+      "registry_json": "registry/animated-content.json"
+    },
+    {
+      "id": "reactbits__animations__blobcursor-ts-tw",
+      "slug": "blob-cursor",
+      "title": "BlobCursor",
+      "category": "animations",
+      "description": "Liquid metal blob cursor that stretches, sloshes and bursts into droplets, in chrome, jelly, pearl or ink.",
+      "dependencies": [
+        "three@^0.180.0"
+      ],
+      "line_count": 960,
+      "files": [
+        "animations/BlobCursor/BlobCursor.tsx"
+      ],
+      "registry_json": "registry/blob-cursor.json"
+    },
+    {
+      "id": "reactbits__animations__clickspark-ts-tw",
+      "slug": "click-spark",
+      "title": "ClickSpark",
+      "category": "animations",
+      "description": "Bursts of sparks at every click, as dashes, comets, dots or stars, that can spill around buttons.",
+      "dependencies": [],
+      "line_count": 484,
+      "files": [
+        "animations/ClickSpark/ClickSpark.tsx"
+      ],
+      "registry_json": "registry/click-spark.json"
+    },
+    {
+      "id": "reactbits__animations__crosshair-ts-tw",
+      "slug": "crosshair",
+      "title": "Crosshair",
+      "category": "animations",
+      "description": "Crosshair cursor with live coordinates that locks onto links and buttons and measures them.",
+      "dependencies": [],
+      "line_count": 484,
+      "files": [
+        "animations/Crosshair/Crosshair.tsx"
+      ],
+      "registry_json": "registry/crosshair.json"
+    },
+    {
+      "id": "reactbits__animations__crystalizedball-ts-tw",
+      "slug": "crystalized-ball",
+      "title": "CrystalizedBall",
+      "category": "animations",
+      "description": "A glass ball with a crackling electric rim and glowing dust that swirls with the cursor.",
+      "dependencies": [
+        "ogl@^1.0.11"
+      ],
+      "line_count": 1565,
+      "files": [
+        "animations/CrystalizedBall/CrystalizedBall.tsx"
+      ],
+      "registry_json": "registry/crystalized-ball.json"
+    },
+    {
+      "id": "reactbits__animations__cubes-ts-tw",
+      "slug": "cubes",
+      "title": "Cubes",
+      "category": "animations",
+      "description": "A grid of outlined 3D cubes that turn to face the cursor, spin when swept and ripple on click.",
+      "dependencies": [],
+      "line_count": 736,
+      "files": [
+        "animations/Cubes/Cubes.tsx"
+      ],
+      "registry_json": "registry/cubes.json"
+    },
+    {
+      "id": "reactbits__animations__cursorgrid-ts-tw",
+      "slug": "cursor-grid",
+      "title": "CursorGrid",
+      "category": "animations",
+      "description": "A crisp grid whose cells light up and fade behind the cursor, with grid styles, tiles and click pulses.",
+      "dependencies": [],
+      "line_count": 662,
+      "files": [
+        "animations/CursorGrid/CursorGrid.tsx"
+      ],
+      "registry_json": "registry/cursor-grid.json"
+    },
+    {
+      "id": "reactbits__animations__ditherveil-ts-tw",
+      "slug": "dither-veil",
+      "title": "DitherVeil",
+      "category": "animations",
+      "description": "A 1-bit dithered photo the cursor burns through to full colour, knitting back cell by cell.",
+      "dependencies": [
+        "ogl@^1.0.11"
+      ],
+      "line_count": 869,
+      "files": [
+        "animations/DitherVeil/DitherVeil.tsx"
+      ],
+      "registry_json": "registry/dither-veil.json"
+    },
+    {
+      "id": "reactbits__animations__elasticmesh-ts-tw",
+      "slug": "elastic-mesh",
+      "title": "ElasticMesh",
+      "category": "animations",
+      "description": "Turns text or any logo into a puffy inflated shape you can press, poke and stretch like jelly.",
+      "dependencies": [],
+      "line_count": 1446,
+      "files": [
+        "animations/ElasticMesh/ElasticMesh.tsx"
+      ],
+      "registry_json": "registry/elastic-mesh.json"
+    },
+    {
+      "id": "reactbits__animations__electricborder-ts-tw",
+      "slug": "electric-border",
+      "title": "ElectricBorder",
+      "category": "animations",
+      "description": "Wraps any element in crackling strands of current that surge near the cursor and leap off in sparks.",
+      "dependencies": [],
+      "line_count": 851,
+      "files": [
+        "animations/ElectricBorder/ElectricBorder.tsx"
+      ],
+      "registry_json": "registry/electric-border.json"
+    },
+    {
+      "id": "reactbits__animations__electriclogo-ts-tw",
+      "slug": "electric-logo",
+      "title": "ElectricLogo",
+      "category": "animations",
+      "description": "Turns any logo into a living lightning outline, with arcs that leap off its edges.",
+      "dependencies": [
+        "ogl@^1.0.11"
+      ],
+      "line_count": 1098,
+      "files": [
+        "animations/ElectricLogo/ElectricLogo.tsx"
+      ],
+      "registry_json": "registry/electric-logo.json"
+    },
+    {
+      "id": "reactbits__animations__fadecontent-ts-tw",
+      "slug": "fade-content",
+      "title": "FadeContent",
+      "category": "animations",
+      "description": "Wrapper that fades content in on scroll, plain or out of focus, from washed-out gray, or through grain, mist and pixel blocks.",
+      "dependencies": [
+        "gsap@^3.13.0"
+      ],
+      "line_count": 416,
+      "files": [
+        "animations/FadeContent/FadeContent.tsx"
+      ],
+      "registry_json": "registry/fade-content.json"
+    },
+    {
+      "id": "reactbits__animations__ghostcursor-ts-tw",
+      "slug": "ghost-cursor",
+      "title": "GhostCursor",
+      "category": "animations",
+      "description": "A ghost of glowing smoke that floats after the cursor and curls away as it rises.",
+      "dependencies": [],
+      "line_count": 1019,
+      "files": [
+        "animations/GhostCursor/GhostCursor.tsx"
+      ],
+      "registry_json": "registry/ghost-cursor.json"
+    },
+    {
+      "id": "reactbits__animations__glarehover-ts-tw",
+      "slug": "glare-hover",
+      "title": "GlareHover",
+      "category": "animations",
+      "description": "A glossy light streak that sweeps across any element in the direction the cursor moves.",
+      "dependencies": [],
+      "line_count": 342,
+      "files": [
+        "animations/GlareHover/GlareHover.tsx"
+      ],
+      "registry_json": "registry/glare-hover.json"
+    },
+    {
+      "id": "reactbits__animations__glowcursor-ts-tw",
+      "slug": "glow-cursor",
+      "title": "GlowCursor",
+      "category": "animations",
+      "description": "Light that pours from the cursor, drifts softly through the air and cools as it fades.",
+      "dependencies": [],
+      "line_count": 1056,
+      "files": [
+        "animations/GlowCursor/GlowCursor.tsx"
+      ],
+      "registry_json": "registry/glow-cursor.json"
+    },
+    {
+      "id": "reactbits__animations__gradualblur-ts-tw",
+      "slug": "gradual-blur",
+      "title": "GradualBlur",
+      "category": "animations",
+      "description": "Progressive edge blur for headers, footers, captions and carousels, with an optional fade to color that hides at the ends of a scroll.",
+      "dependencies": [],
+      "line_count": 274,
+      "files": [
+        "animations/GradualBlur/GradualBlur.tsx"
+      ],
+      "registry_json": "registry/gradual-blur.json"
+    },
+    {
+      "id": "reactbits__animations__halftonereveal-ts-tw",
+      "slug": "halftone-reveal",
+      "title": "HalftoneReveal",
+      "category": "animations",
+      "description": "A halftone print of an image whose dots swell into the real photo under the cursor.",
+      "dependencies": [],
+      "line_count": 899,
+      "files": [
+        "animations/HalftoneReveal/HalftoneReveal.tsx"
+      ],
+      "registry_json": "registry/halftone-reveal.json"
+    },
+    {
+      "id": "reactbits__animations__imagetrail-ts-tw",
+      "slug": "image-trail",
+      "title": "ImageTrail",
+      "category": "animations",
+      "description": "Cursor-based image trail with several built-in variants.",
+      "dependencies": [
+        "gsap@^3.13.0"
+      ],
+      "line_count": 302,
+      "files": [
+        "animations/ImageTrail/ImageTrail.tsx"
+      ],
+      "registry_json": "registry/image-trail.json"
+    },
+    {
+      "id": "reactbits__animations__laserflow-ts-tw",
+      "slug": "laser-flow",
+      "title": "LaserFlow",
+      "category": "animations",
+      "description": "A beam of light that splashes onto your content and pours over its corners.",
+      "dependencies": [],
+      "line_count": 979,
+      "files": [
+        "animations/LaserFlow/LaserFlow.tsx"
+      ],
+      "registry_json": "registry/laser-flow.json"
+    },
+    {
+      "id": "reactbits__animations__logoloop-ts-tw",
+      "slug": "logo-loop",
+      "title": "LogoLoop",
+      "category": "animations",
+      "description": "Continuously looping marquee of brand or tech logos with seamless repeat and hover pause.",
+      "dependencies": [],
+      "line_count": 1345,
+      "files": [
+        "animations/LogoLoop/LogoLoop.tsx"
+      ],
+      "registry_json": "registry/logo-loop.json"
+    },
+    {
+      "id": "reactbits__animations__magnet-ts-tw",
+      "slug": "magnet",
+      "title": "Magnet",
+      "category": "animations",
+      "description": "Elements magnetically ease toward the cursor then settle back with spring physics.",
+      "dependencies": [],
+      "line_count": 292,
+      "files": [
+        "animations/Magnet/Magnet.tsx"
+      ],
+      "registry_json": "registry/magnet.json"
+    },
+    {
+      "id": "reactbits__animations__metaballs-ts-tw",
+      "slug": "meta-balls",
+      "title": "MetaBalls",
+      "category": "animations",
+      "description": "Liquid metaballs that merge, stretch and pinch apart, with a cursor blob that pushes through them.",
+      "dependencies": [],
+      "line_count": 673,
+      "files": [
+        "animations/MetaBalls/MetaBalls.tsx"
+      ],
+      "registry_json": "registry/meta-balls.json"
+    },
+    {
+      "id": "reactbits__animations__metallicpaint-ts-tw",
+      "slug": "metallic-paint",
+      "title": "MetallicPaint",
+      "category": "animations",
+      "description": "Liquid chrome that flows over your logo or text, adapted from Paper's Liquid Metal shader.",
+      "dependencies": [],
+      "line_count": 1051,
+      "files": [
+        "animations/MetallicPaint/MetallicPaint.tsx"
+      ],
+      "registry_json": "registry/metallic-paint.json"
+    },
+    {
+      "id": "reactbits__animations__neonlogo-ts-tw",
+      "slug": "neon-logo",
+      "title": "NeonLogo",
+      "category": "animations",
+      "description": "Turns any logo or word into a neon heat map that melts open under the cursor.",
+      "dependencies": [],
+      "line_count": 860,
+      "files": [
+        "animations/NeonLogo/NeonLogo.tsx"
+      ],
+      "registry_json": "registry/neon-logo.json"
+    },
+    {
+      "id": "reactbits__animations__noise-ts-tw",
+      "slug": "noise",
+      "title": "Noise",
+      "category": "animations",
+      "description": "Film grain overlay for photos and pages, from fine 35mm grain to dust, paper and TV static.",
+      "dependencies": [],
+      "line_count": 321,
+      "files": [
+        "animations/Noise/Noise.tsx"
+      ],
+      "registry_json": "registry/noise.json"
+    },
+    {
+      "id": "reactbits__animations__orbitimages-ts-tw",
+      "slug": "orbit-images",
+      "title": "OrbitImages",
+      "category": "animations",
+      "description": "SVG Path customizable orbiting images effect",
+      "dependencies": [],
+      "line_count": 1012,
+      "files": [
+        "animations/OrbitImages/OrbitImages.tsx"
+      ],
+      "registry_json": "registry/orbit-images.json"
+    },
+    {
+      "id": "reactbits__animations__pixelswap-ts-tw",
+      "slug": "pixel-swap",
+      "title": "PixelSwap",
+      "category": "animations",
+      "description": "New content builds in pixel by pixel in a springy wave that starts wherever the cursor enters.",
+      "dependencies": [],
+      "line_count": 510,
+      "files": [
+        "animations/PixelSwap/PixelSwap.tsx"
+      ],
+      "registry_json": "registry/pixel-swap.json"
+    },
+    {
+      "id": "reactbits__animations__pixeltrail-ts-tw",
+      "slug": "pixel-trail",
+      "title": "PixelTrail",
+      "category": "animations",
+      "description": "Glossy pixels melt into a fluid goo trail behind the cursor, with color shifts and drips.",
+      "dependencies": [],
+      "line_count": 797,
+      "files": [
+        "animations/PixelTrail/PixelTrail.tsx"
+      ],
+      "registry_json": "registry/pixel-trail.json"
+    },
+    {
+      "id": "reactbits__animations__pixeltransition-ts-tw",
+      "slug": "pixel-transition",
+      "title": "PixelTransition",
+      "category": "animations",
+      "description": "Retro pixel dissolve that covers a card in solid pixels, swaps the content underneath and clears again.",
+      "dependencies": [],
+      "line_count": 423,
+      "files": [
+        "animations/PixelTransition/PixelTransition.tsx"
+      ],
+      "registry_json": "registry/pixel-transition.json"
+    },
+    {
+      "id": "reactbits__animations__ribbons-ts-tw",
+      "slug": "ribbons",
+      "title": "Ribbons",
+      "category": "animations",
+      "description": "Springy ribbons that trail the cursor, in lens, comet or even shapes with an optional wave.",
+      "dependencies": [],
+      "line_count": 583,
+      "files": [
+        "animations/Ribbons/Ribbons.tsx"
+      ],
+      "registry_json": "registry/ribbons.json"
+    },
+    {
+      "id": "reactbits__animations__rippledistortion-ts-tw",
+      "slug": "ripple-distortion",
+      "title": "RippleDistortion",
+      "category": "animations",
+      "description": "Pointer-driven water displacement that warps content and leaves a decaying wake.",
+      "dependencies": [
+        "ogl@^1.0.11"
+      ],
+      "line_count": 522,
+      "files": [
+        "animations/RippleDistortion/RippleDistortion.tsx"
+      ],
+      "registry_json": "registry/ripple-distortion.json"
+    },
+    {
+      "id": "reactbits__animations__scrollexpand-ts-tw",
+      "slug": "scroll-expand",
+      "title": "ScrollExpand",
+      "category": "animations",
+      "description": "A rounded media frame that grows to full bleed as it scrolls through the viewport.",
+      "dependencies": [],
+      "line_count": 300,
+      "files": [
+        "animations/ScrollExpand/ScrollExpand.tsx"
+      ],
+      "registry_json": "registry/scroll-expand.json"
+    },
+    {
+      "id": "reactbits__animations__shapeblur-ts-tw",
+      "slug": "shape-blur",
+      "title": "ShapeBlur",
+      "category": "animations",
+      "description": "A crisp logo or shape that drifts out of focus under the pointer like a camera lens.",
+      "dependencies": [],
+      "line_count": 803,
+      "files": [
+        "animations/ShapeBlur/ShapeBlur.tsx"
+      ],
+      "registry_json": "registry/shape-blur.json"
+    },
+    {
+      "id": "reactbits__animations__splashcursor-ts-tw",
+      "slug": "splash-cursor",
+      "title": "SplashCursor",
+      "category": "animations",
+      "description": "A fluid simulation that trails the cursor in swirling ink and bursts into a splash on click.",
+      "dependencies": [],
+      "line_count": 1096,
+      "files": [
+        "animations/SplashCursor/SplashCursor.tsx"
+      ],
+      "registry_json": "registry/splash-cursor.json"
+    },
+    {
+      "id": "reactbits__animations__starborder-ts-tw",
+      "slug": "star-border",
+      "title": "StarBorder",
+      "category": "animations",
+      "description": "A twinkling star that travels the exact outline of any button, pill or card, trailing light and stardust.",
+      "dependencies": [],
+      "line_count": 658,
+      "files": [
+        "animations/StarBorder/StarBorder.tsx"
+      ],
+      "registry_json": "registry/star-border.json"
+    },
+    {
+      "id": "reactbits__animations__stickerpeel-ts-tw",
+      "slug": "sticker-peel",
+      "title": "StickerPeel",
+      "category": "animations",
+      "description": "A die-cut sticker you can peel at any edge, drag, throw and swing, in gloss, matte or holographic finishes.",
+      "dependencies": [],
+      "line_count": 1139,
+      "files": [
+        "animations/StickerPeel/StickerPeel.tsx"
+      ],
+      "registry_json": "registry/sticker-peel.json"
+    },
+    {
+      "id": "reactbits__animations__strands-ts-tw",
+      "slug": "strands",
+      "title": "Strands",
+      "category": "animations",
+      "description": "Spectral strands that twist inside a frosted glass orb and swell into a smooth bulge where they come together, like the new Siri.",
+      "dependencies": [],
+      "line_count": 744,
+      "files": [
+        "animations/Strands/Strands.tsx"
+      ],
+      "registry_json": "registry/strands.json"
+    },
+    {
+      "id": "reactbits__animations__swarmcursor-ts-tw",
+      "slug": "swarm-cursor",
+      "title": "SwarmCursor",
+      "category": "animations",
+      "description": "A liquid swarm of particles that flows after the cursor, curls into eddies and pours around hovered buttons.",
+      "dependencies": [],
+      "line_count": 1007,
+      "files": [
+        "animations/SwarmCursor/SwarmCursor.tsx"
+      ],
+      "registry_json": "registry/swarm-cursor.json"
+    },
+    {
+      "id": "reactbits__animations__targetcursor-ts-tw",
+      "slug": "target-cursor",
+      "title": "TargetCursor",
+      "category": "animations",
+      "description": "A reticle cursor whose corner brackets snap around targets, matching their shape.",
+      "dependencies": [
+        "react-dom@^19.0.0"
+      ],
+      "line_count": 405,
+      "files": [
+        "animations/TargetCursor/TargetCursor.tsx"
+      ],
+      "registry_json": "registry/target-cursor.json"
+    },
+    {
+      "id": "reactbits__backgrounds__acidsquares-ts-tw",
+      "slug": "acid-squares",
+      "title": "AcidSquares",
+      "category": "backgrounds",
+      "description": "A rolling field of glossy squares that ripples under two drifting colored lights.",
+      "dependencies": [],
+      "line_count": 1061,
+      "files": [
+        "backgrounds/AcidSquares/AcidSquares.tsx"
+      ],
+      "registry_json": "registry/acid-squares.json"
+    },
+    {
+      "id": "reactbits__backgrounds__aeroshards-ts-tw",
+      "slug": "aero-shards",
+      "title": "AeroShards",
+      "category": "backgrounds",
+      "description": "Silk ribbons of thick glass shards streaming on layered depths among survey markers, catching light along their edges.",
+      "dependencies": [
+        "vgpu@^0.3.1"
+      ],
+      "line_count": 2305,
+      "files": [
+        "backgrounds/AeroShards/AeroShards.tsx"
+      ],
+      "registry_json": "registry/aero-shards.json"
+    },
+    {
+      "id": "reactbits__backgrounds__antigravity-ts-tw",
+      "slug": "antigravity",
+      "title": "Antigravity",
+      "category": "backgrounds",
+      "description": "Colorful dashes follow your cursor. Click to send a ripple. Inspired by Google Antigravity.",
+      "dependencies": [],
+      "line_count": 895,
+      "files": [
+        "backgrounds/Antigravity/Antigravity.tsx"
+      ],
+      "registry_json": "registry/antigravity.json"
+    },
+    {
+      "id": "reactbits__backgrounds__aurora-ts-tw",
+      "slug": "aurora",
+      "title": "Aurora",
+      "category": "backgrounds",
+      "description": "A soft, calm aurora that flows across the top of the page and drifts toward the cursor.",
+      "dependencies": [],
+      "line_count": 530,
+      "files": [
+        "backgrounds/Aurora/Aurora.tsx"
+      ],
+      "registry_json": "registry/aurora.json"
+    },
+    {
+      "id": "reactbits__backgrounds__balatro-ts-tw",
+      "slug": "balatro",
+      "title": "Balatro",
+      "category": "backgrounds",
+      "description": "The swirling Balatro paint shader, with crisp pixels, a cursor that stirs the paint and click whirlpools.",
+      "dependencies": [],
+      "line_count": 734,
+      "files": [
+        "backgrounds/Balatro/Balatro.tsx"
+      ],
+      "registry_json": "registry/balatro.json"
+    },
+    {
+      "id": "reactbits__backgrounds__ballpit-ts-tw",
+      "slug": "ballpit",
+      "title": "Ballpit",
+      "category": "backgrounds",
+      "description": "A soft-lit pit of physics balls you can shove with the cursor, grab, throw and blast apart.",
+      "dependencies": [],
+      "line_count": 1275,
+      "files": [
+        "backgrounds/Ballpit/Ballpit.tsx"
+      ],
+      "registry_json": "registry/ballpit.json"
+    },
+    {
+      "id": "reactbits__backgrounds__beams-ts-tw",
+      "slug": "beams",
+      "title": "Beams",
+      "category": "backgrounds",
+      "description": "Glossy ribbons that ripple in the dark and catch the light, which follows your cursor.",
+      "dependencies": [],
+      "line_count": 678,
+      "files": [
+        "backgrounds/Beams/Beams.tsx"
+      ],
+      "registry_json": "registry/beams.json"
+    },
+    {
+      "id": "reactbits__backgrounds__colorbends-ts-tw",
+      "slug": "color-bends",
+      "title": "ColorBends",
+      "category": "backgrounds",
+      "description": "Vibrant color bends with smooth flowing animation.",
+      "dependencies": [
+        "three@^0.180.0"
+      ],
+      "line_count": 390,
+      "files": [
+        "backgrounds/ColorBends/ColorBends.tsx"
+      ],
+      "registry_json": "registry/color-bends.json"
+    },
+    {
+      "id": "reactbits__backgrounds__darkveil-ts-tw",
+      "slug": "dark-veil",
+      "title": "DarkVeil",
+      "category": "backgrounds",
+      "description": "A silky veil of light that drifts in the dark and bends around the cursor.",
+      "dependencies": [],
+      "line_count": 615,
+      "files": [
+        "backgrounds/DarkVeil/DarkVeil.tsx"
+      ],
+      "registry_json": "registry/dark-veil.json"
+    },
+    {
+      "id": "reactbits__backgrounds__dither-ts-tw",
+      "slug": "dither",
+      "title": "Dither",
+      "category": "backgrounds",
+      "description": "Retro dithered waves with Bayer, halftone, line and noise patterns, palettes and cursor trails.",
+      "dependencies": [],
+      "line_count": 742,
+      "files": [
+        "backgrounds/Dither/Dither.tsx"
+      ],
+      "registry_json": "registry/dither.json"
+    },
+    {
+      "id": "reactbits__backgrounds__dotfield-ts-tw",
+      "slug": "dot-field",
+      "title": "DotField",
+      "category": "backgrounds",
+      "description": "A gradient dot field seen through a lens that follows the cursor, magnifying, pinching or swirling the dots.",
+      "dependencies": [],
+      "line_count": 711,
+      "files": [
+        "backgrounds/DotField/DotField.tsx"
+      ],
+      "registry_json": "registry/dot-field.json"
+    },
+    {
+      "id": "reactbits__backgrounds__dotgrid-ts-tw",
+      "slug": "dot-grid",
+      "title": "DotGrid",
+      "category": "backgrounds",
+      "description": "A springy dot grid that the cursor flicks and drags through like jelly, with click shockwaves.",
+      "dependencies": [],
+      "line_count": 676,
+      "files": [
+        "backgrounds/DotGrid/DotGrid.tsx"
+      ],
+      "registry_json": "registry/dot-grid.json"
+    },
+    {
+      "id": "reactbits__backgrounds__faultyterminal-ts-tw",
+      "slug": "faulty-terminal",
+      "title": "FaultyTerminal",
+      "category": "backgrounds",
+      "description": "A flickering CRT terminal of glowing glyphs, with phosphor trails under the cursor and glitches on click.",
+      "dependencies": [],
+      "line_count": 941,
+      "files": [
+        "backgrounds/FaultyTerminal/FaultyTerminal.tsx"
+      ],
+      "registry_json": "registry/faulty-terminal.json"
+    },
+    {
+      "id": "reactbits__backgrounds__ferrofluid-ts-tw",
+      "slug": "ferrofluid",
+      "title": "Ferrofluid",
+      "category": "backgrounds",
+      "description": "A glossy sea of magnetic fluid where swells of spikes roll in and the cursor raises a crown.",
+      "dependencies": [],
+      "line_count": 969,
+      "files": [
+        "backgrounds/Ferrofluid/Ferrofluid.tsx"
+      ],
+      "registry_json": "registry/ferrofluid.json"
+    },
+    {
+      "id": "reactbits__backgrounds__floatinglines-ts-tw",
+      "slug": "floating-lines",
+      "title": "FloatingLines",
+      "category": "backgrounds",
+      "description": "Ribbons of fine glowing lines that drift in waves, part around the cursor and curl when clicked.",
+      "dependencies": [],
+      "line_count": 715,
+      "files": [
+        "backgrounds/FloatingLines/FloatingLines.tsx"
+      ],
+      "registry_json": "registry/floating-lines.json"
+    },
+    {
+      "id": "reactbits__backgrounds__fluxlines-ts-tw",
+      "slug": "flux-lines",
+      "title": "FluxLines",
+      "category": "backgrounds",
+      "description": "Glowing flux lines tracing a churning magnetic fluid. The cursor magnet reveals and curls them.",
+      "dependencies": [],
+      "line_count": 542,
+      "files": [
+        "backgrounds/FluxLines/FluxLines.tsx"
+      ],
+      "registry_json": "registry/flux-lines.json"
+    },
+    {
+      "id": "reactbits__backgrounds__galaxy-ts-tw",
+      "slug": "galaxy",
+      "title": "Galaxy",
+      "category": "backgrounds",
+      "description": "Endless flight through a twinkling starfield with warp jumps, cursor repulsion and star palettes.",
+      "dependencies": [],
+      "line_count": 663,
+      "files": [
+        "backgrounds/Galaxy/Galaxy.tsx"
+      ],
+      "registry_json": "registry/galaxy.json"
+    },
+    {
+      "id": "reactbits__backgrounds__ghostfibers-ts-tw",
+      "slug": "ghost-fibers",
+      "title": "GhostFibers",
+      "category": "backgrounds",
+      "description": "Layered ribbons of fine glowing fibers that twist, fold and drift through soft depth of field.",
+      "dependencies": [],
+      "line_count": 1194,
+      "files": [
+        "backgrounds/GhostFibers/GhostFibers.tsx"
+      ],
+      "registry_json": "registry/ghost-fibers.json"
+    },
+    {
+      "id": "reactbits__backgrounds__gradientblinds-ts-tw",
+      "slug": "gradient-blinds",
+      "title": "GradientBlinds",
+      "category": "backgrounds",
+      "description": "Satin gradient blinds lit by a spotlight that follows the cursor, swaying and turning toward the light.",
+      "dependencies": [],
+      "line_count": 657,
+      "files": [
+        "backgrounds/GradientBlinds/GradientBlinds.tsx"
+      ],
+      "registry_json": "registry/gradient-blinds.json"
+    },
+    {
+      "id": "reactbits__backgrounds__gradientwaves-ts-tw",
+      "slug": "gradient-waves",
+      "title": "GradientWaves",
+      "category": "backgrounds",
+      "description": "Lit satin waves rolling in from a hazy horizon, with a light that follows the cursor and swells on click.",
+      "dependencies": [],
+      "line_count": 683,
+      "files": [
+        "backgrounds/GradientWaves/GradientWaves.tsx"
+      ],
+      "registry_json": "registry/gradient-waves.json"
+    },
+    {
+      "id": "reactbits__backgrounds__grainient-ts-tw",
+      "slug": "grainient",
+      "title": "Grainient",
+      "category": "backgrounds",
+      "description": "Flowing grainy gradients you can stir with the cursor.",
+      "dependencies": [],
+      "line_count": 694,
+      "files": [
+        "backgrounds/Grainient/Grainient.tsx"
+      ],
+      "registry_json": "registry/grainient.json"
+    },
+    {
+      "id": "reactbits__backgrounds__griddistortion-ts-tw",
+      "slug": "grid-distortion",
+      "title": "GridDistortion",
+      "category": "backgrounds",
+      "description": "Image background that breaks into a grid of blocks under the cursor and settles back into place.",
+      "dependencies": [],
+      "line_count": 485,
+      "files": [
+        "backgrounds/GridDistortion/GridDistortion.tsx"
+      ],
+      "registry_json": "registry/grid-distortion.json"
+    },
+    {
+      "id": "reactbits__backgrounds__gridmotion-ts-tw",
+      "slug": "grid-motion",
+      "title": "GridMotion",
+      "category": "backgrounds",
+      "description": "A tilted wall of drifting tiles that slides with the pointer and lights up where it rests.",
+      "dependencies": [],
+      "line_count": 385,
+      "files": [
+        "backgrounds/GridMotion/GridMotion.tsx"
+      ],
+      "registry_json": "registry/grid-motion.json"
+    },
+    {
+      "id": "reactbits__backgrounds__gridscan-ts-tw",
+      "slug": "grid-scan",
+      "title": "GridScan",
+      "category": "backgrounds",
+      "description": "A 3D grid room swept by a scanning light that follows your view.",
+      "dependencies": [],
+      "line_count": 1137,
+      "files": [
+        "backgrounds/GridScan/GridScan.tsx"
+      ],
+      "registry_json": "registry/grid-scan.json"
+    },
+    {
+      "id": "reactbits__backgrounds__heatwave-ts-tw",
+      "slug": "heatwave",
+      "title": "Heatwave",
+      "category": "backgrounds",
+      "description": "Arcs of heat that rise from a single point, warm up around the cursor and send a heat wave out on click.",
+      "dependencies": [],
+      "line_count": 665,
+      "files": [
+        "backgrounds/Heatwave/Heatwave.tsx"
+      ],
+      "registry_json": "registry/heatwave.json"
+    },
+    {
+      "id": "reactbits__backgrounds__holomosaic-ts-tw",
+      "slug": "holo-mosaic",
+      "title": "HoloMosaic",
+      "category": "backgrounds",
+      "description": "Holographic tiles that split light into sweeping color as it moves, with glitter, a flip-in intro and click waves.",
+      "dependencies": [],
+      "line_count": 878,
+      "files": [
+        "backgrounds/HoloMosaic/HoloMosaic.tsx"
+      ],
+      "registry_json": "registry/holo-mosaic.json"
+    },
+    {
+      "id": "reactbits__backgrounds__hyperspeed-ts-tw",
+      "slug": "hyperspeed",
+      "title": "Hyperspeed",
+      "category": "backgrounds",
+      "description": "Night highway of glowing light trails on a winding road that warps into hyperspace while you hold.",
+      "dependencies": [
+        "three@^0.180.0"
+      ],
+      "line_count": 1143,
+      "files": [
+        "backgrounds/Hyperspeed/Hyperspeed.tsx"
+      ],
+      "registry_json": "registry/hyperspeed.json"
+    },
+    {
+      "id": "reactbits__backgrounds__iridescence-ts-tw",
+      "slug": "iridescence",
+      "title": "Iridescence",
+      "category": "backgrounds",
+      "description": "Liquid iridescent surface with shifting folds that you can stir with the cursor.",
+      "dependencies": [],
+      "line_count": 554,
+      "files": [
+        "backgrounds/Iridescence/Iridescence.tsx"
+      ],
+      "registry_json": "registry/iridescence.json"
+    },
+    {
+      "id": "reactbits__backgrounds__letterglitch-ts-tw",
+      "slug": "letter-glitch",
+      "title": "LetterGlitch",
+      "category": "backgrounds",
+      "description": "A calm field of letters that flicker, scramble and glitch in color, stirred by the cursor and torn by clicks.",
+      "dependencies": [],
+      "line_count": 1013,
+      "files": [
+        "backgrounds/LetterGlitch/LetterGlitch.tsx"
+      ],
+      "registry_json": "registry/letter-glitch.json"
+    },
+    {
+      "id": "reactbits__backgrounds__lightfall-ts-tw",
+      "slug": "lightfall",
+      "title": "Lightfall",
+      "category": "backgrounds",
+      "description": "Streaks of light falling down a curved tunnel, bending around the cursor and stretching into warp trails on hold.",
+      "dependencies": [],
+      "line_count": 823,
+      "files": [
+        "backgrounds/Lightfall/Lightfall.tsx"
+      ],
+      "registry_json": "registry/lightfall.json"
+    },
+    {
+      "id": "reactbits__backgrounds__lightning-ts-tw",
+      "slug": "lightning",
+      "title": "Lightning",
+      "category": "backgrounds",
+      "description": "Crackling, branching lightning that bends toward the cursor and strikes wherever you click.",
+      "dependencies": [],
+      "line_count": 680,
+      "files": [
+        "backgrounds/Lightning/Lightning.tsx"
+      ],
+      "registry_json": "registry/lightning.json"
+    },
+    {
+      "id": "reactbits__backgrounds__lightpillar-ts-tw",
+      "slug": "light-pillar",
+      "title": "LightPillar",
+      "category": "backgrounds",
+      "description": "A swirling pillar of light that ignites on load, leans toward the cursor and surges on click.",
+      "dependencies": [],
+      "line_count": 674,
+      "files": [
+        "backgrounds/LightPillar/LightPillar.tsx"
+      ],
+      "registry_json": "registry/light-pillar.json"
+    },
+    {
+      "id": "reactbits__backgrounds__lightrays-ts-tw",
+      "slug": "light-rays",
+      "title": "LightRays",
+      "category": "backgrounds",
+      "description": "Volumetric light rays from any edge, with source glow and haze. The cursor steers the beam and casts a shadow.",
+      "dependencies": [],
+      "line_count": 648,
+      "files": [
+        "backgrounds/LightRays/LightRays.tsx"
+      ],
+      "registry_json": "registry/light-rays.json"
+    },
+    {
+      "id": "reactbits__backgrounds__lighttunnel-ts-tw",
+      "slug": "light-tunnel",
+      "title": "LightTunnel",
+      "category": "backgrounds",
+      "description": "A swirling fibre-optic tunnel where comets of light race into depth, steered by the cursor.",
+      "dependencies": [],
+      "line_count": 612,
+      "files": [
+        "backgrounds/LightTunnel/LightTunnel.tsx"
+      ],
+      "registry_json": "registry/light-tunnel.json"
+    },
+    {
+      "id": "reactbits__backgrounds__linespiral-ts-tw",
+      "slug": "line-spiral",
+      "title": "LineSpiral",
+      "category": "backgrounds",
+      "description": "Glowing lines that spiral down an endless 3D tunnel, brighten around the cursor and send a wave of light on click.",
+      "dependencies": [],
+      "line_count": 987,
+      "files": [
+        "backgrounds/LineSpiral/LineSpiral.tsx"
+      ],
+      "registry_json": "registry/line-spiral.json"
+    },
+    {
+      "id": "reactbits__backgrounds__linewaves-ts-tw",
+      "slug": "line-waves",
+      "title": "LineWaves",
+      "category": "backgrounds",
+      "description": "Fine lines that flow in silky waves while a band of light drifts through them.",
+      "dependencies": [],
+      "line_count": 589,
+      "files": [
+        "backgrounds/LineWaves/LineWaves.tsx"
+      ],
+      "registry_json": "registry/line-waves.json"
+    },
+    {
+      "id": "reactbits__backgrounds__liquidchrome-ts-tw",
+      "slug": "liquid-chrome",
+      "title": "LiquidChrome",
+      "category": "backgrounds",
+      "description": "Soft ribbons of liquid chrome that swirl through a dark pool, ripple under the cursor and catch the light as it moves.",
+      "dependencies": [],
+      "line_count": 719,
+      "files": [
+        "backgrounds/LiquidChrome/LiquidChrome.tsx"
+      ],
+      "registry_json": "registry/liquid-chrome.json"
+    },
+    {
+      "id": "reactbits__backgrounds__liquidether-ts-tw",
+      "slug": "liquid-ether",
+      "title": "LiquidEther",
+      "category": "backgrounds",
+      "description": "A glowing liquid that swirls under the cursor, colored by how fast it flows.",
+      "dependencies": [],
+      "line_count": 853,
+      "files": [
+        "backgrounds/LiquidEther/LiquidEther.tsx"
+      ],
+      "registry_json": "registry/liquid-ether.json"
+    },
+    {
+      "id": "reactbits__backgrounds__magicrings-ts-tw",
+      "slug": "magic-rings",
+      "title": "MagicRings",
+      "category": "backgrounds",
+      "description": "Glowing rings that pulse outward in a wave, swell toward the cursor and flare on click.",
+      "dependencies": [],
+      "line_count": 1051,
+      "files": [
+        "backgrounds/MagicRings/MagicRings.tsx"
+      ],
+      "registry_json": "registry/magic-rings.json"
+    },
+    {
+      "id": "reactbits__backgrounds__magnetlines-ts-tw",
+      "slug": "magnet-lines",
+      "title": "MagnetLines",
+      "category": "backgrounds",
+      "description": "A field of magnetic lines that swing toward the cursor, ripple outward and spin with every click.",
+      "dependencies": [],
+      "line_count": 1206,
+      "files": [
+        "backgrounds/MagnetLines/MagnetLines.tsx"
+      ],
+      "registry_json": "registry/magnet-lines.json"
+    },
+    {
+      "id": "reactbits__backgrounds__microslats-ts-tw",
+      "slug": "micro-slats",
+      "title": "MicroSlats",
+      "category": "backgrounds",
+      "description": "A wall of tiny slats that becomes a rolling sea in perspective, with glinting crests.",
+      "dependencies": [
+        "ogl@^1.0.11"
+      ],
+      "line_count": 1013,
+      "files": [
+        "backgrounds/MicroSlats/MicroSlats.tsx"
+      ],
+      "registry_json": "registry/micro-slats.json"
+    },
+    {
+      "id": "reactbits__backgrounds__moltenmetal-ts-tw",
+      "slug": "molten-metal",
+      "title": "MoltenMetal",
+      "category": "backgrounds",
+      "description": "Swirling caustic filaments with white-hot cores that heat up under the cursor and flare on click.",
+      "dependencies": [],
+      "line_count": 652,
+      "files": [
+        "backgrounds/MoltenMetal/MoltenMetal.tsx"
+      ],
+      "registry_json": "registry/molten-metal.json"
+    },
+    {
+      "id": "reactbits__backgrounds__neonglyphs-ts-tw",
+      "slug": "neon-glyphs",
+      "title": "NeonGlyphs",
+      "category": "backgrounds",
+      "description": "A deep field of glowing neon glyphs floating through a 3D plane, with bloom and a color-split edge fade.",
+      "dependencies": [],
+      "line_count": 1121,
+      "files": [
+        "backgrounds/NeonGlyphs/NeonGlyphs.tsx"
+      ],
+      "registry_json": "registry/neon-glyphs.json"
+    },
+    {
+      "id": "reactbits__backgrounds__orb-ts-tw",
+      "slug": "orb",
+      "title": "Orb",
+      "category": "backgrounds",
+      "description": "A glowing ring of swirling color that breathes, trails an orbiting light and reaches toward the cursor.",
+      "dependencies": [],
+      "line_count": 618,
+      "files": [
+        "backgrounds/Orb/Orb.tsx"
+      ],
+      "registry_json": "registry/orb.json"
+    },
+    {
+      "id": "reactbits__backgrounds__particlerays-ts-tw",
+      "slug": "particle-rays",
+      "title": "ParticleRays",
+      "category": "backgrounds",
+      "description": "Light rays inspired by Raycast. Hover to make particles sparkle or click to send a ripple.",
+      "dependencies": [],
+      "line_count": 559,
+      "files": [
+        "backgrounds/ParticleRays/ParticleRays.tsx"
+      ],
+      "registry_json": "registry/particle-rays.json"
+    },
+    {
+      "id": "reactbits__backgrounds__particles-ts-tw",
+      "slug": "particles",
+      "title": "Particles",
+      "category": "backgrounds",
+      "description": "A drifting 3D field of particles with glow, twinkle, constellation lines and cursor interaction.",
+      "dependencies": [],
+      "line_count": 958,
+      "files": [
+        "backgrounds/Particles/Particles.tsx"
+      ],
+      "registry_json": "registry/particles.json"
+    },
+    {
+      "id": "reactbits__backgrounds__patternwaves-ts-tw",
+      "slug": "pattern-waves",
+      "title": "PatternWaves",
+      "category": "backgrounds",
+      "description": "A lit halftone surface of dots, lines or glyphs that moves like draped silk.",
+      "dependencies": [
+        "ogl@^1.0.11"
+      ],
+      "line_count": 965,
+      "files": [
+        "backgrounds/PatternWaves/PatternWaves.tsx"
+      ],
+      "registry_json": "registry/pattern-waves.json"
+    },
+    {
+      "id": "reactbits__backgrounds__pixelblast-ts-tw",
+      "slug": "pixel-blast",
+      "title": "PixelBlast",
+      "category": "backgrounds",
+      "description": "Dithered pixel clouds that drift, shimmer and light up under the cursor, with ripples, shapes and a perspective floor.",
+      "dependencies": [],
+      "line_count": 1047,
+      "files": [
+        "backgrounds/PixelBlast/PixelBlast.tsx"
+      ],
+      "registry_json": "registry/pixel-blast.json"
+    },
+    {
+      "id": "reactbits__backgrounds__pixelsnow-ts-tw",
+      "slug": "pixel-snow",
+      "title": "PixelSnow",
+      "category": "backgrounds",
+      "description": "Pixel-art snowflakes drifting down in layers of depth, brushed aside by the cursor.",
+      "dependencies": [],
+      "line_count": 921,
+      "files": [
+        "backgrounds/PixelSnow/PixelSnow.tsx"
+      ],
+      "registry_json": "registry/pixel-snow.json"
+    },
+    {
+      "id": "reactbits__backgrounds__plasma-ts-tw",
+      "slug": "plasma",
+      "title": "Plasma",
+      "category": "backgrounds",
+      "description": "Folds of satin light twisting slowly through the dark, turning to follow the cursor.",
+      "dependencies": [],
+      "line_count": 540,
+      "files": [
+        "backgrounds/Plasma/Plasma.tsx"
+      ],
+      "registry_json": "registry/plasma.json"
+    },
+    {
+      "id": "reactbits__backgrounds__plasmawave-ts-tw",
+      "slug": "plasma-wave",
+      "title": "PlasmaWave",
+      "category": "backgrounds",
+      "description": "Two ribbons of plasma curling through each other, with soft glow and white-hot cores.",
+      "dependencies": [],
+      "line_count": 695,
+      "files": [
+        "backgrounds/PlasmaWave/PlasmaWave.tsx"
+      ],
+      "registry_json": "registry/plasma-wave.json"
+    },
+    {
+      "id": "reactbits__backgrounds__prism-ts-tw",
+      "slug": "prism",
+      "title": "Prism",
+      "category": "backgrounds",
+      "description": "Rotating prism of glowing spectral light with configurable shape, colors and motion.",
+      "dependencies": [],
+      "line_count": 505,
+      "files": [
+        "backgrounds/Prism/Prism.tsx"
+      ],
+      "registry_json": "registry/prism.json"
+    },
+    {
+      "id": "reactbits__backgrounds__prismaticburst-ts-tw",
+      "slug": "prismatic-burst",
+      "title": "PrismaticBurst",
+      "category": "backgrounds",
+      "description": "A burst of prismatic light rays that leans toward the cursor and sends a wave of light outward on click.",
+      "dependencies": [],
+      "line_count": 959,
+      "files": [
+        "backgrounds/PrismaticBurst/PrismaticBurst.tsx"
+      ],
+      "registry_json": "registry/prismatic-burst.json"
+    },
+    {
+      "id": "reactbits__backgrounds__radar-ts-tw",
+      "slug": "radar",
+      "title": "Radar",
+      "category": "backgrounds",
+      "description": "A radar scope whose sweep leaves a phosphor afterglow and picks up moving contacts.",
+      "dependencies": [],
+      "line_count": 1004,
+      "files": [
+        "backgrounds/Radar/Radar.tsx"
+      ],
+      "registry_json": "registry/radar.json"
+    },
+    {
+      "id": "reactbits__backgrounds__ripplegrid-ts-tw",
+      "slug": "ripple-grid",
+      "title": "RippleGrid",
+      "category": "backgrounds",
+      "description": "A crisp grid that ripples like water, bending and lighting up as waves pass through it.",
+      "dependencies": [],
+      "line_count": 554,
+      "files": [
+        "backgrounds/RippleGrid/RippleGrid.tsx"
+      ],
+      "registry_json": "registry/ripple-grid.json"
+    },
+    {
+      "id": "reactbits__backgrounds__scanner-ts-tw",
+      "slug": "scanner",
+      "title": "Scanner",
+      "category": "backgrounds",
+      "description": "Glowing interference lines swept by a scan beam, with a CRT finish, cursor lensing and click pings.",
+      "dependencies": [],
+      "line_count": 552,
+      "files": [
+        "backgrounds/Scanner/Scanner.tsx"
+      ],
+      "registry_json": "registry/scanner.json"
+    },
+    {
+      "id": "reactbits__backgrounds__shapegrid-ts-tw",
+      "slug": "shape-grid",
+      "title": "ShapeGrid",
+      "category": "backgrounds",
+      "description": "A drifting grid of shapes that lights up under the cursor, with perspective tilt and rainbow trails.",
+      "dependencies": [],
+      "line_count": 857,
+      "files": [
+        "backgrounds/ShapeGrid/ShapeGrid.tsx"
+      ],
+      "registry_json": "registry/shape-grid.json"
+    },
+    {
+      "id": "reactbits__backgrounds__shapewaves-ts-tw",
+      "slug": "shape-waves",
+      "title": "ShapeWaves",
+      "category": "backgrounds",
+      "description": "A field of triangles, circles and squares that brighten and grow along rolling waves.",
+      "dependencies": [
+        "vgpu@^0.3.1"
+      ],
+      "line_count": 929,
+      "files": [
+        "backgrounds/ShapeWaves/ShapeWaves.tsx"
+      ],
+      "registry_json": "registry/shape-waves.json"
+    },
+    {
+      "id": "reactbits__backgrounds__siderays-ts-tw",
+      "slug": "side-rays",
+      "title": "SideRays",
+      "category": "backgrounds",
+      "description": "Shafts of light that fan in from a corner or side, shimmer slowly and lean toward the cursor.",
+      "dependencies": [],
+      "line_count": 534,
+      "files": [
+        "backgrounds/SideRays/SideRays.tsx"
+      ],
+      "registry_json": "registry/side-rays.json"
+    },
+    {
+      "id": "reactbits__backgrounds__silk-ts-tw",
+      "slug": "silk",
+      "title": "Silk",
+      "category": "backgrounds",
+      "description": "Flowing satin folds with glossy highlights that turn toward the cursor and ripple on click.",
+      "dependencies": [],
+      "line_count": 650,
+      "files": [
+        "backgrounds/Silk/Silk.tsx"
+      ],
+      "registry_json": "registry/silk.json"
+    },
+    {
+      "id": "reactbits__backgrounds__slicedwaves-ts-tw",
+      "slug": "sliced-waves",
+      "title": "SlicedWaves",
+      "category": "backgrounds",
+      "description": "Waves of colored light sliced into glowing bars, seen in depth with a focus that follows the cursor.",
+      "dependencies": [],
+      "line_count": 699,
+      "files": [
+        "backgrounds/SlicedWaves/SlicedWaves.tsx"
+      ],
+      "registry_json": "registry/sliced-waves.json"
+    },
+    {
+      "id": "reactbits__backgrounds__softaurora-ts-tw",
+      "slug": "soft-aurora",
+      "title": "SoftAurora",
+      "category": "backgrounds",
+      "description": "Soft aurora borealis shader with 3D Perlin noise and cosine gradient palettes.",
+      "dependencies": [],
+      "line_count": 601,
+      "files": [
+        "backgrounds/SoftAurora/SoftAurora.tsx"
+      ],
+      "registry_json": "registry/soft-aurora.json"
+    },
+    {
+      "id": "reactbits__backgrounds__threads-ts-tw",
+      "slug": "threads",
+      "title": "Threads",
+      "category": "backgrounds",
+      "description": "Flowing threads that fray apart and part around the cursor, from fine silk to contour lines.",
+      "dependencies": [],
+      "line_count": 587,
+      "files": [
+        "backgrounds/Threads/Threads.tsx"
+      ],
+      "registry_json": "registry/threads.json"
+    },
+    {
+      "id": "reactbits__backgrounds__topography-ts-tw",
+      "slug": "topography",
+      "title": "Topography",
+      "category": "backgrounds",
+      "description": "A 3D landscape drawn in glowing contour lines that rises under the cursor, with light pulses on click.",
+      "dependencies": [],
+      "line_count": 1694,
+      "files": [
+        "backgrounds/Topography/Topography.tsx"
+      ],
+      "registry_json": "registry/topography.json"
+    },
+    {
+      "id": "reactbits__backgrounds__waves-ts-tw",
+      "slug": "waves",
+      "title": "Waves",
+      "category": "backgrounds",
+      "description": "Dense flowing lines that sway like silk, bend around the cursor and spring back into place.",
+      "dependencies": [],
+      "line_count": 783,
+      "files": [
+        "backgrounds/Waves/Waves.tsx"
+      ],
+      "registry_json": "registry/waves.json"
+    },
+    {
+      "id": "reactbits__backgrounds__webthreads-ts-tw",
+      "slug": "web-threads",
+      "title": "WebThreads",
+      "category": "backgrounds",
+      "description": "Glowing threads woven through luminous pinch points that light up under the cursor and carry light on click.",
+      "dependencies": [],
+      "line_count": 743,
+      "files": [
+        "backgrounds/WebThreads/WebThreads.tsx"
+      ],
+      "registry_json": "registry/web-threads.json"
+    },
+    {
+      "id": "reactbits__components__accordiongallery-ts-tw",
+      "slug": "accordion-gallery",
+      "title": "AccordionGallery",
+      "category": "components",
+      "description": "Panels expand on hover or focus, revealing parallax imagery and captions.",
+      "dependencies": [
+        "gsap@^3.13.0"
+      ],
+      "line_count": 303,
+      "files": [
+        "components/AccordionGallery/AccordionGallery.tsx"
+      ],
+      "registry_json": "registry/accordion-gallery.json"
+    },
+    {
+      "id": "reactbits__components__animatedlist-ts-tw",
+      "slug": "animated-list",
+      "title": "AnimatedList",
+      "category": "components",
+      "description": "A scrolling list whose rows spring into view, with a gliding selection and arrow keys.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 642,
+      "files": [
+        "components/AnimatedList/AnimatedList.tsx"
+      ],
+      "registry_json": "registry/animated-list.json"
+    },
+    {
+      "id": "reactbits__components__borderglow-ts-tw",
+      "slug": "border-glow",
+      "title": "BorderGlow",
+      "category": "components",
+      "description": "Glowing mesh-gradient border that follows cursor direction and intensifies near edges.",
+      "dependencies": [],
+      "line_count": 286,
+      "files": [
+        "components/BorderGlow/BorderGlow.tsx"
+      ],
+      "registry_json": "registry/border-glow.json"
+    },
+    {
+      "id": "reactbits__components__bouncecards-ts-tw",
+      "slug": "bounce-cards",
+      "title": "BounceCards",
+      "category": "components",
+      "description": "A fan of photo cards that bounce in, then spread apart and straighten the one you hover.",
+      "dependencies": [],
+      "line_count": 374,
+      "files": [
+        "components/BounceCards/BounceCards.tsx"
+      ],
+      "registry_json": "registry/bounce-cards.json"
+    },
+    {
+      "id": "reactbits__components__bubblemenu-ts-tw",
+      "slug": "bubble-menu",
+      "title": "BubbleMenu",
+      "category": "components",
+      "description": "Floating circular expanding menu with staggered item reveal.",
+      "dependencies": [
+        "gsap@^3.13.0"
+      ],
+      "line_count": 418,
+      "files": [
+        "components/BubbleMenu/BubbleMenu.tsx"
+      ],
+      "registry_json": "registry/bubble-menu.json"
+    },
+    {
+      "id": "reactbits__components__cardnav-ts-tw",
+      "slug": "card-nav",
+      "title": "CardNav",
+      "category": "components",
+      "description": "A navigation bar that springs open into a row of cards, each with its own links.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 614,
+      "files": [
+        "components/CardNav/CardNav.tsx"
+      ],
+      "registry_json": "registry/card-nav.json"
+    },
+    {
+      "id": "reactbits__components__cardswap-ts-tw",
+      "slug": "card-swap",
+      "title": "CardSwap",
+      "category": "components",
+      "description": "A 3D stack of cards that sends the front card to the back on a timer, or when you fling it.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 1032,
+      "files": [
+        "components/CardSwap/CardSwap.tsx"
+      ],
+      "registry_json": "registry/card-swap.json"
+    },
+    {
+      "id": "reactbits__components__carousel-ts-tw",
+      "slug": "carousel",
+      "title": "Carousel",
+      "category": "components",
+      "description": "Swipeable cards for feature tours, stories and galleries, with five transitions and an autoplay timer.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 947,
+      "files": [
+        "components/Carousel/Carousel.tsx"
+      ],
+      "registry_json": "registry/carousel.json"
+    },
+    {
+      "id": "reactbits__components__chromagrid-ts-tw",
+      "slug": "chroma-grid",
+      "title": "ChromaGrid",
+      "category": "components",
+      "description": "A grid of grayscale photo cards where a spotlight follows the cursor and brings back color.",
+      "dependencies": [],
+      "line_count": 416,
+      "files": [
+        "components/ChromaGrid/ChromaGrid.tsx"
+      ],
+      "registry_json": "registry/chroma-grid.json"
+    },
+    {
+      "id": "reactbits__components__circularcarousel-ts-tw",
+      "slug": "circular-carousel",
+      "title": "CircularCarousel",
+      "category": "components",
+      "description": "A 3D ring of images with bendable cards, momentum drag, snapping and click to focus.",
+      "dependencies": [],
+      "line_count": 1143,
+      "files": [
+        "components/CircularCarousel/CircularCarousel.tsx"
+      ],
+      "registry_json": "registry/circular-carousel.json"
+    },
+    {
+      "id": "reactbits__components__circulargallery-ts-tw",
+      "slug": "circular-gallery",
+      "title": "CircularGallery",
+      "category": "components",
+      "description": "A curved image gallery you can drag, scroll or tab through, with cards that open to the full image.",
+      "dependencies": [],
+      "line_count": 1244,
+      "files": [
+        "components/CircularGallery/CircularGallery.tsx"
+      ],
+      "registry_json": "registry/circular-gallery.json"
+    },
+    {
+      "id": "reactbits__components__counter-ts-tw",
+      "slug": "counter",
+      "title": "Counter",
+      "category": "components",
+      "description": "An odometer-style number whose digits roll to every new value, with currency, separators and locales.",
+      "dependencies": [],
+      "line_count": 626,
+      "files": [
+        "components/Counter/Counter.tsx"
+      ],
+      "registry_json": "registry/counter.json"
+    },
+    {
+      "id": "reactbits__components__curvedinput-ts-tw",
+      "slug": "curved-input",
+      "title": "CurvedInput",
+      "category": "components",
+      "description": "Arc-bent input bar with text, caret and submit button all following the curve.",
+      "dependencies": [],
+      "line_count": 631,
+      "files": [
+        "components/CurvedInput/CurvedInput.tsx"
+      ],
+      "registry_json": "registry/curved-input.json"
+    },
+    {
+      "id": "reactbits__components__decaycard-ts-tw",
+      "slug": "decay-card",
+      "title": "DecayCard",
+      "category": "components",
+      "description": "An image card that tears and melts as the pointer moves, then pulls itself back together.",
+      "dependencies": [],
+      "line_count": 532,
+      "files": [
+        "components/DecayCard/DecayCard.tsx"
+      ],
+      "registry_json": "registry/decay-card.json"
+    },
+    {
+      "id": "reactbits__components__depthcarousel-ts-tw",
+      "slug": "depth-carousel",
+      "title": "DepthCarousel",
+      "category": "components",
+      "description": "Cards recede into depth on a 3D rail, with drag, keyboard and auto-advance.",
+      "dependencies": [
+        "gsap@^3.13.0"
+      ],
+      "line_count": 516,
+      "files": [
+        "components/DepthCarousel/DepthCarousel.tsx"
+      ],
+      "registry_json": "registry/depth-carousel.json"
+    },
+    {
+      "id": "reactbits__components__dock-ts-tw",
+      "slug": "dock",
+      "title": "Dock",
+      "category": "components",
+      "description": "macOS style dock with smooth magnification, launch bounce, badges and context menus.",
+      "dependencies": [
+        "react-dom@^19.0.0"
+      ],
+      "line_count": 1236,
+      "files": [
+        "components/Dock/Dock.tsx"
+      ],
+      "registry_json": "registry/dock.json"
+    },
+    {
+      "id": "reactbits__components__domegallery-ts-tw",
+      "slug": "dome-gallery",
+      "title": "DomeGallery",
+      "category": "components",
+      "description": "Immersive 3D dome gallery projecting images on a hemispheric surface.",
+      "dependencies": [
+        "@use-gesture/react@^10.2.27"
+      ],
+      "line_count": 925,
+      "files": [
+        "components/DomeGallery/DomeGallery.tsx"
+      ],
+      "registry_json": "registry/dome-gallery.json"
+    },
+    {
+      "id": "reactbits__components__driftwall-ts-tw",
+      "slug": "drift-wall",
+      "title": "DriftWall",
+      "category": "components",
+      "description": "An endless perspective wall of tiles drifting past, lifting on hover.",
+      "dependencies": [],
+      "line_count": 381,
+      "files": [
+        "components/DriftWall/DriftWall.tsx"
+      ],
+      "registry_json": "registry/drift-wall.json"
+    },
+    {
+      "id": "reactbits__components__elasticslider-ts-tw",
+      "slug": "elastic-slider",
+      "title": "ElasticSlider",
+      "category": "components",
+      "description": "A slider that grows under your cursor and stretches like rubber when pulled past either end, then springs back.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 721,
+      "files": [
+        "components/ElasticSlider/ElasticSlider.tsx"
+      ],
+      "registry_json": "registry/elastic-slider.json"
+    },
+    {
+      "id": "reactbits__components__flexcarousel-ts-tw",
+      "slug": "flex-carousel",
+      "title": "FlexCarousel",
+      "category": "components",
+      "description": "An infinite image row that flows through invisible liquid glass at its edges.",
+      "dependencies": [
+        "ogl@^1.0.11"
+      ],
+      "line_count": 1421,
+      "files": [
+        "components/FlexCarousel/FlexCarousel.tsx"
+      ],
+      "registry_json": "registry/flex-carousel.json"
+    },
+    {
+      "id": "reactbits__components__flowingmenu-ts-tw",
+      "slug": "flowing-menu",
+      "title": "FlowingMenu",
+      "category": "components",
+      "description": "A full-height menu with a liquid band that glides between rows and reveals a scrolling marquee of each item.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 737,
+      "files": [
+        "components/FlowingMenu/FlowingMenu.tsx"
+      ],
+      "registry_json": "registry/flowing-menu.json"
+    },
+    {
+      "id": "reactbits__components__fluidglass-ts-tw",
+      "slug": "fluid-glass",
+      "title": "FluidGlass",
+      "category": "components",
+      "description": "A 3D glass object that refracts your headline, image or video, follows the cursor and melts between shapes.",
+      "dependencies": [],
+      "line_count": 1552,
+      "files": [
+        "components/FluidGlass/FluidGlass.tsx"
+      ],
+      "registry_json": "registry/fluid-glass.json"
+    },
+    {
+      "id": "reactbits__components__flyingposters-ts-tw",
+      "slug": "flying-posters",
+      "title": "FlyingPosters",
+      "category": "components",
+      "description": "3D posters that twist and flip as you scroll or drag through an endless column.",
+      "dependencies": [],
+      "line_count": 655,
+      "files": [
+        "components/FlyingPosters/FlyingPosters.tsx"
+      ],
+      "registry_json": "registry/flying-posters.json"
+    },
+    {
+      "id": "reactbits__components__folder-ts-tw",
+      "slug": "folder",
+      "title": "Folder",
+      "category": "components",
+      "description": "Folder that drops its flap open or swings open like a book, with pages you can pick.",
+      "dependencies": [],
+      "line_count": 2462,
+      "files": [
+        "components/Folder/Folder.tsx"
+      ],
+      "registry_json": "registry/folder.json"
+    },
+    {
+      "id": "reactbits__components__glassicons-ts-tw",
+      "slug": "glass-icons",
+      "title": "GlassIcons",
+      "category": "components",
+      "description": "Liquid glass icons that bend the color behind them, for app grids, docks and social links.",
+      "dependencies": [],
+      "line_count": 1145,
+      "files": [
+        "components/GlassIcons/GlassIcons.tsx"
+      ],
+      "registry_json": "registry/glass-icons.json"
+    },
+    {
+      "id": "reactbits__components__glasssurface-ts-tw",
+      "slug": "glass-surface",
+      "title": "GlassSurface",
+      "category": "components",
+      "description": "Apple-style liquid glass that bends, blurs and lights up whatever is behind it, in any browser and any shape.",
+      "dependencies": [],
+      "line_count": 6902,
+      "files": [
+        "components/GlassSurface/GlassSurface.tsx"
+      ],
+      "registry_json": "registry/glass-surface.json"
+    },
+    {
+      "id": "reactbits__components__gooeynav-ts-tw",
+      "slug": "gooey-nav",
+      "title": "GooeyNav",
+      "category": "components",
+      "description": "A navigation bar whose active pill breaks into goo that flows over to the item you pick.",
+      "dependencies": [],
+      "line_count": 941,
+      "files": [
+        "components/GooeyNav/GooeyNav.tsx"
+      ],
+      "registry_json": "registry/gooey-nav.json"
+    },
+    {
+      "id": "reactbits__components__holocard-ts-tw",
+      "slug": "holo-card",
+      "title": "HoloCard",
+      "category": "components",
+      "description": "Collectible trading card with a real holographic foil and glitter that sparkles as it tilts.",
+      "dependencies": [],
+      "line_count": 744,
+      "files": [
+        "components/HoloCard/HoloCard.tsx"
+      ],
+      "registry_json": "registry/holo-card.json"
+    },
+    {
+      "id": "reactbits__components__infinitemenu-ts-tw",
+      "slug": "infinite-menu",
+      "title": "InfiniteMenu",
+      "category": "components",
+      "description": "A draggable sphere of image tiles that snaps the nearest one forward and shows its title.",
+      "dependencies": [],
+      "line_count": 955,
+      "files": [
+        "components/InfiniteMenu/InfiniteMenu.tsx"
+      ],
+      "registry_json": "registry/infinite-menu.json"
+    },
+    {
+      "id": "reactbits__components__infinitespiral-ts-tw",
+      "slug": "infinite-spiral",
+      "title": "InfiniteSpiral",
+      "category": "components",
+      "description": "An endlessly looping 3D helix of images with adjustable motion, depth and spacing.",
+      "dependencies": [],
+      "line_count": 318,
+      "files": [
+        "components/InfiniteSpiral/InfiniteSpiral.tsx"
+      ],
+      "registry_json": "registry/infinite-spiral.json"
+    },
+    {
+      "id": "reactbits__components__lanyard-ts-tw",
+      "slug": "lanyard",
+      "title": "Lanyard",
+      "category": "components",
+      "description": "Swinging 3D badge on a stretchy woven band that you can drag, throw or click to flip.",
+      "dependencies": [
+        "three@^0.180.0"
+      ],
+      "line_count": 1464,
+      "files": [
+        "components/Lanyard/Lanyard.tsx"
+      ],
+      "registry_json": "registry/lanyard.json"
+    },
+    {
+      "id": "reactbits__components__linesidebar-ts-tw",
+      "slug": "line-sidebar",
+      "title": "LineSidebar",
+      "category": "components",
+      "description": "Static list navigation with a cursor-proximity effect that shifts and highlights nearby items.",
+      "dependencies": [],
+      "line_count": 228,
+      "files": [
+        "components/LineSidebar/LineSidebar.tsx"
+      ],
+      "registry_json": "registry/line-sidebar.json"
+    },
+    {
+      "id": "reactbits__components__liquiddrag-ts-tw",
+      "slug": "liquid-drag",
+      "title": "LiquidDrag",
+      "category": "components",
+      "description": "Drag through a carousel of images and titles that bend like glass under your pointer.",
+      "dependencies": [],
+      "line_count": 722,
+      "files": [
+        "components/LiquidDrag/LiquidDrag.tsx"
+      ],
+      "registry_json": "registry/liquid-drag.json"
+    },
+    {
+      "id": "reactbits__components__magicbento-ts-tw",
+      "slug": "magic-bento",
+      "title": "MagicBento",
+      "category": "components",
+      "description": "A bento grid of feature cards with live artwork, edge light that follows the cursor and a click wave.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 1418,
+      "files": [
+        "components/MagicBento/MagicBento.tsx"
+      ],
+      "registry_json": "registry/magic-bento.json"
+    },
+    {
+      "id": "reactbits__components__masonry-ts-tw",
+      "slug": "masonry",
+      "title": "Masonry",
+      "category": "components",
+      "description": "A masonry gallery that springs into place, reflows as it resizes and opens images in a lightbox.",
+      "dependencies": [
+        "react-dom@^19.0.0",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 1171,
+      "files": [
+        "components/Masonry/Masonry.tsx"
+      ],
+      "registry_json": "registry/masonry.json"
+    },
+    {
+      "id": "reactbits__components__modelviewer-ts-tw",
+      "slug": "model-viewer",
+      "title": "ModelViewer",
+      "category": "components",
+      "description": "A product-style 3D model viewer that frames itself and floats over a soft shadow.",
+      "dependencies": [
+        "@react-three/fiber@^9.3.0",
+        "@react-three/drei@^10.7.4",
+        "three@^0.180.0"
+      ],
+      "line_count": 607,
+      "files": [
+        "components/ModelViewer/ModelViewer.tsx"
+      ],
+      "registry_json": "registry/model-viewer.json"
+    },
+    {
+      "id": "reactbits__components__morphslider-ts-tw",
+      "slug": "morph-slider",
+      "title": "MorphSlider",
+      "category": "components",
+      "description": "WebGL slider that melts between images with a displacement transition.",
+      "dependencies": [
+        "ogl@^1.0.11",
+        "gsap@^3.13.0"
+      ],
+      "line_count": 794,
+      "files": [
+        "components/MorphSlider/MorphSlider.tsx"
+      ],
+      "registry_json": "registry/morph-slider.json"
+    },
+    {
+      "id": "reactbits__components__optionwheel-ts-tw",
+      "slug": "option-wheel",
+      "title": "OptionWheel",
+      "category": "components",
+      "description": "Curved option picker that spins with scroll, drag or arrow keys, tilting items away.",
+      "dependencies": [],
+      "line_count": 353,
+      "files": [
+        "components/OptionWheel/OptionWheel.tsx"
+      ],
+      "registry_json": "registry/option-wheel.json"
+    },
+    {
+      "id": "reactbits__components__pillnav-ts-tw",
+      "slug": "pill-nav",
+      "title": "PillNav",
+      "category": "components",
+      "description": "A pill navigation bar where a fill rises through each link as its label rolls over, with a sliding active dot.",
+      "dependencies": [],
+      "line_count": 949,
+      "files": [
+        "components/PillNav/PillNav.tsx"
+      ],
+      "registry_json": "registry/pill-nav.json"
+    },
+    {
+      "id": "reactbits__components__pixelcard-ts-tw",
+      "slug": "pixel-card",
+      "title": "PixelCard",
+      "category": "components",
+      "description": "A card that fills with twinkling pixels on hover, rippling out from the center or the cursor.",
+      "dependencies": [],
+      "line_count": 679,
+      "files": [
+        "components/PixelCard/PixelCard.tsx"
+      ],
+      "registry_json": "registry/pixel-card.json"
+    },
+    {
+      "id": "reactbits__components__profilecard-ts-tw",
+      "slug": "profile-card",
+      "title": "ProfileCard",
+      "category": "components",
+      "description": "A framed profile card that tilts toward the cursor, with holographic foil shining through a tiled pattern.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 538,
+      "files": [
+        "components/ProfileCard/ProfileCard.tsx"
+      ],
+      "registry_json": "registry/profile-card.json"
+    },
+    {
+      "id": "reactbits__components__reflectivecard-ts-tw",
+      "slug": "reflective-card",
+      "title": "ReflectiveCard",
+      "category": "components",
+      "description": "A metal ID card that reflects your camera or a looping video and catches the light as it tilts.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 1223,
+      "files": [
+        "components/ReflectiveCard/ReflectiveCard.tsx"
+      ],
+      "registry_json": "registry/reflective-card.json"
+    },
+    {
+      "id": "reactbits__components__scrollstack-ts-tw",
+      "slug": "scroll-stack",
+      "title": "ScrollStack",
+      "category": "components",
+      "description": "Cards pin and stack as you scroll, settling back into a dimmed deck with smooth, jitter-free motion.",
+      "dependencies": [],
+      "line_count": 393,
+      "files": [
+        "components/ScrollStack/ScrollStack.tsx"
+      ],
+      "registry_json": "registry/scroll-stack.json"
+    },
+    {
+      "id": "reactbits__components__specularbutton-ts-tw",
+      "slug": "specular-button",
+      "title": "SpecularButton",
+      "category": "components",
+      "description": "Glass button whose edge catches the light, with a highlight that glides toward the cursor.",
+      "dependencies": [],
+      "line_count": 512,
+      "files": [
+        "components/SpecularButton/SpecularButton.tsx"
+      ],
+      "registry_json": "registry/specular-button.json"
+    },
+    {
+      "id": "reactbits__components__spotlightcard-ts-tw",
+      "slug": "spotlight-card",
+      "title": "SpotlightCard",
+      "category": "components",
+      "description": "Card lit by a soft spotlight that follows the pointer, catches its edge and reaches nearby cards.",
+      "dependencies": [],
+      "line_count": 341,
+      "files": [
+        "components/SpotlightCard/SpotlightCard.tsx"
+      ],
+      "registry_json": "registry/spotlight-card.json"
+    },
+    {
+      "id": "reactbits__components__stack-ts-tw",
+      "slug": "stack",
+      "title": "Stack",
+      "category": "components",
+      "description": "Pile of cards you can drag, flick or click through, with thrown cards tucking underneath.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 691,
+      "files": [
+        "components/Stack/Stack.tsx"
+      ],
+      "registry_json": "registry/stack.json"
+    },
+    {
+      "id": "reactbits__components__staggeredmenu-ts-tw",
+      "slug": "staggered-menu",
+      "title": "StaggeredMenu",
+      "category": "components",
+      "description": "Menu with staggered item animations and smooth transitions on open/close.",
+      "dependencies": [
+        "gsap@^3.13.0"
+      ],
+      "line_count": 591,
+      "files": [
+        "components/StaggeredMenu/StaggeredMenu.tsx"
+      ],
+      "registry_json": "registry/staggered-menu.json"
+    },
+    {
+      "id": "reactbits__components__stepper-ts-tw",
+      "slug": "stepper",
+      "title": "Stepper",
+      "category": "components",
+      "description": "A multi-step flow with a gliding step indicator, spring transitions and horizontal or vertical layouts.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 624,
+      "files": [
+        "components/Stepper/Stepper.tsx"
+      ],
+      "registry_json": "registry/stepper.json"
+    },
+    {
+      "id": "reactbits__components__tiltedcard-ts-tw",
+      "slug": "tilted-card",
+      "title": "TiltedCard",
+      "category": "components",
+      "description": "A 3D card that tilts toward the cursor, with glare, a soft shadow, floating layers and a flip side.",
+      "dependencies": [],
+      "line_count": 694,
+      "files": [
+        "components/TiltedCard/TiltedCard.tsx"
+      ],
+      "registry_json": "registry/tilted-card.json"
+    },
+    {
+      "id": "reactbits__micro__activityribbon-ts-tw",
+      "slug": "activity-ribbon",
+      "title": "ActivityRibbon",
+      "category": "micro",
+      "description": "Scrub a line chart to read the value at each timestamp and compare it with the previous sample.",
+      "dependencies": [],
+      "line_count": 501,
+      "files": [
+        "micro/ActivityRibbon/ActivityRibbon.tsx"
+      ],
+      "registry_json": "registry/activity-ribbon.json"
+    },
+    {
+      "id": "reactbits__micro__agentgate-ts-tw",
+      "slug": "agent-gate",
+      "title": "AgentGate",
+      "category": "micro",
+      "description": "Review an agent’s request, choose its scope and allow or deny the action.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 267,
+      "files": [
+        "micro/AgentGate/AgentGate.tsx"
+      ],
+      "registry_json": "registry/agent-gate.json"
+    },
+    {
+      "id": "reactbits__micro__agentrelay-ts-tw",
+      "slug": "agent-relay",
+      "title": "AgentRelay",
+      "category": "micro",
+      "description": "A routing diagram for handing work to a specialist. Select an agent to send a pulse along its path.",
+      "dependencies": [],
+      "line_count": 259,
+      "files": [
+        "micro/AgentRelay/AgentRelay.tsx"
+      ],
+      "registry_json": "registry/agent-relay.json"
+    },
+    {
+      "id": "reactbits__micro__belltoggle-ts-tw",
+      "slug": "bell-toggle",
+      "title": "BellToggle",
+      "category": "micro",
+      "description": "Pill toggle where a press rings the bell, crossfades the label and unfurls the pill.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 342,
+      "files": [
+        "micro/BellToggle/BellToggle.tsx"
+      ],
+      "registry_json": "registry/bell-toggle.json"
+    },
+    {
+      "id": "reactbits__micro__branchedmenu-ts-tw",
+      "slug": "branched-menu",
+      "title": "BranchedMenu",
+      "category": "micro",
+      "description": "Collapsible menu that branches each section from a trunk and traces a line to your pick.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 278,
+      "files": [
+        "micro/BranchedMenu/BranchedMenu.tsx"
+      ],
+      "registry_json": "registry/branched-menu.json"
+    },
+    {
+      "id": "reactbits__micro__callchip-ts-tw",
+      "slug": "call-chip",
+      "title": "CallChip",
+      "category": "micro",
+      "description": "Tool-call chip whose fill wipes across as a live timer ticks, ending green or shaking red.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 253,
+      "files": [
+        "micro/CallChip/CallChip.tsx"
+      ],
+      "registry_json": "registry/call-chip.json"
+    },
+    {
+      "id": "reactbits__micro__chapterrail-ts-tw",
+      "slug": "chapter-rail",
+      "title": "ChapterRail",
+      "category": "micro",
+      "description": "A chapter timeline with thumbnail previews that follow the playhead as you scrub.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 306,
+      "files": [
+        "micro/ChapterRail/ChapterRail.tsx"
+      ],
+      "registry_json": "registry/chapter-rail.json"
+    },
+    {
+      "id": "reactbits__micro__codeslots-ts-tw",
+      "slug": "code-slots",
+      "title": "CodeSlots",
+      "category": "micro",
+      "description": "One-time code input whose digits spring into their slots, with paste and SMS autofill.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 537,
+      "files": [
+        "micro/CodeSlots/CodeSlots.tsx"
+      ],
+      "registry_json": "registry/code-slots.json"
+    },
+    {
+      "id": "reactbits__micro__cometdial-ts-tw",
+      "slug": "comet-dial",
+      "title": "CometDial",
+      "category": "micro",
+      "description": "Tick-ring dial you flick by angle, with a comet that streaks behind the lit head.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 477,
+      "files": [
+        "micro/CometDial/CometDial.tsx"
+      ],
+      "registry_json": "registry/comet-dial.json"
+    },
+    {
+      "id": "reactbits__micro__contextmeter-ts-tw",
+      "slug": "context-meter",
+      "title": "ContextMeter",
+      "category": "micro",
+      "description": "Explore how a conversation uses its token budget with an interactive context breakdown.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 272,
+      "files": [
+        "micro/ContextMeter/ContextMeter.tsx"
+      ],
+      "registry_json": "registry/context-meter.json"
+    },
+    {
+      "id": "reactbits__micro__dodgefield-ts-tw",
+      "slug": "dodge-field",
+      "title": "DodgeField",
+      "category": "micro",
+      "description": "Wrapper that makes any child dodge the pointer until it relents and glides home.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 303,
+      "files": [
+        "micro/DodgeField/DodgeField.tsx"
+      ],
+      "registry_json": "registry/dodge-field.json"
+    },
+    {
+      "id": "reactbits__micro__flipcard-ts-tw",
+      "slug": "flip-card",
+      "title": "FlipCard",
+      "category": "micro",
+      "description": "Two-faced card that flips in 3D on a click, drag or flick and settles on a spring.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 345,
+      "files": [
+        "micro/FlipCard/FlipCard.tsx"
+      ],
+      "registry_json": "registry/flip-card.json"
+    },
+    {
+      "id": "reactbits__micro__focuslens-ts-tw",
+      "slug": "focus-lens",
+      "title": "FocusLens",
+      "category": "micro",
+      "description": "Inspect fine detail with a movable magnifier that bends the image near its rim.",
+      "dependencies": [],
+      "line_count": 342,
+      "files": [
+        "micro/FocusLens/FocusLens.tsx"
+      ],
+      "registry_json": "registry/focus-lens.json"
+    },
+    {
+      "id": "reactbits__micro__folderfloat-ts-tw",
+      "slug": "folder-float",
+      "title": "FolderFloat",
+      "category": "micro",
+      "description": "Folder whose notes spring out into a floating cloud when it opens on hover or press.",
+      "dependencies": [
+        "matter-js@^0.20.0"
+      ],
+      "line_count": 537,
+      "files": [
+        "micro/FolderFloat/FolderFloat.tsx"
+      ],
+      "registry_json": "registry/folder-float.json"
+    },
+    {
+      "id": "reactbits__micro__foldsend-ts-tw",
+      "slug": "fold-send",
+      "title": "FoldSend",
+      "category": "micro",
+      "description": "A send button that folds a paper plane, takes off on success and offers a retry if delivery fails.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 342,
+      "files": [
+        "micro/FoldSend/FoldSend.tsx"
+      ],
+      "registry_json": "registry/fold-send.json"
+    },
+    {
+      "id": "reactbits__micro__fusebutton-ts-tw",
+      "slug": "fuse-button",
+      "title": "FuseButton",
+      "category": "micro",
+      "description": "Action button whose done state carries an undo on a burning fuse.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 373,
+      "files": [
+        "micro/FuseButton/FuseButton.tsx"
+      ],
+      "registry_json": "registry/fuse-button.json"
+    },
+    {
+      "id": "reactbits__micro__ghostcomplete-ts-tw",
+      "slug": "ghost-complete",
+      "title": "GhostComplete",
+      "category": "micro",
+      "description": "A reply composer with inline suggestions. Accept the next word or finish the draft with Tab.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 466,
+      "files": [
+        "micro/GhostComplete/GhostComplete.tsx"
+      ],
+      "registry_json": "registry/ghost-complete.json"
+    },
+    {
+      "id": "reactbits__micro__glideselect-ts-tw",
+      "slug": "glide-select",
+      "title": "GlideSelect",
+      "category": "micro",
+      "description": "Select chip whose menu pops from its corner and whose highlight glides between rows.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 391,
+      "files": [
+        "micro/GlideSelect/GlideSelect.tsx"
+      ],
+      "registry_json": "registry/glide-select.json"
+    },
+    {
+      "id": "reactbits__micro__holdbutton-ts-tw",
+      "slug": "hold-button",
+      "title": "HoldButton",
+      "category": "micro",
+      "description": "Hold-to-confirm button whose liquid fill rises while pressed and snaps back if you let go.",
+      "dependencies": [],
+      "line_count": 368,
+      "files": [
+        "micro/HoldButton/HoldButton.tsx"
+      ],
+      "registry_json": "registry/hold-button.json"
+    },
+    {
+      "id": "reactbits__micro__jellyradio-ts-tw",
+      "slug": "jelly-radio",
+      "title": "JellyRadio",
+      "category": "micro",
+      "description": "Radio group of chips where the chosen one swells and barges its neighbours outward.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 287,
+      "files": [
+        "micro/JellyRadio/JellyRadio.tsx"
+      ],
+      "registry_json": "registry/jelly-radio.json"
+    },
+    {
+      "id": "reactbits__micro__keyreveal-ts-tw",
+      "slug": "key-reveal",
+      "title": "KeyReveal",
+      "category": "micro",
+      "description": "A masked value with a character-by-character reveal and a copy action.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 298,
+      "files": [
+        "micro/KeyReveal/KeyReveal.tsx"
+      ],
+      "registry_json": "registry/key-reveal.json"
+    },
+    {
+      "id": "reactbits__micro__latticeloader-ts-tw",
+      "slug": "lattice-loader",
+      "title": "LatticeLoader",
+      "category": "micro",
+      "description": "Agent status row with a lattice of cells that brighten in a wave beside a live stopwatch.",
+      "dependencies": [],
+      "line_count": 263,
+      "files": [
+        "micro/LatticeLoader/LatticeLoader.tsx"
+      ],
+      "registry_json": "registry/lattice-loader.json"
+    },
+    {
+      "id": "reactbits__micro__mentiondeck-ts-tw",
+      "slug": "mention-deck",
+      "title": "MentionDeck",
+      "category": "micro",
+      "description": "An inline mention picker for adding people, files and agents to a prompt.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 329,
+      "files": [
+        "micro/MentionDeck/MentionDeck.tsx"
+      ],
+      "registry_json": "registry/mention-deck.json"
+    },
+    {
+      "id": "reactbits__micro__papercrumple-ts-tw",
+      "slug": "paper-crumple",
+      "title": "PaperCrumple",
+      "category": "micro",
+      "description": "An image that crumples into a textured 3D sheet while you hold and drag it.",
+      "dependencies": [
+        "three@^0.180.0"
+      ],
+      "line_count": 1222,
+      "files": [
+        "micro/PaperCrumple/PaperCrumple.tsx"
+      ],
+      "registry_json": "registry/paper-crumple.json"
+    },
+    {
+      "id": "reactbits__micro__peekrating-ts-tw",
+      "slug": "peek-rating",
+      "title": "PeekRating",
+      "category": "micro",
+      "description": "Star rating that lifts a wave of stars up to the pointer, then commits with a pop on click.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 372,
+      "files": [
+        "micro/PeekRating/PeekRating.tsx"
+      ],
+      "registry_json": "registry/peek-rating.json"
+    },
+    {
+      "id": "reactbits__micro__pincluster-ts-tw",
+      "slug": "pin-cluster",
+      "title": "PinCluster",
+      "category": "micro",
+      "description": "Explore a group of map pins and select a location to see its details.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 378,
+      "files": [
+        "micro/PinCluster/PinCluster.tsx"
+      ],
+      "registry_json": "registry/pin-cluster.json"
+    },
+    {
+      "id": "reactbits__micro__promptbar-ts-tw",
+      "slug": "prompt-bar",
+      "title": "PromptBar",
+      "category": "micro",
+      "description": "Chat composer with @ sources, / commands, a model picker, dictation and attachments.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 939,
+      "files": [
+        "micro/PromptBar/PromptBar.tsx"
+      ],
+      "registry_json": "registry/prompt-bar.json"
+    },
+    {
+      "id": "reactbits__micro__pulseheart-ts-tw",
+      "slug": "pulse-heart",
+      "title": "PulseHeart",
+      "category": "micro",
+      "description": "Like button that contracts to a dot, flips colour and pulses back as the count ticks over.",
+      "dependencies": [
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 318,
+      "files": [
+        "micro/PulseHeart/PulseHeart.tsx"
+      ],
+      "registry_json": "registry/pulse-heart.json"
+    },
+    {
+      "id": "reactbits__micro__refineframe-ts-tw",
+      "slug": "refine-frame",
+      "title": "RefineFrame",
+      "category": "micro",
+      "description": "Media frame that steps an image through generation stages without any layout shift.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 440,
+      "files": [
+        "micro/RefineFrame/RefineFrame.tsx"
+      ],
+      "registry_json": "registry/refine-frame.json"
+    },
+    {
+      "id": "reactbits__micro__rewritediff-ts-tw",
+      "slug": "rewrite-diff",
+      "title": "RewriteDiff",
+      "category": "micro",
+      "description": "Review an AI rewrite word by word, accept or reject the changes and undo a decision.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 347,
+      "files": [
+        "micro/RewriteDiff/RewriteDiff.tsx"
+      ],
+      "registry_json": "registry/rewrite-diff.json"
+    },
+    {
+      "id": "reactbits__micro__rubbersegment-ts-tw",
+      "slug": "rubber-segment",
+      "title": "RubberSegment",
+      "category": "micro",
+      "description": "Segmented control whose rubber thumb stretches across the gap and squashes into place.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 422,
+      "files": [
+        "micro/RubberSegment/RubberSegment.tsx"
+      ],
+      "registry_json": "registry/rubber-segment.json"
+    },
+    {
+      "id": "reactbits__micro__scrubfield-ts-tw",
+      "slug": "scrub-field",
+      "title": "ScrubField",
+      "category": "micro",
+      "description": "Number chip you drag to scrub, with rubber-band limits and click to type.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 418,
+      "files": [
+        "micro/ScrubField/ScrubField.tsx"
+      ],
+      "registry_json": "registry/scrub-field.json"
+    },
+    {
+      "id": "reactbits__micro__shredder-ts-tw",
+      "slug": "shredder",
+      "title": "Shredder",
+      "category": "micro",
+      "description": "A list with a paper shredder at the bottom that cuts dragged rows into curling strips.",
+      "dependencies": [
+        "react-dom@^19.0.0"
+      ],
+      "line_count": 1231,
+      "files": [
+        "micro/Shredder/Shredder.tsx"
+      ],
+      "registry_json": "registry/shredder.json"
+    },
+    {
+      "id": "reactbits__micro__signalorb-ts-tw",
+      "slug": "signal-orb",
+      "title": "SignalOrb",
+      "category": "micro",
+      "description": "A voice orb that glows while listening, rolls a wave through its center while thinking and ripples with speech. Use a live audio level or the built-in rhythm.",
+      "dependencies": [],
+      "line_count": 346,
+      "files": [
+        "micro/SignalOrb/SignalOrb.tsx"
+      ],
+      "registry_json": "registry/signal-orb.json"
+    },
+    {
+      "id": "reactbits__micro__slidecommit-ts-tw",
+      "slug": "slide-commit",
+      "title": "SlideCommit",
+      "category": "micro",
+      "description": "Slide-to-confirm handle that spins while your action runs and unfurls into a done pill.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 451,
+      "files": [
+        "micro/SlideCommit/SlideCommit.tsx"
+      ],
+      "registry_json": "registry/slide-commit.json"
+    },
+    {
+      "id": "reactbits__micro__slingbutton-ts-tw",
+      "slug": "sling-button",
+      "title": "SlingButton",
+      "category": "micro",
+      "description": "Send button you pull back like a slingshot and release to fire.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 497,
+      "files": [
+        "micro/SlingButton/SlingButton.tsx"
+      ],
+      "registry_json": "registry/sling-button.json"
+    },
+    {
+      "id": "reactbits__micro__sloshgauge-ts-tw",
+      "slug": "slosh-gauge",
+      "title": "SloshGauge",
+      "category": "micro",
+      "description": "A vertical level meter with a calibrated scale and a liquid surface that settles as you drag.",
+      "dependencies": [],
+      "line_count": 581,
+      "files": [
+        "micro/SloshGauge/SloshGauge.tsx"
+      ],
+      "registry_json": "registry/slosh-gauge.json"
+    },
+    {
+      "id": "reactbits__micro__sourcestack-ts-tw",
+      "slug": "source-stack",
+      "title": "SourceStack",
+      "category": "micro",
+      "description": "A compact stack of citations that opens into source previews and links.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 348,
+      "files": [
+        "micro/SourceStack/SourceStack.tsx"
+      ],
+      "registry_json": "registry/source-stack.json"
+    },
+    {
+      "id": "reactbits__micro__springcheck-ts-tw",
+      "slug": "spring-check",
+      "title": "SpringCheck",
+      "category": "micro",
+      "description": "Checkbox row where one spring fills the box, draws the tick and strikes through the label.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 219,
+      "files": [
+        "micro/SpringCheck/SpringCheck.tsx"
+      ],
+      "registry_json": "registry/spring-check.json"
+    },
+    {
+      "id": "reactbits__micro__squishswitch-ts-tw",
+      "slug": "squish-switch",
+      "title": "SquishSwitch",
+      "category": "micro",
+      "description": "Switch whose thumb stretches with speed and squashes against the end when you flick it.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 248,
+      "files": [
+        "micro/SquishSwitch/SquishSwitch.tsx"
+      ],
+      "registry_json": "registry/squish-switch.json"
+    },
+    {
+      "id": "reactbits__micro__statusmark-ts-tw",
+      "slug": "status-mark",
+      "title": "StatusMark",
+      "category": "micro",
+      "description": "Agent task status glyph that morphs from an idle ring to a progress arc, then a check.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 213,
+      "files": [
+        "micro/StatusMark/StatusMark.tsx"
+      ],
+      "registry_json": "registry/status-mark.json"
+    },
+    {
+      "id": "reactbits__micro__swiperow-ts-tw",
+      "slug": "swipe-row",
+      "title": "SwipeRow",
+      "category": "micro",
+      "description": "List row that swipes open to reveal actions and deletes on a full swipe.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 514,
+      "files": [
+        "micro/SwipeRow/SwipeRow.tsx"
+      ],
+      "registry_json": "registry/swipe-row.json"
+    },
+    {
+      "id": "reactbits__micro__swipetoast-ts-tw",
+      "slug": "swipe-toast",
+      "title": "SwipeToast",
+      "category": "micro",
+      "description": "Toast that swipes down to dismiss and burns a thin fuse for its remaining time.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 389,
+      "files": [
+        "micro/SwipeToast/SwipeToast.tsx"
+      ],
+      "registry_json": "registry/swipe-toast.json"
+    },
+    {
+      "id": "reactbits__micro__tearticket-ts-tw",
+      "slug": "tear-ticket",
+      "title": "TearTicket",
+      "category": "micro",
+      "description": "Ticket whose perforated stub tears off by hand, fibre by fibre, and drops away.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 813,
+      "files": [
+        "micro/TearTicket/TearTicket.tsx"
+      ],
+      "registry_json": "registry/tear-ticket.json"
+    },
+    {
+      "id": "reactbits__micro__thoughtline-ts-tw",
+      "slug": "thought-line",
+      "title": "ThoughtLine",
+      "category": "micro",
+      "description": "Reasoning trace header with a live clock that folds its steps into one line when done.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 357,
+      "files": [
+        "micro/ThoughtLine/ThoughtLine.tsx"
+      ],
+      "registry_json": "registry/thought-line.json"
+    },
+    {
+      "id": "reactbits__micro__timewheel-ts-tw",
+      "slug": "time-wheel",
+      "title": "TimeWheel",
+      "category": "micro",
+      "description": "An inertial time picker with independently scrolling wheels and snap-to-row selection.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 318,
+      "files": [
+        "micro/TimeWheel/TimeWheel.tsx"
+      ],
+      "registry_json": "registry/time-wheel.json"
+    },
+    {
+      "id": "reactbits__micro__trimrange-ts-tw",
+      "slug": "trim-range",
+      "title": "TrimRange",
+      "category": "micro",
+      "description": "Trim a waveform, slide the selection, then cue and play the cut.",
+      "dependencies": [
+        "motion@^12.23.12",
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 522,
+      "files": [
+        "micro/TrimRange/TrimRange.tsx"
+      ],
+      "registry_json": "registry/trim-range.json"
+    },
+    {
+      "id": "reactbits__micro__voicepill-ts-tw",
+      "slug": "voice-pill",
+      "title": "VoicePill",
+      "category": "micro",
+      "description": "Mic button that swells into a capsule of live equalizer bars and a timer while recording.",
+      "dependencies": [
+        "@hugeicons/react@^1.1.10",
+        "@hugeicons/core-free-icons@^4.3.3"
+      ],
+      "line_count": 548,
+      "files": [
+        "micro/VoicePill/VoicePill.tsx"
+      ],
+      "registry_json": "registry/voice-pill.json"
+    },
+    {
+      "id": "reactbits__micro__wakeslider-ts-tw",
+      "slug": "wake-slider",
+      "title": "WakeSlider",
+      "category": "micro",
+      "description": "Thumbless range slider of thin bars where drag speed raises a wake behind the handle.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 273,
+      "files": [
+        "micro/WakeSlider/WakeSlider.tsx"
+      ],
+      "registry_json": "registry/wake-slider.json"
+    },
+    {
+      "id": "reactbits__micro__warmtooltip-ts-tw",
+      "slug": "warm-tooltip",
+      "title": "WarmTooltip",
+      "category": "micro",
+      "description": "Tooltip group where the first label waits, then its siblings open instantly while warm.",
+      "dependencies": [
+        "react-dom@^19.0.0",
+        "motion@^12.23.12"
+      ],
+      "line_count": 741,
+      "files": [
+        "micro/WarmTooltip/WarmTooltip.tsx"
+      ],
+      "registry_json": "registry/warm-tooltip.json"
+    },
+    {
+      "id": "reactbits__text-animations__blurtext-ts-tw",
+      "slug": "blur-text",
+      "title": "BlurText",
+      "category": "text-animations",
+      "description": "Text starts blurred then crisply resolves for a soft-focus reveal effect.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 439,
+      "files": [
+        "text-animations/BlurText/BlurText.tsx"
+      ],
+      "registry_json": "registry/blur-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__circulartext-ts-tw",
+      "slug": "circular-text",
+      "title": "CircularText",
+      "category": "text-animations",
+      "description": "Layouts characters around a circle with optional rotation animation.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 332,
+      "files": [
+        "text-animations/CircularText/CircularText.tsx"
+      ],
+      "registry_json": "registry/circular-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__countup-ts-tw",
+      "slug": "count-up",
+      "title": "CountUp",
+      "category": "text-animations",
+      "description": "Animated number counter supporting formatting and decimals.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 493,
+      "files": [
+        "text-animations/CountUp/CountUp.tsx"
+      ],
+      "registry_json": "registry/count-up.json"
+    },
+    {
+      "id": "reactbits__text-animations__curvedloop-ts-tw",
+      "slug": "curved-loop",
+      "title": "CurvedLoop",
+      "category": "text-animations",
+      "description": "Flowing looping text path along a customizable curve with drag interaction.",
+      "dependencies": [],
+      "line_count": 466,
+      "files": [
+        "text-animations/CurvedLoop/CurvedLoop.tsx"
+      ],
+      "registry_json": "registry/curved-loop.json"
+    },
+    {
+      "id": "reactbits__text-animations__decryptedtext-ts-tw",
+      "slug": "decrypted-text",
+      "title": "DecryptedText",
+      "category": "text-animations",
+      "description": "Hacker-style decryption cycling random glyphs until resolving to real text.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 642,
+      "files": [
+        "text-animations/DecryptedText/DecryptedText.tsx"
+      ],
+      "registry_json": "registry/decrypted-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__depthtext-ts-tw",
+      "slug": "depth-text",
+      "title": "DepthText",
+      "category": "text-animations",
+      "description": "Layered extruded type with parallax that shifts against the pointer.",
+      "dependencies": [],
+      "line_count": 430,
+      "files": [
+        "text-animations/DepthText/DepthText.tsx"
+      ],
+      "registry_json": "registry/depth-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__echotext-ts-tw",
+      "slug": "echo-text",
+      "title": "EchoText",
+      "category": "text-animations",
+      "description": "Ghosted copies trail behind the text and settle into a single word.",
+      "dependencies": [],
+      "line_count": 490,
+      "files": [
+        "text-animations/EchoText/EchoText.tsx"
+      ],
+      "registry_json": "registry/echo-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__fallingtext-ts-tw",
+      "slug": "falling-text",
+      "title": "FallingText",
+      "category": "text-animations",
+      "description": "Text that breaks apart and tumbles into a pile you can drag, throw and swipe, then flies back into place.",
+      "dependencies": [
+        "matter-js@^0.20.0"
+      ],
+      "line_count": 619,
+      "files": [
+        "text-animations/FallingText/FallingText.tsx"
+      ],
+      "registry_json": "registry/falling-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__foldtext-ts-tw",
+      "slug": "fold-text",
+      "title": "FoldText",
+      "category": "text-animations",
+      "description": "Lines unfold into place like creased paper opening flat.",
+      "dependencies": [
+        "gsap@^3.13.0"
+      ],
+      "line_count": 446,
+      "files": [
+        "text-animations/FoldText/FoldText.tsx"
+      ],
+      "registry_json": "registry/fold-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__fuzzytext-ts-tw",
+      "slug": "fuzzy-text",
+      "title": "FuzzyText",
+      "category": "text-animations",
+      "description": "Vibrating fuzzy text with controllable hover intensity.",
+      "dependencies": [],
+      "line_count": 563,
+      "files": [
+        "text-animations/FuzzyText/FuzzyText.tsx"
+      ],
+      "registry_json": "registry/fuzzy-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__glitchtext-ts-tw",
+      "slug": "glitch-text",
+      "title": "GlitchText",
+      "category": "text-animations",
+      "description": "RGB split and distortion glitch effect with jitter effects.",
+      "dependencies": [],
+      "line_count": 459,
+      "files": [
+        "text-animations/GlitchText/GlitchText.tsx"
+      ],
+      "registry_json": "registry/glitch-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__gradienttext-ts-tw",
+      "slug": "gradient-text",
+      "title": "GradientText",
+      "category": "text-animations",
+      "description": "Living gradients inside your text: a sliding sweep, a drifting mesh or a swinging conic fan.",
+      "dependencies": [],
+      "line_count": 238,
+      "files": [
+        "text-animations/GradientText/GradientText.tsx"
+      ],
+      "registry_json": "registry/gradient-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__maskedheading-ts-tw",
+      "slug": "masked-heading",
+      "title": "MaskedHeading",
+      "category": "text-animations",
+      "description": "A headline with a drifting colour mesh or image showing through, revealed word by word.",
+      "dependencies": [
+        "gsap@^3.13.0"
+      ],
+      "line_count": 712,
+      "files": [
+        "text-animations/MaskedHeading/MaskedHeading.tsx"
+      ],
+      "registry_json": "registry/masked-heading.json"
+    },
+    {
+      "id": "reactbits__text-animations__neontext-ts-tw",
+      "slug": "neon-text",
+      "title": "NeonText",
+      "category": "text-animations",
+      "description": "Any text as a realistic neon sign, with glowing glass tubes, flicker and an optional acrylic backing.",
+      "dependencies": [],
+      "line_count": 2512,
+      "files": [
+        "text-animations/NeonText/NeonText.tsx"
+      ],
+      "registry_json": "registry/neon-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__particletext-ts-tw",
+      "slug": "particle-text",
+      "title": "ParticleText",
+      "category": "text-animations",
+      "description": "Text assembles from drifting particles that scatter and reform on demand.",
+      "dependencies": [],
+      "line_count": 863,
+      "files": [
+        "text-animations/ParticleText/ParticleText.tsx"
+      ],
+      "registry_json": "registry/particle-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__rotatingtext-ts-tw",
+      "slug": "rotating-text",
+      "title": "RotatingText",
+      "category": "text-animations",
+      "description": "Cycles through multiple phrases with 3D rotate / flip transitions.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 397,
+      "files": [
+        "text-animations/RotatingText/RotatingText.tsx"
+      ],
+      "registry_json": "registry/rotating-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__scrambledtext-ts-tw",
+      "slug": "scrambled-text",
+      "title": "ScrambledText",
+      "category": "text-animations",
+      "description": "Detects cursor position and applies a distortion effect to text.",
+      "dependencies": [
+        "gsap@^3.13.0"
+      ],
+      "line_count": 414,
+      "files": [
+        "text-animations/ScrambledText/ScrambledText.tsx"
+      ],
+      "registry_json": "registry/scrambled-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__scrollfloat-ts-tw",
+      "slug": "scroll-float",
+      "title": "ScrollFloat",
+      "category": "text-animations",
+      "description": "Text gently floats / parallax shifts on scroll.",
+      "dependencies": [
+        "gsap@^3.13.0"
+      ],
+      "line_count": 294,
+      "files": [
+        "text-animations/ScrollFloat/ScrollFloat.tsx"
+      ],
+      "registry_json": "registry/scroll-float.json"
+    },
+    {
+      "id": "reactbits__text-animations__scrollreveal-ts-tw",
+      "slug": "scroll-reveal",
+      "title": "ScrollReveal",
+      "category": "text-animations",
+      "description": "Text gently unblurs and reveals on scroll.",
+      "dependencies": [
+        "gsap@^3.13.0"
+      ],
+      "line_count": 349,
+      "files": [
+        "text-animations/ScrollReveal/ScrollReveal.tsx"
+      ],
+      "registry_json": "registry/scroll-reveal.json"
+    },
+    {
+      "id": "reactbits__text-animations__scrollvelocity-ts-tw",
+      "slug": "scroll-velocity",
+      "title": "ScrollVelocity",
+      "category": "text-animations",
+      "description": "Text marquee animatio - speed and distortion scale with user's scroll velocity.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 383,
+      "files": [
+        "text-animations/ScrollVelocity/ScrollVelocity.tsx"
+      ],
+      "registry_json": "registry/scroll-velocity.json"
+    },
+    {
+      "id": "reactbits__text-animations__shinytext-ts-tw",
+      "slug": "shiny-text",
+      "title": "ShinyText",
+      "category": "text-animations",
+      "description": "A sheen of light that sweeps across text, from soft bands to chrome-like reflections.",
+      "dependencies": [],
+      "line_count": 413,
+      "files": [
+        "text-animations/ShinyText/ShinyText.tsx"
+      ],
+      "registry_json": "registry/shiny-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__shuffle-ts-tw",
+      "slug": "shuffle",
+      "title": "Shuffle",
+      "category": "text-animations",
+      "description": "Animated text reveal where characters shuffle before settling.",
+      "dependencies": [
+        "gsap@^3.13.0",
+        "@gsap/react@^2.1.2"
+      ],
+      "line_count": 705,
+      "files": [
+        "text-animations/Shuffle/Shuffle.tsx"
+      ],
+      "registry_json": "registry/shuffle.json"
+    },
+    {
+      "id": "reactbits__text-animations__splitflaptext-ts-tw",
+      "slug": "split-flap-text",
+      "title": "SplitFlapText",
+      "category": "text-animations",
+      "description": "Mechanical split-flap departure board that clacks through to each new phrase.",
+      "dependencies": [],
+      "line_count": 522,
+      "files": [
+        "text-animations/SplitFlapText/SplitFlapText.tsx"
+      ],
+      "registry_json": "registry/split-flap-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__splittext-ts-tw",
+      "slug": "split-text",
+      "title": "SplitText",
+      "category": "text-animations",
+      "description": "Splits text into characters / words for staggered entrance animation.",
+      "dependencies": [
+        "gsap@^3.13.0",
+        "@gsap/react@^2.1.2"
+      ],
+      "line_count": 461,
+      "files": [
+        "text-animations/SplitText/SplitText.tsx"
+      ],
+      "registry_json": "registry/split-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__stroketext-ts-tw",
+      "slug": "stroke-text",
+      "title": "StrokeText",
+      "category": "text-animations",
+      "description": "Outlined letterforms draw themselves on, then flood with fill.",
+      "dependencies": [
+        "gsap@^3.13.0"
+      ],
+      "line_count": 474,
+      "files": [
+        "text-animations/StrokeText/StrokeText.tsx"
+      ],
+      "registry_json": "registry/stroke-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__techtext-ts-tw",
+      "slug": "tech-text",
+      "title": "TechText",
+      "category": "text-animations",
+      "description": "A wordmark whose letters turn into dashed vector paths under the cursor.",
+      "dependencies": [],
+      "line_count": 1088,
+      "files": [
+        "text-animations/TechText/TechText.tsx"
+      ],
+      "registry_json": "registry/tech-text.json"
+    },
+    {
+      "id": "reactbits__text-animations__textcursor-ts-tw",
+      "slug": "text-cursor",
+      "title": "TextCursor",
+      "category": "text-animations",
+      "description": "Text or emoji that trails your cursor as stamped copies, a following chain or a ribbon of letters.",
+      "dependencies": [],
+      "line_count": 437,
+      "files": [
+        "text-animations/TextCursor/TextCursor.tsx"
+      ],
+      "registry_json": "registry/text-cursor.json"
+    },
+    {
+      "id": "reactbits__text-animations__textloop-ts-tw",
+      "slug": "text-loop",
+      "title": "TextLoop",
+      "category": "text-animations",
+      "description": "A seamless text marquee that flows along curved SVG paths.",
+      "dependencies": [
+        "gsap@^3.13.0"
+      ],
+      "line_count": 671,
+      "files": [
+        "text-animations/TextLoop/TextLoop.tsx"
+      ],
+      "registry_json": "registry/text-loop.json"
+    },
+    {
+      "id": "reactbits__text-animations__textpressure-ts-tw",
+      "slug": "text-pressure",
+      "title": "TextPressure",
+      "category": "text-animations",
+      "description": "Characters scale / warp interactively based on pointer pressure zone.",
+      "dependencies": [],
+      "line_count": 438,
+      "files": [
+        "text-animations/TextPressure/TextPressure.tsx"
+      ],
+      "registry_json": "registry/text-pressure.json"
+    },
+    {
+      "id": "reactbits__text-animations__texttype-ts-tw",
+      "slug": "text-type",
+      "title": "TextType",
+      "category": "text-animations",
+      "description": "Typewriter effect with blinking cursor and adjustable typing cadence.",
+      "dependencies": [
+        "gsap@^3.13.0"
+      ],
+      "line_count": 438,
+      "files": [
+        "text-animations/TextType/TextType.tsx"
+      ],
+      "registry_json": "registry/text-type.json"
+    },
+    {
+      "id": "reactbits__text-animations__truefocus-ts-tw",
+      "slug": "true-focus",
+      "title": "TrueFocus",
+      "category": "text-animations",
+      "description": "Applies dynamic blur / clarity based over a series of words in order.",
+      "dependencies": [
+        "motion@^12.23.12"
+      ],
+      "line_count": 245,
+      "files": [
+        "text-animations/TrueFocus/TrueFocus.tsx"
+      ],
+      "registry_json": "registry/true-focus.json"
+    },
+    {
+      "id": "reactbits__text-animations__variableproximity-ts-tw",
+      "slug": "variable-proximity",
+      "title": "VariableProximity",
+      "category": "text-animations",
+      "description": "Letter styling changes continuously with pointer distance mapping.",
+      "dependencies": [],
+      "line_count": 464,
+      "files": [
+        "text-animations/VariableProximity/VariableProximity.tsx"
+      ],
+      "registry_json": "registry/variable-proximity.json"
+    },
+    {
+      "id": "reactbits__text-animations__warptext-ts-tw",
+      "slug": "warp-text",
+      "title": "WarpText",
+      "category": "text-animations",
+      "description": "WebGL warp that bends and refracts the text around the pointer.",
+      "dependencies": [
+        "ogl@^1.0.11"
+      ],
+      "line_count": 760,
+      "files": [
+        "text-animations/WarpText/WarpText.tsx"
+      ],
+      "registry_json": "registry/warp-text.json"
+    }
+  ]
+}

@@ -5,7 +5,8 @@ import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { getAllComponents } from "@/lib/catalog";
 import { getLiveManifest, getLiveQaStats } from "@/lib/live-manifest";
-import { queryVerifiedComponents } from "@/lib/verified-store";
+import type { CatalogComponent } from "@/lib/types";
+import { loadVerifiedStore, queryVerifiedComponents } from "@/lib/verified-store";
 
 
 export const dynamic = "force-dynamic";
@@ -42,6 +43,29 @@ export default function HomePage() {
 
 
 
+  // Build a rich, diverse 20-component gallery wall straight from our scraped & verified PNG store
+  const verifiedStore = loadVerifiedStore();
+  const preferredCats = ["hero", "dashboard", "ai-chat", "pricing", "motion", "card", "modal", "sidebar", "cta", "form", "bento", "3d", "shader"];
+  const galleryWall: CatalogComponent[] = [];
+  const wallSeenIds = new Set<string>();
+  const wallRepoCount = new Map<string, number>();
+
+  for (const cat of preferredCats) {
+    const pool = queryVerifiedComponents({ cat, sort: "stars", previewOnly: true, limit: 12 }).items || [];
+    let pickedForCat = 0;
+    for (const it of pool) {
+      if (!it.thumbnail_url || wallSeenIds.has(it.id) || it.dom_nodes < 12) continue;
+      const rc = wallRepoCount.get(it.repo) || 0;
+      if (rc >= 2) continue;
+      wallSeenIds.add(it.id);
+      wallRepoCount.set(it.repo, rc + 1);
+      galleryWall.push(it);
+      pickedForCat++;
+      if (pickedForCat >= 2 || galleryWall.length >= 20) break;
+    }
+    if (galleryWall.length >= 20) break;
+  }
+
   // Optional 9+/10 curated showcase picks (graceful fallback to featuredPro if not yet generated)
   let curatedShowcase = featuredPro;
   try {
@@ -67,6 +91,8 @@ export default function HomePage() {
         topRepos={topRepos}
         featuredPro={featuredPro}
         curatedShowcase={curatedShowcase}
+        galleryWall={galleryWall}
+        verifiedCategories={verifiedStore.categories}
       />
       <SiteFooter />
     </>

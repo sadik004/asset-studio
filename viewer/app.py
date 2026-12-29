@@ -284,9 +284,9 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
         "display: none; max-width: 420px; text-align: center; font-size: 13px; color: #64748b; "
         "font-family: system-ui, sans-serif; padding: 20px;"
         if thumb
-        else "display: none; max-width: 760px; width: 100%; background: #1e293b; border: 1px solid #f59e0b; "
+        else "display: none; max-width: 760px; width: 100%; background: var(--card); border: 1px solid #f59e0b; "
         "border-radius: 12px; padding: 16px; font-family: ui-monospace, Consolas, monospace; font-size: 12px; "
-        "color: #fde68a; white-space: pre-wrap;"
+        "color: var(--foreground); white-space: pre-wrap;"
     )
     err_js = (
         'if (el) { el.style.display = "block"; el.textContent = "Open Vite Live for full render"; }'
@@ -295,7 +295,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
     )
 
     return f"""<!DOCTYPE html>
-<html lang="en" class="{'' if theme == 'light' else 'dark'}">
+<html lang="en" class="{'' if theme == 'light' else 'dark'}" data-theme="{'light' if theme == 'light' else 'dark'}" style="color-scheme: {'light' if theme == 'light' else 'dark'};">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -346,38 +346,89 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
       theme: {{
         extend: {{
           colors: {{
-            border: 'hsl(var(--border))',
-            input: 'hsl(var(--input))',
-            ring: 'hsl(var(--ring))',
-            background: 'hsl(var(--background))',
-            foreground: 'hsl(var(--foreground))',
+            border: 'hsl(var(--border-hsl) / <alpha-value>)',
+            input: 'hsl(var(--input-hsl) / <alpha-value>)',
+            ring: 'hsl(var(--ring-hsl) / <alpha-value>)',
+            background: 'hsl(var(--background-hsl) / <alpha-value>)',
+            foreground: 'hsl(var(--foreground-hsl) / <alpha-value>)',
             primary: {{
-              DEFAULT: 'hsl(var(--primary))',
-              foreground: 'hsl(var(--primary-foreground))',
+              DEFAULT: 'hsl(var(--primary-hsl) / <alpha-value>)',
+              foreground: 'hsl(var(--primary-foreground-hsl) / <alpha-value>)',
             }},
             secondary: {{
-              DEFAULT: 'hsl(var(--secondary))',
-              foreground: 'hsl(var(--secondary-foreground))',
+              DEFAULT: 'hsl(var(--secondary-hsl) / <alpha-value>)',
+              foreground: 'hsl(var(--secondary-foreground-hsl) / <alpha-value>)',
             }},
             destructive: {{
-              DEFAULT: 'hsl(var(--destructive))',
-              foreground: 'hsl(var(--destructive-foreground))',
+              DEFAULT: 'hsl(var(--destructive-hsl) / <alpha-value>)',
+              foreground: 'hsl(var(--destructive-foreground-hsl) / <alpha-value>)',
             }},
             muted: {{
-              DEFAULT: 'hsl(var(--muted))',
-              foreground: 'hsl(var(--muted-foreground))',
+              DEFAULT: 'hsl(var(--muted-hsl) / <alpha-value>)',
+              foreground: 'hsl(var(--muted-foreground-hsl) / <alpha-value>)',
             }},
             accent: {{
-              DEFAULT: 'hsl(var(--accent))',
-              foreground: 'hsl(var(--accent-foreground))',
+              DEFAULT: 'hsl(var(--accent-hsl) / <alpha-value>)',
+              foreground: 'hsl(var(--accent-foreground-hsl) / <alpha-value>)',
             }},
             popover: {{
-              DEFAULT: 'hsl(var(--popover))',
-              foreground: 'hsl(var(--popover-foreground))',
+              DEFAULT: 'hsl(var(--popover-hsl) / <alpha-value>)',
+              foreground: 'hsl(var(--popover-foreground-hsl) / <alpha-value>)',
             }},
             card: {{
-              DEFAULT: 'hsl(var(--card))',
-              foreground: 'hsl(var(--card-foreground))',
+              DEFAULT: 'hsl(var(--card-hsl) / <alpha-value>)',
+              foreground: 'hsl(var(--card-foreground-hsl) / <alpha-value>)',
+            }},
+            line: 'hsl(var(--line-hsl) / <alpha-value>)',
+            edge: 'hsl(var(--edge-hsl) / <alpha-value>)',
+            surface: {{
+              DEFAULT: 'hsl(var(--surface-hsl) / <alpha-value>)',
+              foreground: 'hsl(var(--surface-foreground-hsl) / <alpha-value>)',
+              muted: 'hsl(var(--surface-muted-hsl) / <alpha-value>)',
+              secondary: 'hsl(var(--surface-secondary-hsl) / <alpha-value>)',
+              sunken: 'hsl(var(--surface-sunken-hsl) / <alpha-value>)',
+            }},
+            dimension: {{
+              DEFAULT: 'hsl(var(--dimension-hsl) / <alpha-value>)',
+              foreground: 'hsl(var(--dimension-foreground-hsl) / <alpha-value>)',
+            }},
+            code: {{
+              DEFAULT: 'hsl(var(--code-hsl) / <alpha-value>)',
+              foreground: 'hsl(var(--code-foreground-hsl) / <alpha-value>)',
+            }},
+            selection: {{
+              DEFAULT: 'hsl(var(--selection-hsl) / <alpha-value>)',
+              foreground: 'hsl(var(--selection-foreground-hsl) / <alpha-value>)',
+            }},
+            link: 'hsl(var(--link-hsl) / <alpha-value>)',
+            success: {{
+              DEFAULT: 'hsl(var(--success-hsl) / <alpha-value>)',
+              foreground: 'hsl(var(--success-foreground-hsl) / <alpha-value>)',
+            }},
+            warning: {{
+              DEFAULT: 'hsl(var(--warning-hsl) / <alpha-value>)',
+              foreground: 'hsl(var(--warning-foreground-hsl) / <alpha-value>)',
+            }},
+            info: {{
+              DEFAULT: 'hsl(var(--info-hsl) / <alpha-value>)',
+              foreground: 'hsl(var(--info-foreground-hsl) / <alpha-value>)',
+            }},
+            chart: {{
+              1: 'hsl(var(--chart-1-hsl) / <alpha-value>)',
+              2: 'hsl(var(--chart-2-hsl) / <alpha-value>)',
+              3: 'hsl(var(--chart-3-hsl) / <alpha-value>)',
+              4: 'hsl(var(--chart-4-hsl) / <alpha-value>)',
+              5: 'hsl(var(--chart-5-hsl) / <alpha-value>)',
+            }},
+            sidebar: {{
+              DEFAULT: 'hsl(var(--sidebar-hsl) / <alpha-value>)',
+              foreground: 'hsl(var(--sidebar-foreground-hsl) / <alpha-value>)',
+              primary: 'hsl(var(--sidebar-primary-hsl) / <alpha-value>)',
+              'primary-foreground': 'hsl(var(--sidebar-primary-foreground-hsl) / <alpha-value>)',
+              accent: 'hsl(var(--sidebar-accent-hsl) / <alpha-value>)',
+              'accent-foreground': 'hsl(var(--sidebar-accent-foreground-hsl) / <alpha-value>)',
+              border: 'hsl(var(--sidebar-border-hsl) / <alpha-value>)',
+              ring: 'hsl(var(--sidebar-ring-hsl) / <alpha-value>)',
             }},
           }},
           borderRadius: {{
@@ -389,62 +440,266 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
       }},
     }};
   </script>
-  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
-  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
-  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+  <script>
+    if (!window.React) {{
+      document.write('<script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"><\/script>');
+    }}
+  </script>
+  <script>
+    if (!window.React) {{
+      document.write('<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"><\/script>');
+    }}
+  </script>
+  <script>
+    if (window.React) {{
+      document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"><\/script>');
+    }}
+  </script>
+  <script>
+    if (window.React && !window.ReactDOM) {{
+      document.write('<script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"><\/script>');
+    }}
+  </script>
+  <script>
+    if (window.React && !window.ReactDOM) {{
+      document.write('<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"><\/script>');
+    }}
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.26.4/babel.min.js"></script>
+  <script>
+    if (!window.Babel) {{
+      document.write('<script src="https://cdn.jsdelivr.net/npm/@babel/standalone@7.26.4/babel.min.js"><\/script>');
+    }}
+  </script>
+  <script>
+    if (!window.Babel) {{
+      document.write('<script src="https://unpkg.com/@babel/standalone@7.26.4/babel.min.js"><\/script>');
+    }}
+  </script>
+  <script type="module">
+    (async () => {{
+      try {{
+        const mod = await import("https://esm.sh/ogl@1.0.11");
+        window.__OGL__ = mod;
+        window.dispatchEvent(new Event("rb-ogl-ready"));
+      }} catch (_e) {{
+        try {{
+          const mod2 = await import("https://cdn.jsdelivr.net/npm/ogl@1.0.11/+esm");
+          window.__OGL__ = mod2;
+          window.dispatchEvent(new Event("rb-ogl-ready"));
+        }} catch (_e2) {{}}
+      }}
+    }})();
+  </script>
   <style>
     :root {{
-      --background: 0 0% 100%;
-      --foreground: 222.2 84% 4.9%;
-      --card: 0 0% 100%;
-      --card-foreground: 222.2 84% 4.9%;
-      --popover: 0 0% 100%;
-      --popover-foreground: 222.2 84% 4.9%;
-      --primary: 222.2 47.4% 11.2%;
-      --primary-foreground: 210 40% 98%;
-      --secondary: 210 40% 96.1%;
-      --secondary-foreground: 222.2 47.4% 11.2%;
-      --muted: 210 40% 96.1%;
-      --muted-foreground: 215.4 16.3% 46.9%;
-      --accent: 210 40% 96.1%;
-      --accent-foreground: 222.2 47.4% 11.2%;
-      --destructive: 0 84.2% 60.2%;
-      --destructive-foreground: 210 40% 98%;
-      --border: 214.3 31.8% 91.4%;
-      --input: 214.3 31.8% 91.4%;
-      --ring: 222.2 84% 4.9%;
+      color-scheme: light;
+      --background-hsl: 0 0% 100%;
+      --foreground-hsl: 222.2 84% 4.9%;
+      --card-hsl: 0 0% 100%;
+      --card-foreground-hsl: 222.2 84% 4.9%;
+      --popover-hsl: 0 0% 100%;
+      --popover-foreground-hsl: 222.2 84% 4.9%;
+      --primary-hsl: 222.2 47.4% 11.2%;
+      --primary-foreground-hsl: 210 40% 98%;
+      --secondary-hsl: 210 40% 96.1%;
+      --secondary-foreground-hsl: 222.2 47.4% 11.2%;
+      --muted-hsl: 210 40% 96.1%;
+      --muted-foreground-hsl: 215.4 16.3% 46.9%;
+      --accent-hsl: 210 40% 96.1%;
+      --accent-foreground-hsl: 222.2 47.4% 11.2%;
+      --destructive-hsl: 0 84.2% 60.2%;
+      --destructive-foreground-hsl: 210 40% 98%;
+      --border-hsl: 214.3 31.8% 91.4%;
+      --input-hsl: 214.3 31.8% 91.4%;
+      --ring-hsl: 222.2 84% 4.9%;
+      --line-hsl: 214.3 31.8% 86%;
+      --edge-hsl: 214.3 31.8% 88%;
+      --surface-hsl: 0 0% 98%;
+      --surface-foreground-hsl: 222.2 84% 4.9%;
+      --surface-muted-hsl: 210 40% 96.1%;
+      --surface-secondary-hsl: 210 40% 94%;
+      --surface-sunken-hsl: 210 40% 93%;
+      --dimension-hsl: 215.4 16.3% 56%;
+      --dimension-foreground-hsl: 215.4 16.3% 42%;
+      --code-hsl: 210 40% 96.1%;
+      --code-foreground-hsl: 222.2 84% 4.9%;
+      --selection-hsl: 222.2 47.4% 11.2%;
+      --selection-foreground-hsl: 210 40% 98%;
+      --link-hsl: 221.2 83.2% 53.3%;
+      --success-hsl: 142.1 76.2% 36.3%;
+      --success-foreground-hsl: 355.7 100% 97.3%;
+      --warning-hsl: 38 92% 50%;
+      --warning-foreground-hsl: 48 96% 89%;
+      --info-hsl: 199 89% 48%;
+      --info-foreground-hsl: 210 40% 98%;
+      --chart-1-hsl: 12 76% 61%;
+      --chart-2-hsl: 173 58% 39%;
+      --chart-3-hsl: 197 37% 24%;
+      --chart-4-hsl: 43 74% 66%;
+      --chart-5-hsl: 27 87% 67%;
+      --sidebar-hsl: 0 0% 98%;
+      --sidebar-foreground-hsl: 240 5.3% 26.1%;
+      --sidebar-primary-hsl: 240 5.9% 10%;
+      --sidebar-primary-foreground-hsl: 0 0% 98%;
+      --sidebar-accent-hsl: 240 4.8% 95.9%;
+      --sidebar-accent-foreground-hsl: 240 5.9% 10%;
+      --sidebar-border-hsl: 220 13% 91%;
+      --sidebar-ring-hsl: 217.2 91.2% 59.8%;
       --radius: 0.5rem;
+
+      /* Tailwind v4 palette custom properties */
+      --color-white: #ffffff;
+      --color-black: #000000;
+      --color-zinc-50: #fafafa; --color-zinc-100: #f4f4f5; --color-zinc-200: #e4e4e7; --color-zinc-300: #d4d4d8; --color-zinc-400: #a1a1aa; --color-zinc-500: #71717a; --color-zinc-600: #52525b; --color-zinc-700: #3f3f46; --color-zinc-800: #27272a; --color-zinc-900: #18181b; --color-zinc-950: #09090b;
+      --color-slate-50: #f8fafc; --color-slate-100: #f1f5f9; --color-slate-200: #e2e8f0; --color-slate-300: #cbd5e1; --color-slate-400: #94a3b8; --color-slate-500: #64748b; --color-slate-600: #475569; --color-slate-700: #334155; --color-slate-800: #1e293b; --color-slate-900: #0f172a; --color-slate-950: #020617;
+      --color-gray-50: #f9fafb; --color-gray-100: #f3f4f6; --color-gray-200: #e5e7eb; --color-gray-300: #d1d5db; --color-gray-400: #9ca3af; --color-gray-500: #6b7280; --color-gray-600: #4b5563; --color-gray-700: #374151; --color-gray-800: #1f2937; --color-gray-900: #111827; --color-gray-950: #030712;
+      --color-neutral-50: #fafafa; --color-neutral-100: #f5f5f5; --color-neutral-200: #e5e5e5; --color-neutral-300: #d4d4d4; --color-neutral-400: #a3a3a3; --color-neutral-500: #737373; --color-neutral-600: #525252; --color-neutral-700: #404040; --color-neutral-800: #262626; --color-neutral-900: #171717; --color-neutral-950: #0a0a0a;
+      --color-stone-50: #fafaf9; --color-stone-100: #f5f5f4; --color-stone-200: #e7e5e4; --color-stone-300: #d6d3d1; --color-stone-400: #a8a29e; --color-stone-500: #78716c; --color-stone-600: #57534e; --color-stone-700: #44403c; --color-stone-800: #292524; --color-stone-900: #1c1917; --color-stone-950: #0c0a09;
+      --color-blue-50: #eff6ff; --color-blue-100: #dbeafe; --color-blue-200: #bfdbfe; --color-blue-300: #93c5fd; --color-blue-400: #60a5fa; --color-blue-500: #3b82f6; --color-blue-600: #2563eb; --color-blue-700: #1d4ed8; --color-blue-800: #1e40af; --color-blue-900: #1e3a8a; --color-blue-950: #172554;
+      --color-indigo-50: #eef2ff; --color-indigo-100: #e0e7ff; --color-indigo-200: #c7d2fe; --color-indigo-300: #a5b4fc; --color-indigo-400: #818cf8; --color-indigo-500: #6366f1; --color-indigo-600: #4f46e5; --color-indigo-700: #4338ca; --color-indigo-800: #3730a3; --color-indigo-900: #312e81; --color-indigo-950: #1e1b4b;
+      --color-violet-50: #f5f3ff; --color-violet-100: #ede9fe; --color-violet-200: #ddd6fe; --color-violet-300: #c4b5fd; --color-violet-400: #a78bfa; --color-violet-500: #8b5cf6; --color-violet-600: #7c3aed; --color-violet-700: #6d28d9; --color-violet-800: #5b21b6; --color-violet-900: #4c1d95; --color-violet-950: #2e1065;
+      --color-purple-50: #faf5ff; --color-purple-100: #f3e8ff; --color-purple-200: #e9d5ff; --color-purple-300: #d8b4fe; --color-purple-400: #c084fc; --color-purple-500: #a855f7; --color-purple-600: #9333ea; --color-purple-700: #7e22ce; --color-purple-800: #6b21a8; --color-purple-900: #581c87; --color-purple-950: #3b0764;
+      --color-emerald-50: #ecfdf5; --color-emerald-100: #d1fae5; --color-emerald-200: #a7f3d0; --color-emerald-300: #6ee7b7; --color-emerald-400: #34d399; --color-emerald-500: #10b981; --color-emerald-600: #059669; --color-emerald-700: #047857; --color-emerald-800: #065f46; --color-emerald-900: #064e3b; --color-emerald-950: #022c22;
+      --color-green-50: #f0fdf4; --color-green-100: #dcfce7; --color-green-200: #bbf7d0; --color-green-300: #86efac; --color-green-400: #4ade80; --color-green-500: #22c55e; --color-green-600: #16a34a; --color-green-700: #15803d; --color-green-800: #166534; --color-green-900: #14532d; --color-green-950: #052e16;
+      --color-red-50: #fef2f2; --color-red-100: #fee2e2; --color-red-200: #fecaca; --color-red-300: #fca5a5; --color-red-400: #f87171; --color-red-500: #ef4444; --color-red-600: #dc2626; --color-red-700: #b91c1c; --color-red-800: #991b1b; --color-red-900: #7f1d1d; --color-red-950: #450a0a;
+      --color-amber-50: #fffbeb; --color-amber-100: #fef3c7; --color-amber-200: #fde68a; --color-amber-300: #fcd34d; --color-amber-400: #fbbf24; --color-amber-500: #f59e0b; --color-amber-600: #d97706; --color-amber-700: #b45309; --color-amber-800: #92400e; --color-amber-900: #78350f; --color-amber-950: #451a03;
+      --color-orange-50: #fff7ed; --color-orange-100: #ffedd5; --color-orange-200: #fed7aa; --color-orange-300: #fdba74; --color-orange-400: #fb923c; --color-orange-500: #f97316; --color-orange-600: #ea580c; --color-orange-700: #c2410c; --color-orange-800: #9a3412; --color-orange-900: #7c2d12; --color-orange-950: #431407;
+      --color-rose-50: #fff1f2; --color-rose-100: #ffe4e6; --color-rose-200: #fecdd3; --color-rose-300: #fda4af; --color-rose-400: #fb7185; --color-rose-500: #f43f5e; --color-rose-600: #e11d48; --color-rose-700: #be123c; --color-rose-800: #9f1239; --color-rose-900: #881337; --color-rose-950: #4c0519;
+      --color-cyan-50: #ecfeff; --color-cyan-100: #cffafe; --color-cyan-200: #a5f3fc; --color-cyan-300: #67e8f9; --color-cyan-400: #22d3ee; --color-cyan-500: #06b6d4; --color-cyan-600: #0891b2; --color-cyan-700: #0e7490; --color-cyan-800: #155e75; --color-cyan-900: #164e63; --color-cyan-950: #083344;
+      --color-sky-50: #f0f9ff; --color-sky-100: #e0f2fe; --color-sky-200: #bae6fd; --color-sky-300: #7dd3fc; --color-sky-400: #38bdf8; --color-sky-500: #0ea5e9; --color-sky-600: #0284c7; --color-sky-700: #0369a1; --color-sky-800: #075985; --color-sky-900: #0c4a6e; --color-sky-950: #082f49;
+      --color-teal-50: #f0fdfa; --color-teal-100: #ccfbf1; --color-teal-200: #99f6e4; --color-teal-300: #5eead4; --color-teal-400: #2dd4bf; --color-teal-500: #14b8a6; --color-teal-600: #0d9488; --color-teal-700: #0f766e; --color-teal-800: #115e59; --color-teal-900: #134e4a; --color-teal-950: #042f2e;
     }}
     .dark {{
-      --background: 222.2 84% 4.9%;
-      --foreground: 210 40% 98%;
-      --card: 222.2 84% 6.5%;
-      --card-foreground: 210 40% 98%;
-      --popover: 222.2 84% 6.5%;
-      --popover-foreground: 210 40% 98%;
-      --primary: 210 40% 98%;
-      --primary-foreground: 222.2 47.4% 11.2%;
-      --secondary: 217.2 32.6% 17.5%;
-      --secondary-foreground: 210 40% 98%;
-      --muted: 217.2 32.6% 17.5%;
-      --muted-foreground: 215 20.2% 65.1%;
-      --accent: 217.2 32.6% 17.5%;
-      --accent-foreground: 210 40% 98%;
-      --destructive: 0 62.8% 40.6%;
-      --destructive-foreground: 210 40% 98%;
-      --border: 217.2 32.6% 20%;
-      --input: 217.2 32.6% 20%;
-      --ring: 212.7 26.8% 83.9%;
+      color-scheme: dark;
+      --background-hsl: 222.2 84% 4.9%;
+      --foreground-hsl: 210 40% 98%;
+      --card-hsl: 222.2 84% 6.5%;
+      --card-foreground-hsl: 210 40% 98%;
+      --popover-hsl: 222.2 84% 6.5%;
+      --popover-foreground-hsl: 210 40% 98%;
+      --primary-hsl: 210 40% 98%;
+      --primary-foreground-hsl: 222.2 47.4% 11.2%;
+      --secondary-hsl: 217.2 32.6% 17.5%;
+      --secondary-foreground-hsl: 210 40% 98%;
+      --muted-hsl: 217.2 32.6% 17.5%;
+      --muted-foreground-hsl: 215 20.2% 65.1%;
+      --accent-hsl: 217.2 32.6% 17.5%;
+      --accent-foreground-hsl: 210 40% 98%;
+      --destructive-hsl: 0 62.8% 40.6%;
+      --destructive-foreground-hsl: 210 40% 98%;
+      --border-hsl: 217.2 32.6% 20%;
+      --input-hsl: 217.2 32.6% 20%;
+      --ring-hsl: 212.7 26.8% 83.9%;
+      --line-hsl: 217.2 32.6% 24%;
+      --edge-hsl: 217.2 32.6% 22%;
+      --surface-hsl: 222.2 84% 6.5%;
+      --surface-foreground-hsl: 210 40% 98%;
+      --surface-muted-hsl: 217.2 32.6% 15%;
+      --surface-secondary-hsl: 217.2 32.6% 17.5%;
+      --surface-sunken-hsl: 222.2 84% 3.5%;
+      --dimension-hsl: 215 20.2% 52%;
+      --dimension-foreground-hsl: 215 20.2% 68%;
+      --code-hsl: 217.2 32.6% 14%;
+      --code-foreground-hsl: 210 40% 98%;
+      --selection-hsl: 210 40% 98%;
+      --selection-foreground-hsl: 222.2 47.4% 11.2%;
+      --link-hsl: 217.2 91.2% 59.8%;
+      --success-hsl: 142.1 70.6% 45.3%;
+      --success-foreground-hsl: 144.9 80.4% 10%;
+      --warning-hsl: 48 96% 53%;
+      --warning-foreground-hsl: 26 83% 14%;
+      --info-hsl: 199 89% 56%;
+      --info-foreground-hsl: 222.2 47.4% 11.2%;
+      --chart-1-hsl: 220 70% 50%;
+      --chart-2-hsl: 160 60% 45%;
+      --chart-3-hsl: 30 80% 55%;
+      --chart-4-hsl: 280 65% 60%;
+      --chart-5-hsl: 340 75% 55%;
+      --sidebar-hsl: 240 5.9% 10%;
+      --sidebar-foreground-hsl: 240 4.8% 95.9%;
+      --sidebar-primary-hsl: 224.3 76.3% 48%;
+      --sidebar-primary-foreground-hsl: 0 0% 100%;
+      --sidebar-accent-hsl: 240 3.7% 15.9%;
+      --sidebar-accent-foreground-hsl: 240 4.8% 95.9%;
+      --sidebar-border-hsl: 240 3.7% 15.9%;
+      --sidebar-ring-hsl: 217.2 91.2% 59.8%;
       --radius: 0.5rem;
     }}
-    * {{ scrollbar-width: none; border-color: hsl(var(--border)); }}
+    :root, .dark {{
+      /* Resolved CSS <color> tokens (re-evaluated on both :root and .dark) */
+      --background: hsl(var(--background-hsl));
+      --foreground: hsl(var(--foreground-hsl));
+      --card: hsl(var(--card-hsl));
+      --card-foreground: hsl(var(--card-foreground-hsl));
+      --popover: hsl(var(--popover-hsl));
+      --popover-foreground: hsl(var(--popover-foreground-hsl));
+      --primary: hsl(var(--primary-hsl));
+      --primary-foreground: hsl(var(--primary-foreground-hsl));
+      --secondary: hsl(var(--secondary-hsl));
+      --secondary-foreground: hsl(var(--secondary-foreground-hsl));
+      --muted: hsl(var(--muted-hsl));
+      --muted-foreground: hsl(var(--muted-foreground-hsl));
+      --accent: hsl(var(--accent-hsl));
+      --accent-foreground: hsl(var(--accent-foreground-hsl));
+      --destructive: hsl(var(--destructive-hsl));
+      --destructive-foreground: hsl(var(--destructive-foreground-hsl));
+      --border: hsl(var(--border-hsl));
+      --input: hsl(var(--input-hsl));
+      --ring: hsl(var(--ring-hsl));
+      --line: hsl(var(--line-hsl));
+      --edge: hsl(var(--edge-hsl));
+      --surface: hsl(var(--surface-hsl));
+      --surface-foreground: hsl(var(--surface-foreground-hsl));
+      --surface-muted: hsl(var(--surface-muted-hsl));
+      --surface-secondary: hsl(var(--surface-secondary-hsl));
+      --surface-sunken: hsl(var(--surface-sunken-hsl));
+      --dimension: hsl(var(--dimension-hsl));
+      --dimension-foreground: hsl(var(--dimension-foreground-hsl));
+      --code: hsl(var(--code-hsl));
+      --code-foreground: hsl(var(--code-foreground-hsl));
+      --selection: hsl(var(--selection-hsl));
+      --selection-foreground: hsl(var(--selection-foreground-hsl));
+      --link: hsl(var(--link-hsl));
+      --success: hsl(var(--success-hsl));
+      --success-foreground: hsl(var(--success-foreground-hsl));
+      --warning: hsl(var(--warning-hsl));
+      --warning-foreground: hsl(var(--warning-foreground-hsl));
+      --info: hsl(var(--info-hsl));
+      --info-foreground: hsl(var(--info-foreground-hsl));
+      --chart-1: hsl(var(--chart-1-hsl));
+      --chart-2: hsl(var(--chart-2-hsl));
+      --chart-3: hsl(var(--chart-3-hsl));
+      --chart-4: hsl(var(--chart-4-hsl));
+      --chart-5: hsl(var(--chart-5-hsl));
+      --sidebar: hsl(var(--sidebar-hsl));
+      --sidebar-background: var(--sidebar);
+      --sidebar-foreground: hsl(var(--sidebar-foreground-hsl));
+      --sidebar-primary: hsl(var(--sidebar-primary-hsl));
+      --sidebar-primary-foreground: hsl(var(--sidebar-primary-foreground-hsl));
+      --sidebar-accent: hsl(var(--sidebar-accent-hsl));
+      --sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground-hsl));
+      --sidebar-border: hsl(var(--sidebar-border-hsl));
+      --sidebar-ring: hsl(var(--sidebar-ring-hsl));
+      --color-background: var(--background);
+      --color-foreground: var(--foreground);
+      --color-card: var(--card);
+      --color-primary: var(--primary);
+      --color-secondary: var(--secondary);
+      --color-muted: var(--muted);
+      --color-accent: var(--accent);
+      --color-border: var(--border);
+      --color-sidebar: var(--sidebar);
+    }}
+    * {{ scrollbar-width: none; border-color: var(--border); }}
     *::-webkit-scrollbar {{ display: none; }}
     html, body {{
       margin: 0;
       padding: 0;
       {overflow_css}
-      background: hsl(var(--background));
-      color: hsl(var(--foreground));
+      background: var(--background);
+      color: var(--foreground);
     }}
     body {{
       min-height: 100vh;
@@ -457,6 +712,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
     #root {{
       position: relative;
       width: 100%;
+      height: 100vh;
       min-height: 100vh;
       box-sizing: border-box;
     }}
@@ -617,6 +873,14 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
           if (typeof __triggerReplay__ === "function") {{
             try {{ __triggerReplay__("replay"); }} catch (_) {{}}
           }}
+        }} else if (d.type === "set-theme" || d.type === "preview-theme") {{
+          var nextTheme = String(d.theme || "").trim().toLowerCase() === "light" ? "light" : "dark";
+          var isDark = nextTheme === "dark";
+          try {{
+            document.documentElement.classList.toggle("dark", isDark);
+            document.documentElement.dataset.theme = nextTheme;
+            document.documentElement.style.colorScheme = nextTheme;
+          }} catch (_) {{}}
         }}
       }});
 
@@ -777,6 +1041,71 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
           return proxy;
         }}
 
+        function splitVariantPrefix(token) {{
+          var bracketDepth = 0;
+          var parenDepth = 0;
+          var lastColon = -1;
+          for (var i = 0; i < token.length; i++) {{
+            var ch = token[i];
+            if (ch === "[") bracketDepth++;
+            else if (ch === "]" && bracketDepth > 0) bracketDepth--;
+            else if (ch === "(" && bracketDepth === 0) parenDepth++;
+            else if (ch === ")" && bracketDepth === 0 && parenDepth > 0) parenDepth--;
+            else if (ch === ":" && bracketDepth === 0 && parenDepth === 0) lastColon = i;
+          }}
+          if (lastColon === -1) return {{ variants: "", body: token }};
+          return {{ variants: token.slice(0, lastColon + 1), body: token.slice(lastColon + 1) }};
+        }}
+
+        var TW_V4_VAR_RE = /^(!?)(-?)([a-z][a-z0-9]*(?:-[a-z0-9]+)*)-\((?:([a-z-]+):)?(--[A-Za-z0-9_-]+)(?:,([^)]+))?\)(?:\/(\[[^\]]+\]|\(--[A-Za-z0-9_-]+\)|[0-9.]+))?(!?)$/;
+        var TW_COLOR_UTILS = new Set([
+          "bg", "text", "border", "border-t", "border-r", "border-b", "border-l",
+          "border-x", "border-y", "border-s", "border-e", "divide", "outline", "ring",
+          "ring-offset", "inset-ring", "shadow", "inset-shadow", "fill", "stroke",
+          "decoration", "accent", "caret", "from", "via", "to"
+        ]);
+
+        function normalizeTwV4Token(token) {{
+          if (token.indexOf("-(") === -1) return token;
+          var parts = splitVariantPrefix(token);
+          var variants = parts.variants;
+          var body = parts.body;
+          if (!body || body.charAt(0) === "[") return token;
+          var m = body.match(TW_V4_VAR_RE);
+          if (!m) return token;
+          var leadImp = m[1], neg = m[2], util = m[3], typeHint = m[4] || "";
+          var varName = m[5];
+          var fallback = m[6] ? m[6].trim().replace(/\s+/g, "_") : "";
+          var mod = m[7] || "", trailImp = m[8];
+          var imp = (leadImp || trailImp) ? "!" : "";
+          var varExpr = "var(" + varName + (fallback ? "," + fallback : "") + ")";
+          if (mod && !neg && TW_COLOR_UTILS.has(util) && (!typeHint || typeHint === "color")) {{
+            if (/^[0-9]+(?:\.[0-9]+)?$/.test(mod)) {{
+              var pct = parseFloat(mod);
+              if (pct >= 0 && pct <= 100) {{
+                return variants + imp + util + "-[color-mix(in_srgb," + varExpr + "_" + mod + "%,transparent)]";
+              }}
+            }} else if (/^\[([0-9]*\.?[0-9]+)\]$/.test(mod)) {{
+              var pctDec = Math.round(parseFloat(mod.slice(1, -1)) * 10000) / 100;
+              if (pctDec >= 0 && pctDec <= 100) {{
+                return variants + imp + util + "-[color-mix(in_srgb," + varExpr + "_" + pctDec + "%,transparent)]";
+              }}
+            }}
+          }}
+          var modOut = "";
+          if (mod) {{
+            modOut = (mod.indexOf("(--") === 0 && mod.charAt(mod.length - 1) === ")")
+              ? "/[var(" + mod.slice(1, -1) + ")]"
+              : "/" + mod;
+          }}
+          return variants + imp + neg + util + "-[" + (typeHint ? typeHint + ":" : "") + varExpr + "]" + modOut;
+        }}
+
+        function normalizeTwV4Classes(cls) {{
+          if (typeof cls !== "string" || cls.indexOf("-(") === -1) return cls;
+          return cls.replace(/\S+/g, normalizeTwV4Token);
+        }}
+
         function cn() {{
           var out = [];
           for (var i = 0; i < arguments.length; i++) {{
@@ -798,7 +1127,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
               out.push(String(a));
             }}
           }}
-          return out.join(" ");
+          return normalizeTwV4Classes(out.join(" "));
         }}
 
         // Fallback SVG placeholder for broken/non-string static image imports (e.g. hero-video)
@@ -1082,7 +1411,57 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
 
         var NON_ANIM_KEYS = {{ transition: 1, transitionEnd: 1, times: 1, ease: 1 }};
 
-        function motionStateToFrame(st) {{
+        var SVG_ATTR_PROPS = [
+          "d", "cx", "cy", "r", "rx", "ry",
+          "x1", "y1", "x2", "y2", "viewBox", "points",
+          "pathLength", "pathOffset", "pathSpacing",
+          "stopColor", "stopOpacity"
+        ];
+        var SVG_ATTR_TO_KEBAB = {{
+          strokeWidth: "stroke-width",
+          strokeDasharray: "stroke-dasharray",
+          strokeDashoffset: "stroke-dashoffset",
+          strokeLinecap: "stroke-linecap",
+          strokeLinejoin: "stroke-linejoin",
+          stopColor: "stop-color",
+          stopOpacity: "stop-opacity",
+          fillOpacity: "fill-opacity",
+          strokeOpacity: "stroke-opacity"
+        }};
+        var SVG_GEOM_ONLY_ATTRS = {{
+          d: 1, cx: 1, cy: 1, r: 1, rx: 1, ry: 1,
+          x1: 1, y1: 1, x2: 1, y2: 1, viewBox: 1, points: 1,
+          pathLength: 1, pathOffset: 1, pathSpacing: 1
+        }};
+        var SVG_PATH_TAGS = {{
+          path: 1, circle: 1, rect: 1, line: 1, polygon: 1, polyline: 1, ellipse: 1
+        }};
+
+        function isSvgTagName(tag) {{
+          return typeof tag === "string" && (
+            tag === "svg" || tag === "path" || tag === "circle" || tag === "ellipse" ||
+            tag === "rect" || tag === "line" || tag === "polygon" || tag === "polyline" ||
+            tag === "g" || tag === "defs" || tag === "linearGradient" || tag === "radialGradient" ||
+            tag === "stop" || tag === "clipPath" || tag === "mask" || tag === "pattern" ||
+            tag === "text" || tag === "tspan" || tag === "use" || tag === "filter"
+          );
+        }}
+
+        function setSvgAttr(el, key, val) {{
+          if (!el || val === undefined || val === null) return;
+          if (key === "pathOffset" || key === "pathSpacing") return;
+          var attrName = SVG_ATTR_TO_KEBAB[key] || key;
+          try {{
+            if (key === "strokeDasharray" || key === "strokeDashoffset" ||
+                key === "strokeWidth" || key === "fill" || key === "stroke" ||
+                key === "stopColor" || key === "stopOpacity") {{
+              if (el.style) el.style[key] = String(val);
+            }}
+            el.setAttribute(attrName, String(val));
+          }} catch (_) {{}}
+        }}
+
+        function motionStateToFrame(st, isSvg) {{
           if (!st || typeof st !== "object") return {{}};
           var frame = {{}};
           var tf = buildTransformFromObj(st);
@@ -1092,12 +1471,34 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
             var val = st[p];
             if (val !== undefined && val !== null && !Array.isArray(val)) {{
               var unwrapped = unwrapMotionVal(val);
-              frame[p] = (typeof unwrapped === "number" && PX_CSS_PROPS[p]) ? (unwrapped + "px") : safeToString(unwrapped);
+              frame[p] = (typeof unwrapped === "number" && PX_CSS_PROPS[p] && !isSvg)
+                ? (unwrapped + "px")
+                : safeToString(unwrapped);
             }}
           }}
-          if (st.pathLength !== undefined && typeof st.pathLength === "number") {{
-            frame.strokeDasharray = "1";
-            frame.strokeDashoffset = String(Math.max(0, 1 - st.pathLength));
+          for (var j = 0; j < SVG_ATTR_PROPS.length; j++) {{
+            var sp = SVG_ATTR_PROPS[j];
+            if (sp === "pathLength" || sp === "pathOffset" || sp === "pathSpacing") continue;
+            var sv = st[sp];
+            if (sv !== undefined && sv !== null && !Array.isArray(sv)) {{
+              frame[sp] = safeToString(unwrapMotionVal(sv));
+            }}
+          }}
+          if (st.pathLength !== undefined && !Array.isArray(st.pathLength)) {{
+            var pl = safeToNumber(unwrapMotionVal(st.pathLength));
+            var pOff = st.pathOffset !== undefined ? safeToNumber(unwrapMotionVal(st.pathOffset)) : null;
+            var pSp = st.pathSpacing !== undefined ? safeToNumber(unwrapMotionVal(st.pathSpacing)) : 1;
+            if (isFinite(pl)) {{
+              var clampedLen = Math.max(0, Math.min(1, pl));
+              frame.__svgPathLengthAttr = "1";
+              if (pOff !== null && isFinite(pOff)) {{
+                frame.strokeDasharray = clampedLen + " " + (isFinite(pSp) ? pSp : 1);
+                frame.strokeDashoffset = String(-pOff);
+              }} else {{
+                frame.strokeDasharray = "1";
+                frame.strokeDashoffset = String(Math.max(0, 1 - clampedLen));
+              }}
+            }}
           }}
           return frame;
         }}
@@ -1159,7 +1560,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
             var ks = Object.keys(src);
             for (var j = 0; j < ks.length; j++) {{
               var k = ks[j];
-              if (NON_WAAPI_LAYOUT_PROPS[k]) continue;
+              if (NON_WAAPI_LAYOUT_PROPS[k] || SVG_GEOM_ONLY_ATTRS[k] || k === "__svgPathLengthAttr") continue;
               var val = src[k];
               if (val === undefined || val === null || val === "") continue;
               if (k === "height" && String(val).trim().toLowerCase() === "auto") {{
@@ -1183,7 +1584,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
           return cleaned;
         }}
 
-        function buildKeyframes(fromState, toState, skipSynthesize) {{
+        function buildKeyframes(fromState, toState, skipSynthesize, isSvg) {{
           var maxSteps = 1;
           var keys = toState && typeof toState === "object" ? Object.keys(toState) : [];
           for (var i = 0; i < keys.length; i++) {{
@@ -1211,7 +1612,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
                 }}
               }}
               prevSnap = snap;
-              var f = motionStateToFrame(snap);
+              var f = motionStateToFrame(snap, isSvg);
               if (f.transform) hasAnyTransform = true;
               if (Object.keys(f).length > 0) frames.push(f);
             }}
@@ -1222,8 +1623,8 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
             }}
             return frames;
           }}
-          var fromF = motionStateToFrame(fromState);
-          var toF = motionStateToFrame(toState);
+          var fromF = motionStateToFrame(fromState, isSvg);
+          var toF = motionStateToFrame(toState, isSvg);
           if (Object.keys(toF).length === 0) return [];
           if (Object.keys(fromF).length === 0) {{
             if (skipSynthesize) return [toF];
@@ -1279,11 +1680,24 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
         }}
 
         function applyFrameToEl(el, frame) {{
-          if (!el || !el.style || !frame) return;
+          if (!el || !frame) return;
+          var svgEl = isSvgNode(el);
           var keys = Object.keys(frame);
           for (var i = 0; i < keys.length; i++) {{
             var k = keys[i];
-            try {{ el.style[k] = frame[k]; }} catch (_) {{}}
+            var v = frame[k];
+            if (v === undefined || v === null) continue;
+            if (svgEl && k === "__svgPathLengthAttr") {{
+              try {{ el.setAttribute("pathLength", String(v)); }} catch (_) {{}}
+              continue;
+            }}
+            if (svgEl && (SVG_GEOM_ONLY_ATTRS[k] || SVG_ATTR_TO_KEBAB[k])) {{
+              setSvgAttr(el, k, v);
+              continue;
+            }}
+            if (el.style) {{
+              try {{ el.style[k] = v; }} catch (_) {{}}
+            }}
           }}
         }}
 
@@ -1326,7 +1740,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
             var bottomVisible = rect.bottom > margin;
             var horizVisible = rect.left < vw && rect.right > 0;
             if (!topVisible || !bottomVisible || !horizVisible) {{
-              return window.self !== window.top && rect.top < vh * 1.5;
+              return window.self !== window.top && rect.top < Math.max(vh * 2.5, 2000);
             }}
             if (amount === "all") return rect.top >= 0 && rect.bottom <= vh;
             if (typeof amount === "number") {{
@@ -1355,6 +1769,8 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
           animate: undefined,
           whileInView: undefined,
           exit: undefined,
+          activeGestureLabel: null,
+          hasGestureLabels: false,
           custom: undefined,
           staggerStep: 0,
           staggerDirection: 1,
@@ -1363,6 +1779,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
         }});
 
         function makeMotionComponent(tag) {{
+          var isSvgEl = isSvgTagName(tag);
           var Comp = React.forwardRef(function(props, forwardedRef) {{
             var p = props || {{}};
             var parentCtx = React.useContext(MotionVariantContext);
@@ -1375,6 +1792,12 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
             var focusAnimRef = React.useRef(null);
             var baseFrameRef = React.useRef({{}});
             var inViewFiredRef = React.useRef(false);
+            var tapActiveRef = React.useRef(false);
+            var hoverActiveRef = React.useRef(false);
+            var focusActiveRef = React.useRef(false);
+            var activeGestureState = React.useState(null);
+            var activeGestureLabel = activeGestureState[0];
+            var setActiveGestureLabel = activeGestureState[1];
 
             var siblingIdxRef = React.useRef(null);
             if (siblingIdxRef.current === null && parentCtx.siblingCounter) {{
@@ -1395,11 +1818,19 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
               ? p.initial
               : (presenceCtx.initial === false ? false : (inheritAllowed && p.variants ? parentCtx.initial : undefined));
 
+            var inheritedTarget = parentCtx.activeGestureLabel
+              ? parentCtx.activeGestureLabel
+              : (parentCtx.animate !== undefined
+                  ? parentCtx.animate
+                  : (parentCtx.whileInView !== undefined
+                      ? parentCtx.whileInView
+                      : (parentCtx.hasGestureLabels ? parentCtx.initial : undefined)));
+
             var effAnimate = p.animate !== undefined
               ? p.animate
               : (p.whileInView !== undefined
                   ? p.whileInView
-                  : (inheritAllowed && p.variants ? (parentCtx.animate !== undefined ? parentCtx.animate : parentCtx.whileInView) : undefined));
+                  : (inheritAllowed && p.variants ? inheritedTarget : undefined));
 
             var inViewState = React.useState(true);
             var inViewActive = inViewState[0];
@@ -1415,6 +1846,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
             // Immediate whileInView mount check + IntersectionObserver for scroll updates
             React.useEffect(function() {{
               if (p.whileInView === undefined) return;
+              inViewFiredRef.current = false;
               var el = localRef.current;
               if (!el) return;
               var vp = p.viewport || {{}};
@@ -1474,20 +1906,34 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
                   var target = resolveVariantObj(def, p.variants, effCustom);
                   if (!target) return;
                   if (cmd === "set") {{
-                    var f = motionStateToFrame(target);
+                    var f = motionStateToFrame(target, isSvgEl);
                     applyFrameToEl(el, f);
                     baseFrameRef.current = Object.assign({{}}, baseFrameRef.current, f);
                     return;
                   }}
-                  var frames = buildKeyframes(baseFrameRef.current, target, false);
-                  if (frames.length >= 2 && typeof el.animate === "function") {{
+                  var frames = buildKeyframes(baseFrameRef.current, target, false, isSvgEl);
+                  var lastCtrlF = frames.length ? frames[frames.length - 1] : null;
+                  if (lastCtrlF && isSvgNode(el)) {{
+                    if (lastCtrlF.__svgPathLengthAttr !== undefined) {{
+                      try {{ el.setAttribute("pathLength", String(lastCtrlF.__svgPathLengthAttr)); }} catch (_) {{}}
+                    }}
+                    Object.keys(lastCtrlF).forEach(function(fk) {{
+                      if (SVG_GEOM_ONLY_ATTRS[fk]) setSvgAttr(el, fk, lastCtrlF[fk]);
+                    }});
+                  }}
+                  var wCtrlFrames = sanitizeWaapiFrames(frames, el);
+                  if (wCtrlFrames.length >= 2 && typeof el.animate === "function") {{
                     var tr = Object.assign({{}}, configCtx.transition || {{}}, p.transition || {{}}, target.transition || {{}});
                     var dur = resolveDurationMs(tr);
                     var del = Math.max(0, Math.round((tr.delay || 0) * 1000));
                     var iters = tr.repeat === Infinity ? Infinity : (typeof tr.repeat === "number" && tr.repeat > 0 ? tr.repeat + 1 : 1);
                     var dir = (tr.repeatType === "reverse" || tr.repeatType === "mirror") ? "alternate" : "normal";
                     try {{
-                      var anim = el.animate(frames, {{ duration: dur, delay: del, easing: resolveEase(tr.ease, tr.type), iterations: iters, direction: dir, fill: "both" }});
+                      if (activeAnimRef.current) {{
+                        try {{ activeAnimRef.current.onfinish = null; activeAnimRef.current.cancel(); }} catch (_) {{}}
+                        activeAnimRef.current = null;
+                      }}
+                      var anim = el.animate(wCtrlFrames, {{ duration: dur, delay: del, easing: resolveEase(tr.ease, tr.type), iterations: iters, direction: dir, fill: "both" }});
                       activeAnimRef.current = anim;
                       if (iters !== Infinity) {{
                         anim.onfinish = function() {{
@@ -1516,12 +1962,31 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
 
             React.useEffect(function() {{
               var el = localRef.current;
-              if (!el || !resolvedAnimate) return;
+              if (!el) return;
+              if (!resolvedAnimate) {{
+                if (resolvedInitial) {{
+                  var initF = motionStateToFrame(resolvedInitial, isSvgEl);
+                  if (Object.keys(initF).length > 0) {{
+                    applyFrameToEl(el, initF);
+                    baseFrameRef.current = Object.assign({{}}, initF);
+                    if (initF.transform && isSvgNode(el) && el.style) {{
+                      try {{
+                        el.style.transformBox = "fill-box";
+                        if (!el.style.transformOrigin && !initF.transformOrigin) el.style.transformOrigin = "center";
+                      }} catch (_) {{}}
+                    }}
+                  }}
+                }}
+                return;
+              }}
               if (p.whileInView !== undefined && !inViewActive) return;
               if (effAnimate && typeof effAnimate._subscribe === "function") return;
 
               var tr = Object.assign({{}}, configCtx.transition || {{}}, p.transition || {{}}, (resolvedAnimate && resolvedAnimate.transition) || {{}});
-              var frames = buildKeyframes(resolvedInitial, resolvedAnimate, skipSynthesize);
+              var fromSrc = Object.keys(baseFrameRef.current || {{}}).length > 0 && parentCtx.hasGestureLabels
+                ? baseFrameRef.current
+                : resolvedInitial;
+              var frames = buildKeyframes(fromSrc, resolvedAnimate, skipSynthesize, isSvgEl);
               if (!frames.length) return;
 
               var finalF = frames[frames.length - 1];
@@ -1537,9 +2002,17 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
                 else delete el.dataset.motionHidden;
               }} catch (_) {{}}
 
-              // Apply layout-only props (like flex) immediately via inline style
+              // Apply layout-only props (like flex) and SVG geometry / pathLength="1" immediately
               if (finalF.flex !== undefined && el.style) {{
                 try {{ el.style.flex = String(finalF.flex); }} catch (_) {{}}
+              }}
+              if (isSvgNode(el)) {{
+                if (finalF.__svgPathLengthAttr !== undefined) {{
+                  try {{ el.setAttribute("pathLength", String(finalF.__svgPathLengthAttr)); }} catch (_) {{}}
+                }}
+                Object.keys(finalF).forEach(function(fk) {{
+                  if (SVG_GEOM_ONLY_ATTRS[fk]) setSvgAttr(el, fk, finalF[fk]);
+                }});
               }}
 
               var waapiFrames = sanitizeWaapiFrames(frames, el);
@@ -1549,7 +2022,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
               if (hasTransform && isSvgNode(el) && el.style) {{
                 try {{
                   el.style.transformBox = "fill-box";
-                  el.style.transformOrigin = "center";
+                  if (!el.style.transformOrigin && !finalF.transformOrigin) el.style.transformOrigin = "center";
                 }} catch (_) {{}}
               }}
 
@@ -1589,24 +2062,39 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
                   fill: "both"
                 }});
                 activeAnimRef.current = anim;
+                var finishSafetyTimer = null;
                 if (iters !== Infinity) {{
-                  anim.onfinish = function() {{
-                    applyFrameToEl(el, finalF);
-                    baseFrameRef.current = Object.assign({{}}, finalF);
+                  var commitFinish = function() {{
+                    if (finishSafetyTimer !== null) {{
+                      window.clearTimeout(finishSafetyTimer);
+                      finishSafetyTimer = null;
+                    }}
+                    if (el && el.isConnected) {{
+                      applyFrameToEl(el, finalF);
+                      baseFrameRef.current = Object.assign({{}}, finalF);
+                    }}
                     try {{ anim.cancel(); }} catch (_) {{}}
                     if (activeAnimRef.current === anim) activeAnimRef.current = null;
                     if (typeof p.onAnimationComplete === "function") {{
                       try {{ p.onAnimationComplete(); }} catch (_) {{}}
                     }}
                   }};
+                  anim.onfinish = commitFinish;
+                  finishSafetyTimer = window.setTimeout(commitFinish, durMs + delMs + 260);
                 }} else {{
-                  baseFrameRef.current = Object.assign({{}}, waapiFrames[0]);
+                  if (waapiFrames[0] && String(waapiFrames[0].opacity) !== "0" && String(waapiFrames[0].strokeDashoffset) !== "1") {{
+                    baseFrameRef.current = Object.assign({{}}, waapiFrames[0]);
+                  }}
                 }}
               }} catch (_) {{
                 applyFrameToEl(el, finalF);
               }}
 
               return function() {{
+                if (typeof finishSafetyTimer === "number") {{
+                  window.clearTimeout(finishSafetyTimer);
+                  finishSafetyTimer = null;
+                }}
                 if (activeAnimRef.current) {{
                   try {{
                     activeAnimRef.current.onfinish = null;
@@ -1697,6 +2185,51 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
                 unsubs.forEach(function(u) {{ try {{ u(); }} catch (_) {{}} }});
               }};
             }}, [rawStyle, writeTransformFromStyle]);
+
+            // Collect top-level MotionValue props (e.g. <motion.radialGradient cx/cy>)
+            var propMvEntries = [];
+            var pKeys = Object.keys(p);
+            for (var pki = 0; pki < pKeys.length; pki++) {{
+              var pk = pKeys[pki];
+              if (pk === "style" || pk === "children" || pk === "ref" || pk === "key" || /^on[A-Z]/.test(pk) || MOTION_STRIP_SET[pk]) continue;
+              if (isMotionValue(p[pk])) {{
+                propMvEntries.push([pk, p[pk]]);
+              }}
+            }}
+            var propMvSig = propMvEntries.map(function(x) {{ return x[0]; }}).join(",");
+
+            React.useEffect(function() {{
+              if (!propMvEntries.length || !localRef.current) return;
+              var el = localRef.current;
+              var unsubs = propMvEntries.map(function(pair) {{
+                var attrName = pair[0];
+                var mv = pair[1];
+                return mv.on("change", function(nextVal) {{
+                  if (!el) return;
+                  var strVal = safeToString(nextVal);
+                  if (isSvgNode(el)) {{
+                    setSvgAttr(el, attrName, strVal);
+                  }} else {{
+                    try {{ el.setAttribute(attrName, strVal); }} catch (_) {{}}
+                  }}
+                }});
+              }});
+              return function() {{
+                unsubs.forEach(function(u) {{ try {{ u(); }} catch (_) {{}} }});
+              }};
+            }}, [propMvSig, tag]);
+
+            // Cancel gesture animations cleanly on unmount
+            React.useEffect(function() {{
+              return function() {{
+                [hoverAnimRef, tapAnimRef, focusAnimRef].forEach(function(r) {{
+                  if (r && r.current) {{
+                    try {{ r.current.onfinish = null; r.current.cancel(); }} catch (_) {{}}
+                    r.current = null;
+                  }}
+                }});
+              }};
+            }}, []);
 
             // Real pointer-capture drag support (for polaroid-drag, liquid-glass, etc.)
             var dragEnabled = Boolean(p.drag);
@@ -1876,6 +2409,9 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
             var userOnMouseLeave = p.onMouseLeave;
             var userOnMouseDown = p.onMouseDown;
             var userOnMouseUp = p.onMouseUp;
+            var userOnPointerDown = p.onPointerDown;
+            var userOnPointerUp = p.onPointerUp;
+            var userOnPointerCancel = p.onPointerCancel;
             var userOnFocus = p.onFocus;
             var userOnBlur = p.onBlur;
             var onHoverStart = p.onHoverStart;
@@ -1887,20 +2423,74 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
             stripMotionProps(rest);
             if (resolvedStyle !== undefined) rest.style = resolvedStyle;
             else if (rest.style !== undefined) rest.style = sanitizeStyleObj(rest.style);
+            if (typeof rest.className === "string" && rest.className.indexOf("-(") !== -1) {{
+              rest.className = normalizeTwV4Classes(rest.className);
+            }}
+            // Unwrap direct MotionValue props so React receives primitives
+            for (var rmi = 0; rmi < propMvEntries.length; rmi++) {{
+              rest[propMvEntries[rmi][0]] = safeToString(unwrapMotionVal(propMvEntries[rmi][1]));
+            }}
+            // Seed SVG pathLength="1" and resolved SVG geometry (d, cx, cy, etc.) on initial React render
+            if (isSvgEl) {{
+              if (SVG_PATH_TAGS[tag]) {{
+                var hasPathLenAnim = Boolean(
+                  (resolvedInitial && resolvedInitial.pathLength !== undefined) ||
+                  (resolvedAnimate && resolvedAnimate.pathLength !== undefined) ||
+                  p.pathLength !== undefined
+                );
+                if (hasPathLenAnim && rest.pathLength === undefined) {{
+                  rest.pathLength = "1";
+                }}
+              }}
+              var seedSrc = resolvedAnimate || resolvedInitial;
+              if (seedSrc && typeof seedSrc === "object") {{
+                for (var sgi = 0; sgi < SVG_ATTR_PROPS.length; sgi++) {{
+                  var sg = SVG_ATTR_PROPS[sgi];
+                  if (sg === "pathLength" || sg === "pathOffset" || sg === "pathSpacing") continue;
+                  if (rest[sg] === undefined && seedSrc[sg] !== undefined && !Array.isArray(seedSrc[sg])) {{
+                    rest[sg] = safeToString(unwrapMotionVal(seedSrc[sg]));
+                  }}
+                }}
+              }}
+            }}
             rest.ref = setCombinedRef;
 
-            function runGestureAnim(refSlot, targetObj, durMs, easeStr) {{
+            var hasHoverLabel = isVariantLabel(p.whileHover);
+            var hasTapLabel = isVariantLabel(p.whileTap);
+            var hasFocusLabel = isVariantLabel(p.whileFocus);
+
+            function syncGestureCtx() {{
+              var nextLbl = null;
+              if (tapActiveRef.current && hasTapLabel) nextLbl = p.whileTap;
+              else if (hoverActiveRef.current && hasHoverLabel) nextLbl = p.whileHover;
+              else if (focusActiveRef.current && hasFocusLabel) nextLbl = p.whileFocus;
+              setActiveGestureLabel(function(prev) {{ return prev === nextLbl ? prev : nextLbl; }});
+            }}
+
+            function runGestureAnim(refSlot, targetObj, fallbackDurMs, fallbackEaseStr) {{
               var el = localRef.current;
-              if (!targetObj || !el || typeof el.animate !== "function") return;
-              var gf = motionStateToFrame(targetObj);
+              if (!targetObj || !el) return;
+              var gf = motionStateToFrame(targetObj, isSvgEl);
               var gfKeys = Object.keys(gf);
               if (!gfKeys.length) return;
+              if (isSvgNode(el)) {{
+                for (var gi = 0; gi < gfKeys.length; gi++) {{
+                  if (SVG_GEOM_ONLY_ATTRS[gfKeys[gi]]) setSvgAttr(el, gfKeys[gi], gf[gfKeys[gi]]);
+                }}
+              }}
+              if (typeof el.animate !== "function") {{
+                applyFrameToEl(el, gf);
+                return;
+              }}
               try {{
                 if (activeAnimRef.current && activeAnimRef.current.playState === "finished") {{
                   applyFrameToEl(el, baseFrameRef.current);
                   activeAnimRef.current.cancel();
                   activeAnimRef.current = null;
                 }}
+                var gTr = targetObj.transition || p.transition || configCtx.transition;
+                var durMs = gTr ? resolveDurationMs(gTr) : fallbackDurMs;
+                var easeStr = (gTr && (gTr.ease || gTr.type)) ? resolveEase(gTr.ease, gTr.type) : fallbackEaseStr;
                 var fromF = {{}};
                 var cs = window.getComputedStyle(el);
                 for (var i = 0; i < gfKeys.length; i++) {{
@@ -1924,7 +2514,11 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
 
             function clearGestureAnim(refSlot) {{
               var el = localRef.current;
-              if (!refSlot.current || !el) return;
+              if (!el) return;
+              if (!refSlot.current) {{
+                if (isSvgNode(el) && baseFrameRef.current) applyFrameToEl(el, baseFrameRef.current);
+                return;
+              }}
               try {{
                 var prev = refSlot.current;
                 prev.onfinish = null;
@@ -1932,6 +2526,9 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
                 refSlot.current = null;
                 var restoreKeys = Object.keys(baseFrameRef.current || {{}});
                 if (restoreKeys.length && typeof el.animate === "function") {{
+                  var cTr = p.transition || configCtx.transition;
+                  var backDur = cTr ? resolveDurationMs(cTr) : 150;
+                  var backEase = (cTr && (cTr.ease || cTr.type)) ? resolveEase(cTr.ease, cTr.type) : "cubic-bezier(0.22, 1, 0.36, 1)";
                   var cs = window.getComputedStyle(el);
                   var curF = {{}};
                   var tgtF = {{}};
@@ -1943,7 +2540,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
                   var rFrames = sanitizeWaapiFrames([curF, tgtF], el);
                   if (!framesAreNoop(rFrames) && rFrames.length >= 2) {{
                     var backAnim = el.animate(rFrames, {{
-                      duration: 150, easing: "cubic-bezier(0.22, 1, 0.36, 1)", fill: "forwards"
+                      duration: backDur, easing: backEase, fill: "forwards"
                     }});
                     backAnim.onfinish = function() {{
                       applyFrameToEl(el, baseFrameRef.current);
@@ -1957,55 +2554,100 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
                 applyFrameToEl(el, baseFrameRef.current);
               }}
             }}
-            if (resolvedHover || onHoverStart || onHoverEnd || resolvedTap || onTapCancel) {{
+
+            if (resolvedHover || hasHoverLabel || onHoverStart || onHoverEnd || resolvedTap || hasTapLabel || onTapCancel) {{
               rest.onMouseEnter = function(e) {{
                 if (typeof userOnMouseEnter === "function") userOnMouseEnter(e);
+                hoverActiveRef.current = true;
+                if (hasHoverLabel) syncGestureCtx();
                 if (typeof onHoverStart === "function") onHoverStart(e, {{ point: {{ x: e.clientX, y: e.clientY }} }});
                 if (resolvedHover) runGestureAnim(hoverAnimRef, resolvedHover, 200, "cubic-bezier(0.22, 1, 0.36, 1)");
               }};
               rest.onMouseLeave = function(e) {{
                 if (typeof userOnMouseLeave === "function") userOnMouseLeave(e);
+                hoverActiveRef.current = false;
                 if (typeof onHoverEnd === "function") onHoverEnd(e, {{ point: {{ x: e.clientX, y: e.clientY }} }});
                 clearGestureAnim(hoverAnimRef);
-                if (tapAnimRef.current) {{
+                if (tapActiveRef.current || tapAnimRef.current) {{
+                  tapActiveRef.current = false;
                   if (typeof onTapCancel === "function") onTapCancel(e, {{ point: {{ x: e.clientX, y: e.clientY }} }});
                   clearGestureAnim(tapAnimRef);
                 }}
+                if (hasHoverLabel || hasTapLabel) syncGestureCtx();
               }};
             }}
 
-            if (resolvedTap || onTapStart || onTap || onTapCancel) {{
-              rest.onMouseDown = function(e) {{
-                if (typeof userOnMouseDown === "function") userOnMouseDown(e);
+            if (resolvedTap || hasTapLabel || onTapStart || onTap || onTapCancel) {{
+              var handleTapDown = function(e) {{
+                if (tapActiveRef.current) return;
+                tapActiveRef.current = true;
+                if (hasTapLabel) syncGestureCtx();
                 if (typeof onTapStart === "function") onTapStart(e, {{ point: {{ x: e.clientX, y: e.clientY }} }});
                 if (resolvedTap) runGestureAnim(tapAnimRef, resolvedTap, 120, "ease-out");
               }};
+              var handleTapUp = function(e) {{
+                if (!tapActiveRef.current) return;
+                tapActiveRef.current = false;
+                if (hasTapLabel) syncGestureCtx();
+                if (typeof onTap === "function") {{
+                  try {{ onTap(e, {{ point: {{ x: e.clientX, y: e.clientY }} }}); }} catch (_) {{}}
+                }}
+                clearGestureAnim(tapAnimRef);
+              }};
+              var handleTapAbort = function(e) {{
+                if (!tapActiveRef.current) return;
+                tapActiveRef.current = false;
+                if (hasTapLabel) syncGestureCtx();
+                if (typeof onTapCancel === "function") onTapCancel(e, {{ point: {{ x: e.clientX, y: e.clientY }} }});
+                clearGestureAnim(tapAnimRef);
+              }};
+              rest.onPointerDown = function(e) {{
+                if (typeof userOnPointerDown === "function") userOnPointerDown(e);
+                handleTapDown(e);
+              }};
+              rest.onPointerUp = function(e) {{
+                if (typeof userOnPointerUp === "function") userOnPointerUp(e);
+                handleTapUp(e);
+              }};
+              rest.onPointerCancel = function(e) {{
+                if (typeof userOnPointerCancel === "function") userOnPointerCancel(e);
+                handleTapAbort(e);
+              }};
+              rest.onMouseDown = function(e) {{
+                if (typeof userOnMouseDown === "function") userOnMouseDown(e);
+                handleTapDown(e);
+              }};
               rest.onMouseUp = function(e) {{
                 if (typeof userOnMouseUp === "function") userOnMouseUp(e);
-                if (typeof onTap === "function") onTap(e, {{ point: {{ x: e.clientX, y: e.clientY }} }});
-                clearGestureAnim(tapAnimRef);
+                handleTapUp(e);
               }};
             }}
 
-            if (resolvedFocus) {{
+            if (resolvedFocus || hasFocusLabel) {{
               rest.onFocus = function(e) {{
                 if (typeof userOnFocus === "function") userOnFocus(e);
-                runGestureAnim(focusAnimRef, resolvedFocus, 160, "ease-out");
+                focusActiveRef.current = true;
+                if (hasFocusLabel) syncGestureCtx();
+                if (resolvedFocus) runGestureAnim(focusAnimRef, resolvedFocus, 160, "ease-out");
               }};
               rest.onBlur = function(e) {{
                 if (typeof userOnBlur === "function") userOnBlur(e);
+                focusActiveRef.current = false;
+                if (hasFocusLabel) syncGestureCtx();
                 clearGestureAnim(focusAnimRef);
               }};
             }}
 
             var elNode = React.createElement(tag, rest, p.children);
 
-            // Propagate variant labels, whileInView, custom, staggerChildren, delayChildren
+            // Propagate variant labels, gesture labels, whileInView, custom, staggerChildren, delayChildren
             var animTr = (resolvedAnimate && resolvedAnimate.transition) || p.transition || {{}};
+            var hasOwnGestureLabels = hasHoverLabel || hasTapLabel || hasFocusLabel;
             var providesCtx = (
               isVariantLabel(p.initial) ||
               isVariantLabel(p.animate) ||
               isVariantLabel(p.whileInView) ||
+              hasOwnGestureLabels ||
               p.custom !== undefined ||
               Boolean(animTr.staggerChildren) ||
               Boolean(animTr.delayChildren)
@@ -2017,6 +2659,8 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
                 animate: isVariantLabel(p.animate) ? p.animate : parentCtx.animate,
                 whileInView: isVariantLabel(p.whileInView) ? p.whileInView : parentCtx.whileInView,
                 exit: isVariantLabel(p.exit) ? p.exit : parentCtx.exit,
+                activeGestureLabel: hasOwnGestureLabels ? activeGestureLabel : parentCtx.activeGestureLabel,
+                hasGestureLabels: hasOwnGestureLabels || parentCtx.hasGestureLabels,
                 custom: effCustom,
                 staggerStep: animTr.staggerChildren || 0,
                 staggerDirection: animTr.staggerDirection || 1,
@@ -2913,6 +3557,93 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
         window.__MOTION_UTILS_SHIM__ = __MOTION_UTILS_SHIM__;
 
         var SHIMS = Object.assign({{}}, React, __MOTION_UTILS_SHIM__, {{
+          createPortal: function(children, container, key) {{
+            if (ReactDOM && typeof ReactDOM.createPortal === "function" && container) {{
+              return ReactDOM.createPortal(children, container, key);
+            }}
+            return children || null;
+          }},
+          flushSync: function(fn) {{
+            if (ReactDOM && typeof ReactDOM.flushSync === "function") {{
+              return ReactDOM.flushSync(fn);
+            }}
+            return typeof fn === "function" ? fn() : undefined;
+          }},
+          useGesture: function(handlers, config) {{
+            var targetRef = config && config.target;
+            var eventOpts = (config && config.eventOptions) || {{ passive: false }};
+            React.useEffect(function() {{
+              var el = targetRef && targetRef.current;
+              if (!el || !handlers) return;
+              var active = false;
+              var sx = 0, sy = 0, lx = 0, ly = 0, lt = 0;
+              function onDown(e) {{
+                active = true;
+                sx = lx = e.clientX; sy = ly = e.clientY;
+                lt = performance.now();
+                if (typeof handlers.onDragStart === "function") {{
+                  handlers.onDragStart({{ event: e, first: true, last: false, movement: [0, 0], velocity: [0, 0], direction: [0, 0] }});
+                }}
+              }}
+              function onMove(e) {{
+                if (!active) return;
+                var now = performance.now();
+                var dt = Math.max(1, now - lt);
+                var dx = e.clientX - lx, dy = e.clientY - ly;
+                var mx = e.clientX - sx, my = e.clientY - sy;
+                lx = e.clientX; ly = e.clientY; lt = now;
+                if (typeof handlers.onDrag === "function") {{
+                  handlers.onDrag({{
+                    event: e, first: false, last: false,
+                    movement: [mx, my],
+                    velocity: [Math.abs(dx / dt), Math.abs(dy / dt)],
+                    direction: [dx < 0 ? -1 : (dx > 0 ? 1 : 0), dy < 0 ? -1 : (dy > 0 ? 1 : 0)]
+                  }});
+                }}
+              }}
+              function onUp(e) {{
+                if (!active) return;
+                active = false;
+                var now = performance.now();
+                var dt = Math.max(1, now - lt);
+                var dx = e.clientX - lx, dy = e.clientY - ly;
+                var mx = e.clientX - sx, my = e.clientY - sy;
+                if (typeof handlers.onDrag === "function") {{
+                  handlers.onDrag({{
+                    event: e, first: false, last: true,
+                    movement: [mx, my],
+                    velocity: [Math.abs(dx / dt), Math.abs(dy / dt)],
+                    direction: [dx < 0 ? -1 : (dx > 0 ? 1 : 0), dy < 0 ? -1 : (dy > 0 ? 1 : 0)]
+                  }});
+                }}
+                if (typeof handlers.onDragEnd === "function") {{
+                  handlers.onDragEnd({{ event: e, last: true, movement: [mx, my] }});
+                }}
+              }}
+              el.addEventListener("pointerdown", onDown, eventOpts);
+              window.addEventListener("pointermove", onMove, eventOpts);
+              window.addEventListener("pointerup", onUp);
+              window.addEventListener("pointercancel", onUp);
+              return function() {{
+                el.removeEventListener("pointerdown", onDown, eventOpts);
+                window.removeEventListener("pointermove", onMove, eventOpts);
+                window.removeEventListener("pointerup", onUp);
+                window.removeEventListener("pointercancel", onUp);
+              }};
+            }}, [targetRef]);
+            return function() {{
+              return {{
+                onPointerDown: function(e) {{
+                  if (handlers && typeof handlers.onDragStart === "function") {{
+                    handlers.onDragStart({{ event: e, first: true, last: false, movement: [0, 0], velocity: [0, 0], direction: [0, 0] }});
+                  }}
+                }}
+              }};
+            }};
+          }},
+          useDrag: function(handler, config) {{
+            return SHIMS.useGesture({{ onDrag: handler }}, config);
+          }},
           cn: cn,
           clsx: cn,
           cx: cn,
@@ -3003,7 +3734,15 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
           useAnimate: useAnimateHook,
           useMotionValue: useMotionValueHook,
           useHotkeys: function() {{ return _stableRefObj; }},
+          useSound: function() {{
+            var playFn = function() {{}};
+            return [playFn, {{ sound: null, stop: function() {{}}, pause: function() {{}}, duration: 0, isPlaying: false }}];
+          }},
           stagger: function(step) {{ return step || 0.08; }},
+          cubicBezier: function(x1, y1, x2, y2) {{
+            var pts = [Number(x1) || 0, Number(y1) || 0, Number(x2) || 0, Number(y2) || 0];
+            return function(t) {{ return evalEase(pts, t); }};
+          }},
           animate: animateGlobal,
         }});
 
@@ -3450,6 +4189,20 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
           src = rewriteImportMeta(src);
           src = rewriteDynamicImports(src);
 
+          // Rewrite legacy shadcn v3 hsl(var(--token)) so dual-compatible full-color :root tokens never nest hsl(hsl(...))
+          src = src.replace(
+            /hsla?\(\s*var\((--[a-zA-Z0-9_-]+)\)\s*\/\s*([0-9]*\.?[0-9]+)(%?)\s*\)/g,
+            function(_m, vname, alpha, pct) {{
+              var num = parseFloat(alpha);
+              var pctStr = pct === "%" ? (alpha + "%") : (num <= 1 ? (Math.round(num * 10000) / 100) + "%" : (alpha + "%"));
+              return "color-mix(in srgb, var(" + vname + ") " + pctStr + ", transparent)";
+            }}
+          );
+          src = src.replace(
+            /hsla?\(\s*var\((--(?:background|foreground|card|card-foreground|popover|popover-foreground|primary|primary-foreground|secondary|secondary-foreground|muted|muted-foreground|accent|accent-foreground|destructive|destructive-foreground|border|input|ring|line|edge|surface|surface-foreground|surface-muted|surface-secondary|surface-sunken|dimension|dimension-foreground|code|code-foreground|selection|selection-foreground|link|success|success-foreground|warning|warning-foreground|info|info-foreground|chart-[1-5]|sidebar(?:-[a-z-]+)?))\)\s*\)/g,
+            "var($1)"
+          );
+
           var entry = defaultName || exportsFound.find(function(n) {{ return /^[A-Z]/.test(n); }}) || exportsFound[0] || null;
           return {{ code: src, entry: entry, importedIds: Array.from(importedIds) }};
         }}
@@ -3506,8 +4259,10 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
         var ICON_SUFFIX_RE = /(?:Icon|Arrow|Chevron|Checkmark|Line|Fill)$/;
         var UPPER_DATA_CONST_RE = /^[A-Z][A-Z0-9_]*$/;
         var REACT_META_PROPS = new Set([
-          "defaultProps", "propTypes", "contextType", "contextTypes",
+          "defaultProps", "propTypes", "PropTypes", "contextType", "contextTypes",
           "childContextTypes", "getDerivedStateFromProps", "getDerivedStateFromError",
+          "getDefaultProps", "getChildContext", "displayName", "isReactComponent",
+          "render", "mixins", "$$typeof",
           "compare", "type", "_payload", "_init", "__proto__", "then"
         ]);
 
@@ -3526,8 +4281,121 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
           }});
         }}
 
+        function makeSafeThreeShim() {{
+          var base = makeDeepSafeProxy("THREE");
+          function SafeWebGLRenderer(opts) {{
+            var canvas = (opts && opts.canvas) ? opts.canvas : (typeof document !== "undefined" ? document.createElement("canvas") : null);
+            if (canvas) {{
+              canvas.width = canvas.width || 640;
+              canvas.height = canvas.height || 360;
+              if (canvas.style && !canvas.style.display) canvas.style.display = "block";
+            }}
+            this.domElement = canvas;
+            this.shadowMap = {{ enabled: false, type: 0 }};
+            this.capabilities = {{ getMaxAnisotropy: function() {{ return 1; }}, isWebGL2: false }};
+            this.toneMapping = 0;
+            this.toneMappingExposure = 1;
+            this.outputColorSpace = "srgb";
+            this.setSize = function(w, h) {{ if (canvas && w > 0 && h > 0) {{ canvas.width = Math.round(w); canvas.height = Math.round(h); }} }};
+            this.setPixelRatio = function() {{}};
+            this.setClearColor = function() {{}};
+            this.setViewport = function() {{}};
+            this.setScissor = function() {{}};
+            this.setScissorTest = function() {{}};
+            this.render = function() {{}};
+            this.compile = function() {{}};
+            this.dispose = function() {{}};
+            this.forceContextLoss = function() {{}};
+            this.getContext = function() {{ return canvas ? (canvas.getContext("webgl2") || canvas.getContext("webgl") || canvas.getContext("2d")) : null; }};
+            this.getSize = function(target) {{ if (target && typeof target.set === "function") return target.set(canvas ? canvas.width : 640, canvas ? canvas.height : 360); return {{ x: canvas ? canvas.width : 640, y: canvas ? canvas.height : 360 }}; }};
+            this.getPixelRatio = function() {{ return 1; }};
+            this.getDrawingBufferSize = this.getSize;
+          }}
+          return new Proxy(base, {{
+            get: function(target, prop) {{
+              if (prop === "WebGLRenderer") return SafeWebGLRenderer;
+              return target[prop];
+            }}
+          }});
+        }}
+
+        function makeSafeOglRenderer(opts) {{
+          var canvas = (opts && opts.canvas) ? opts.canvas : (typeof document !== "undefined" ? document.createElement("canvas") : null);
+          var gl = null;
+          if (canvas) {{
+            try {{ gl = canvas.getContext("webgl2", opts) || canvas.getContext("webgl", opts); }} catch (_e) {{}}
+          }}
+          if (!gl) {{
+            gl = makeDeepSafeProxy("ogl.gl");
+          }}
+          this.gl = gl;
+          this.gl.canvas = canvas;
+          this.canvas = canvas;
+          this.dpr = (opts && opts.dpr) || 1;
+          this.width = (opts && opts.width) || 640;
+          this.height = (opts && opts.height) || 360;
+          this.isWebgl2 = Boolean(typeof WebGL2RenderingContext !== "undefined" && gl instanceof WebGL2RenderingContext);
+          this.setSize = function(w, h) {{ this.width = w || 640; this.height = h || 360; if (canvas) {{ canvas.width = Math.round(this.width * this.dpr); canvas.height = Math.round(this.height * this.dpr); }} }};
+          this.render = function() {{}};
+          this.bindFramebuffer = function() {{}};
+          this.getExtension = function() {{ return null; }};
+        }}
+
+        function SafeGenericClass() {{
+          var p = makeDeepSafeProxy("ogl.instance");
+          this.gl = p;
+          this.uniforms = new Proxy({{}}, {{ get: function(t, k) {{ if (!(k in t)) t[k] = {{ value: 0 }}; return t[k]; }} }});
+          this.program = {{ uniforms: this.uniforms }};
+          this.texture = p;
+          this.textures = [p];
+          this.buffer = null;
+          this.width = 640;
+          this.height = 360;
+          this.scale = {{ set: function() {{}} }};
+          this.position = {{ set: function() {{}} }};
+          this.rotation = {{ set: function() {{}} }};
+          this.setParent = function() {{}};
+          this.setSize = function() {{}};
+          this.update = function() {{}};
+          this.dispose = function() {{}};
+          this.addAttribute = function() {{}};
+        }}
+
+        var __OGL_FALLBACK_SET__ = new Set(["Renderer", "Program", "Mesh", "Triangle", "Geometry", "RenderTarget", "Texture", "Camera", "Transform", "Plane", "Vec2", "Vec3", "Color", "Post"]);
+
+        var __R3F_DROP_PROPS__ = new Set(["frameloop", "dpr", "camera", "gl", "shadows", "orthographic", "linear", "flat", "legacy", "onCreated", "resize", "events", "raycaster", "performance", "fallback"]);
+
+        function SafeR3FCanvas(props) {{
+          var rest = {{}};
+          var keys = Object.keys(props || {{}});
+          for (var i = 0; i < keys.length; i++) {{
+            var k = keys[i];
+            if (k === "children" || __R3F_DROP_PROPS__.has(k)) continue;
+            rest[k] = props[k];
+          }}
+          rest.className = cn("relative flex items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-zinc-950/60", rest.className);
+          if (rest.style && rest.style.opacity === 0) {{
+            rest.style = Object.assign({{}}, rest.style, {{ opacity: 1 }});
+          }}
+          return React.createElement(
+            "div",
+            rest,
+            React.createElement(
+              "div",
+              {{ className: "pointer-events-none flex flex-col items-center justify-center gap-2 p-6 text-center text-white/80" }},
+              React.createElement("span", {{ className: "rounded-full border border-violet-400/30 bg-violet-500/15 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-violet-300" }}, "3D Preview"),
+              React.createElement("p", {{ className: "text-sm font-medium text-white/90" }}, "Interactive 3D Scene"),
+              React.createElement("p", {{ className: "max-w-xs text-xs text-white/55" }}, "Open in Vite sandbox for full WebGL model rendering.")
+            )
+          );
+        }}
+
         function makeGenericStub(name) {{
           if (Object.prototype.hasOwnProperty.call(SHIMS, name)) return SHIMS[name];
+          if (name === "THREE") return makeSafeThreeShim();
+          if (name === "Canvas") return SafeR3FCanvas;
+          if (name === "Renderer") return makeSafeOglRenderer;
+          if (__OGL_FALLBACK_SET__.has(name)) return SafeGenericClass;
           if (/^use[A-Z]/.test(name)) return makeSafeHookStub(name);
           if (/Context$/.test(name)) return React.createContext(makeDeepSafeProxy(name));
           if (/^[a-z]/.test(name)) return makeDeepSafeProxy(name);
@@ -3558,10 +4426,10 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
           "faqItems", "faqs", "testimonials", "members", "cards", "tabs",
           "steps", "slides", "images", "links", "options", "pricing",
           "products", "categories", "messages", "comments", "events",
-          "posts", "metrics", "stats"
+          "posts", "metrics", "stats", "logos"
         ];
         var __ARRAY_PROP_SET = new Set(__ARRAY_PROP_NAMES.map(function(n) {{ return n.toLowerCase(); }}));
-        var __ARRAY_SUFFIX_RE = /(?:items|list|rows|cols|columns|plans|tiers|cards|tabs|steps|faqs|features|links|images|slides|options|metrics|stats|categories|products|members|testimonials|messages|comments|events|posts)$/i;
+        var __ARRAY_SUFFIX_RE = /(?:items|list|rows|cols|columns|plans|tiers|cards|tabs|steps|faqs|features|links|images|slides|options|metrics|stats|categories|products|members|testimonials|messages|comments|events|posts|logos)$/i;
         var __RESERVED_PROP_RE = /^(?:children|className|style|id|key|ref|type|role|name|value|defaultValue|checked|defaultChecked|disabled|readOnly|open|defaultOpen|on[A-Z].*|is[A-Z].*|has[A-Z].*|show[A-Z].*|enable[A-Z].*|disable[A-Z].*)$/;
         var __RECOVERABLE_PROP_ERR_RE = /Cannot read properties of undefined \\(reading '(?:length|map|filter|slice|forEach|reduce|find|some|every|includes|flatMap|toLowerCase|toUpperCase|trim|split)'\\)|is not a function/i;
 
@@ -3613,6 +4481,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
               url: "#starter",
               src: FALLBACK_IMG_SVG,
               image: FALLBACK_IMG_SVG,
+              img: FALLBACK_IMG_SVG,
               avatar: "",
               author: "Alex Morgan",
               role: "Product Lead",
@@ -3656,6 +4525,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
               url: "#pro",
               src: FALLBACK_IMG_SVG,
               image: FALLBACK_IMG_SVG,
+              img: FALLBACK_IMG_SVG,
               avatar: "",
               author: "Jordan Lee",
               role: "Engineering Manager",
@@ -3699,6 +4569,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
               url: "#enterprise",
               src: FALLBACK_IMG_SVG,
               image: FALLBACK_IMG_SVG,
+              img: FALLBACK_IMG_SVG,
               avatar: "",
               author: "Sam Rivera",
               role: "VP of Operations",
@@ -3833,7 +4704,9 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
           }}
 
           if (detected.indexOf("intensity") !== -1 && !("intensity" in props)) {{
-            props.intensity = "medium";
+            if (!/\bintensity\s*=\s*-?\d/.test(String(fallbackSource || ""))) {{
+              props.intensity = "medium";
+            }}
           }}
 
           if ((hasChildrenProp && !hasDataProp) || (forceChildren && hasChildrenProp)) {{
@@ -3887,14 +4760,32 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
         // Build non-colliding scope object for `with (__SHIMS__)`
         var shimScopeTarget = Object.create(null);
         var shimKeys = Object.keys(SHIMS);
+        var importsImage = prep.importedIds.indexOf("Image") !== -1;
         for (var si = 0; si < shimKeys.length; si++) {{
           var sk = shimKeys[si];
+          if (sk === "Image" && !importsImage) continue;
           shimScopeTarget[sk] = SHIMS[sk];
         }}
+        var __gsapShim = (typeof window !== "undefined" && window.__RB_GSAP_SHIM__) || null;
+        var __oglShim = (typeof window !== "undefined" && (window.__OGL__ || window.ogl)) || null;
         for (var ii = 0; ii < prep.importedIds.length; ii++) {{
           var idName = prep.importedIds[ii];
           if (idName === "React") continue;
           if (!(idName in shimScopeTarget)) {{
+            if (__gsapShim) {{
+              if (idName === "gsap" && __gsapShim.gsap) {{ shimScopeTarget[idName] = __gsapShim.gsap; continue; }}
+              if (idName === "ScrollTrigger" && __gsapShim.ScrollTrigger) {{ shimScopeTarget[idName] = __gsapShim.ScrollTrigger; continue; }}
+              if ((idName === "SplitText" || idName === "GSAPSplitText") && __gsapShim.SplitText) {{ shimScopeTarget[idName] = __gsapShim.SplitText; continue; }}
+              if (idName === "useGSAP" && __gsapShim.useGSAP) {{ shimScopeTarget[idName] = __gsapShim.useGSAP; continue; }}
+            }}
+            if (__oglShim && Object.prototype.hasOwnProperty.call(__oglShim, idName)) {{
+              shimScopeTarget[idName] = __oglShim[idName];
+              continue;
+            }}
+            if (idName === "gsap" && typeof window !== "undefined" && window.gsap) {{
+              shimScopeTarget[idName] = window.gsap;
+              continue;
+            }}
             shimScopeTarget[idName] = makeGenericStub(idName);
           }}
         }}
@@ -3916,8 +4807,19 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
           "with (__SHIMS__) {{\\n" +
           transformed +
           "\\nreturn (typeof " + prep.entry + " !== 'undefined' ? " + prep.entry + " : null);\\n}}";
+        var origCreateElement = React.createElement;
+        var safeReact = Object.assign({{}}, React, {{
+          createElement: function(type, props) {{
+            if (props && typeof props.className === "string" && props.className.indexOf("-(") !== -1) {{
+              props = Object.assign({{}}, props, {{ className: normalizeTwV4Classes(props.className) }});
+            }}
+            var args = [type, props];
+            for (var i = 2; i < arguments.length; i++) args.push(arguments[i]);
+            return origCreateElement.apply(React, args);
+          }}
+        }});
         var factory = new Function("React", "__SHIMS__", "__IMPORT_META__", factoryBody);
-        var Comp = factory(React, shimScopeProxy, __IMPORT_META__);
+        var Comp = factory(safeReact, shimScopeProxy, __IMPORT_META__);
         if (!Comp) throw new Error("Component '" + prep.entry + "' resolved to null.");
 
         var initialProps = buildSmartDefaultProps(Comp, prep.code, false);
@@ -3949,8 +4851,12 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
               var el = els[i];
               if (el.dataset && el.dataset.motionHidden === "1") continue;
               if (el.getAttribute("aria-hidden") === "true" || el.hidden) continue;
-              var cls = String(el.className || "");
+              var cls = typeof el.className === "string" ? el.className : (el.getAttribute ? (el.getAttribute("class") || "") : "");
               if (/(group-hover|hover|peer-hover|focus):opacity-100/.test(cls)) continue;
+              if (typeof el.getAnimations === "function") {{
+                var running = el.getAnimations({{ subtree: false }}).some(function(a) {{ return a.playState === "running"; }});
+                if (running) continue;
+              }}
               var cs = window.getComputedStyle(el);
               if (cs && cs.opacity === "0") {{
                 var r = el.getBoundingClientRect();
@@ -3966,12 +4872,43 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
           var st = React.useState(0);
           var replayKey = st[0];
           var setReplayKey = st[1];
+          var lastReplayReasonRef = React.useRef("init");
           React.useEffect(function() {{
-            var sweepT = window.setTimeout(sweepStuckMotionOpacity, 1800);
-            return function() {{ window.clearTimeout(sweepT); }};
+            var sweepT1 = window.setTimeout(sweepStuckMotionOpacity, 1100);
+            var sweepT2 = window.setTimeout(sweepStuckMotionOpacity, 2200);
+            return function() {{
+              window.clearTimeout(sweepT1);
+              window.clearTimeout(sweepT2);
+            }};
+          }}, [replayKey]);
+          React.useEffect(function() {{
+            if (replayKey === 0) return;
+            var reason = lastReplayReasonRef.current;
+            var rafId = null;
+            var cssTimer = window.setTimeout(function() {{
+              restartCssAnimations();
+              try {{ window.dispatchEvent(new Event("resize")); }} catch (_) {{}}
+            }}, 35);
+            if (reason !== "visible") {{
+              var notify = function() {{
+                postParent({{ type: "preview-replayed", componentId: __COMP_ID__, replayKey: replayKey }});
+              }};
+              if (typeof window.requestAnimationFrame === "function") {{
+                rafId = window.requestAnimationFrame(notify);
+              }} else {{
+                notify();
+              }}
+            }}
+            return function() {{
+              window.clearTimeout(cssTimer);
+              if (rafId !== null && typeof window.cancelAnimationFrame === "function") {{
+                window.cancelAnimationFrame(rafId);
+              }}
+            }};
           }}, [replayKey]);
           React.useEffect(function() {{
             __triggerReplay__ = function(reason) {{
+              lastReplayReasonRef.current = reason || "replay";
               try {{ __STOP_ALL_MOTION__(); }} catch (_) {{}}
               try {{
                 var root = document.getElementById("root");
@@ -3981,14 +4918,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
                   }});
                 }}
               }} catch (_) {{}}
-              setReplayKey(function(prev) {{
-                var next = prev + 1;
-                if (reason !== "visible") {{
-                  postParent({{ type: "preview-replayed", componentId: __COMP_ID__, replayKey: next }});
-                }}
-                return next;
-              }});
-              window.setTimeout(restartCssAnimations, 40);
+              setReplayKey(function(prev) {{ return prev + 1; }});
             }};
             return function() {{ __triggerReplay__ = null; }};
           }}, []);
@@ -4219,12 +5149,12 @@ class ViewerHandler(BaseHTTPRequestHandler):
             if obj is None:
                 self._send_json({"error": "Component not found"}, status=404)
                 return
-            theme = "light" if (qs.get("theme") or ["dark"])[0] == "light" else "dark"
+            theme = "light" if (qs.get("theme") or ["dark"])[0].strip().lower() == "light" else "dark"
             html_bytes = _build_preview_html(obj, thumb=thumb, theme=theme).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Content-Length", str(len(html_bytes)))
-            self.send_header("X-Viewer-Build", "r12-motion-v2")
+            self.send_header("X-Viewer-Build", "r18-svg-tw4-v3")
             self.end_headers()
             self.wfile.write(html_bytes)
             return
