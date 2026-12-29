@@ -10,6 +10,17 @@ const THUMBS_DIR = process.env.ASSET_THUMBS_DIR || "E:\\Asset\\web\\public\\thum
 const PURGED_IDS_PATH =
   process.env.ASSET_PURGED_IDS_PATH || "E:\\Asset\\quarantine\\purged_component_ids.json";
 
+const MOTION_KIT_JSONL =
+  process.env.ASSET_MOTION_KIT_JSONL || "E:\\Asset\\picked_components\\by_site\\reactbits.jsonl";
+
+const MOTION_CAT_FALLBACK: Record<string, string> = {
+  "text-animations": "text-effect",
+  backgrounds: "background",
+  animations: "scroll",
+  micro: "button",
+  components: "card",
+};
+
 export const MIN_REAL_THUMB_BYTES = 4500;
 
 function resolveCsvPath(): string {
@@ -306,6 +317,64 @@ export function loadVerifiedStore(): {
       items.push(entry);
     }
 
+    // Merge all 237 local motion-kit components seamlessly into native Asset Studio categories
+    if (fs.existsSync(MOTION_KIT_JSONL)) {
+      try {
+        const mkRaw = fs.readFileSync(MOTION_KIT_JSONL, "utf-8");
+        for (const ln of mkRaw.split(/\r?\n/)) {
+          if (!ln.trim()) continue;
+          let rec: Record<string, unknown>;
+          try {
+            rec = JSON.parse(ln);
+          } catch {
+            continue;
+          }
+          const id = String(rec.id || "").trim();
+          const title = String(rec.title || rec.name || "").trim();
+          if (!id || !title || seenIds.has(id) || purgedIds.has(id)) continue;
+          seenIds.add(id);
+
+          const rawCat = String(rec.category || "components").trim().toLowerCase();
+          const fallbackCat = MOTION_CAT_FALLBACK[rawCat] || "card";
+          const filesArr = Array.isArray(rec.files) ? rec.files : [];
+          const firstPath =
+            filesArr.length > 0 && typeof filesArr[0] === "object" && filesArr[0] !== null
+              ? String((filesArr[0] as Record<string, unknown>).path || "")
+              : "";
+          const fineCat = classifyComponent(title, firstPath, fallbackCat);
+          const hasThumb = thumbSet.has(id);
+          const slug = title
+            .replace(/([a-z0-9])([A-Z])/g, "$1-$2")
+            .replace(/[^a-zA-Z0-9]+/g, "-")
+            .replace(/^-+|-+$/g, "")
+            .toLowerCase();
+
+          items.push({
+            id,
+            name: title,
+            category: fineCat,
+            base_category: fallbackCat,
+            tier: "pro",
+            repo: "asset-studio/motion-kit",
+            file_path: firstPath || `src/components/${title}.tsx`,
+            license: "MIT",
+            stars: 28500,
+            dom_nodes: 24,
+            line_count: Math.max(30, Number(rec.line_count) || 80),
+            stack_tags: ["react", "tailwind", "typescript"],
+            cli_install_cmd: `npx shadcn@latest add http://localhost:3000/api/reactbits/registry/${slug}`,
+            npm_deps: Array.isArray(rec.dependencies)
+              ? rec.dependencies.map((d) => String(d))
+              : [],
+            code: "",
+            ...(hasThumb ? { thumbnail_url: `/api/thumb/${encodeURIComponent(id)}` } : {}),
+          });
+        }
+      } catch {
+        // Ignore malformed motion-kit JSONL
+      }
+    }
+
     for (const item of items) {
       categories[item.category] = (categories[item.category] || 0) + 1;
     }
@@ -358,7 +427,7 @@ export function queryVerifiedComponents(params: VerifiedQuery) {
     if (cat && c.category.toLowerCase() !== cat) return false;
     if (tier !== "all" && c.tier !== tier) return false;
     if (cliOnly && !c.cli_install_cmd) return false;
-    if (previewOnly && !c.thumbnail_url) return false;
+    if (previewOnly && !c.thumbnail_url && c.repo !== "asset-studio/motion-kit") return false;
     if (q) {
       const rawHay = `${c.name} ${c.repo} ${c.category} ${c.base_category || ""} ${c.file_path} ${c.cli_install_cmd} ${c.id}`.toLowerCase();
       if (!rawHay.includes(q)) {

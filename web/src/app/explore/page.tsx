@@ -16,7 +16,6 @@ export default async function ExplorePage({
   const params = await searchParams;
   const initialCategory = params.cat || params.category || "";
   const initialPreviewOnly = params.preview !== "0";
-  const initialReactBits = params.tab === "reactbits";
   const manifest = getLiveManifest();
   const initial = queryVerifiedComponents({
     cat: initialCategory,
@@ -39,7 +38,6 @@ export default async function ExplorePage({
         manifest={manifest}
         initialCategory={initialCategory}
         initialPreviewOnly={initialPreviewOnly}
-        initialReactBits={initialReactBits}
       />
       <SiteFooter />
     </div>

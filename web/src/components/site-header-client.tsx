@@ -8,7 +8,6 @@ import { useEffect, useState } from "react";
 const NAV_LINKS = [
   { href: "/explore", label: "Components" },
   { href: "/categories", label: "Categories" },
-  { href: "/reactbits", label: "React Bits" },
   { href: "/pipeline", label: "QA Pipeline" },
   { href: "/pricing", label: "Pricing" },
 ];
