@@ -479,14 +479,33 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
   </script>
   <script type="module">
     (async () => {{
+      const _patchOgl = (m) => {{
+        try {{
+          if (m && m.Program && m.Program.prototype) {{
+            if (typeof m.Program.prototype.setBlendFunc !== "function") {{
+              m.Program.prototype.setBlendFunc = function(src, dst, srcAlpha, dstAlpha) {{
+                this.blendFunc = {{ src: src, dst: dst, srcAlpha: srcAlpha, dstAlpha: dstAlpha }};
+                return this;
+              }};
+            }}
+            if (typeof m.Program.prototype.setBlendEquation !== "function") {{
+              m.Program.prototype.setBlendEquation = function(modeRGB, modeAlpha) {{
+                this.blendEquation = {{ modeRGB: modeRGB, modeAlpha: modeAlpha }};
+                return this;
+              }};
+            }}
+          }}
+        }} catch (_pe) {{}}
+        return m;
+      }};
       try {{
         const mod = await import("https://esm.sh/ogl@1.0.11");
-        window.__OGL__ = mod;
+        window.__OGL__ = _patchOgl(mod);
         window.dispatchEvent(new Event("rb-ogl-ready"));
       }} catch (_e) {{
         try {{
           const mod2 = await import("https://cdn.jsdelivr.net/npm/ogl@1.0.11/+esm");
-          window.__OGL__ = mod2;
+          window.__OGL__ = _patchOgl(mod2);
           window.dispatchEvent(new Event("rb-ogl-ready"));
         }} catch (_e2) {{}}
       }}
@@ -4293,6 +4312,7 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
             this.domElement = canvas;
             this.shadowMap = {{ enabled: false, type: 0 }};
             this.capabilities = {{ getMaxAnisotropy: function() {{ return 1; }}, isWebGL2: false }};
+            this.extensions = {{ has: function() {{ return false; }}, get: function() {{ return null; }} }};
             this.toneMapping = 0;
             this.toneMappingExposure = 1;
             this.outputColorSpace = "srgb";
@@ -4302,6 +4322,8 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
             this.setViewport = function() {{}};
             this.setScissor = function() {{}};
             this.setScissorTest = function() {{}};
+            this.setRenderTarget = function() {{}};
+            this.clear = function() {{}};
             this.render = function() {{}};
             this.compile = function() {{}};
             this.dispose = function() {{}};
@@ -4342,12 +4364,21 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
         }}
 
         function SafeGenericClass() {{
+          var opts = arguments.length > 1 ? arguments[1] : arguments[0];
           var p = makeDeepSafeProxy("ogl.instance");
           this.gl = p;
           this.uniforms = new Proxy({{}}, {{ get: function(t, k) {{ if (!(k in t)) t[k] = {{ value: 0 }}; return t[k]; }} }});
-          this.program = {{ uniforms: this.uniforms }};
+          this.attributes = new Proxy({{}}, {{ get: function(t, k) {{ if (!(k in t)) t[k] = {{ needsUpdate: false }}; return t[k]; }} }});
+          this.geometry = (opts && opts.geometry) ? opts.geometry : p;
+          this.program = (opts && opts.program) ? opts.program : {{
+            uniforms: this.uniforms,
+            setBlendFunc: function() {{ return this; }},
+            setBlendEquation: function() {{ return this; }},
+            use: function() {{}},
+            remove: function() {{}}
+          }};
           this.texture = p;
-          this.textures = [p];
+          this.textures = [p, p];
           this.buffer = null;
           this.width = 640;
           this.height = 360;
@@ -4356,12 +4387,16 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
           this.rotation = {{ set: function() {{}} }};
           this.setParent = function() {{}};
           this.setSize = function() {{}};
+          this.setBlendFunc = function() {{ return this; }};
+          this.setBlendEquation = function() {{ return this; }};
+          this.use = function() {{}};
+          this.remove = function() {{}};
           this.update = function() {{}};
           this.dispose = function() {{}};
           this.addAttribute = function() {{}};
         }}
 
-        var __OGL_FALLBACK_SET__ = new Set(["Renderer", "Program", "Mesh", "Triangle", "Geometry", "RenderTarget", "Texture", "Camera", "Transform", "Plane", "Vec2", "Vec3", "Color", "Post"]);
+        var __OGL_FALLBACK_SET__ = new Set(["Renderer", "Program", "Mesh", "Triangle", "Geometry", "RenderTarget", "Texture", "Camera", "Transform", "Plane", "Vec2", "Vec3", "Color", "Post", "RoomEnvironment"]);
 
         var __R3F_DROP_PROPS__ = new Set(["frameloop", "dpr", "camera", "gl", "shadows", "orthographic", "linear", "flat", "legacy", "onCreated", "resize", "events", "raycaster", "performance", "fallback"]);
 
@@ -4779,6 +4814,20 @@ def _build_preview_html(obj: dict[str, Any], thumb: bool = False, theme: str = "
               if (idName === "useGSAP" && __gsapShim.useGSAP) {{ shimScopeTarget[idName] = __gsapShim.useGSAP; continue; }}
             }}
             if (__oglShim && Object.prototype.hasOwnProperty.call(__oglShim, idName)) {{
+              if (idName === "Program" && __oglShim.Program && __oglShim.Program.prototype) {{
+                if (typeof __oglShim.Program.prototype.setBlendFunc !== "function") {{
+                  __oglShim.Program.prototype.setBlendFunc = function(src, dst, srcAlpha, dstAlpha) {{
+                    this.blendFunc = {{ src: src, dst: dst, srcAlpha: srcAlpha, dstAlpha: dstAlpha }};
+                    return this;
+                  }};
+                }}
+                if (typeof __oglShim.Program.prototype.setBlendEquation !== "function") {{
+                  __oglShim.Program.prototype.setBlendEquation = function(modeRGB, modeAlpha) {{
+                    this.blendEquation = {{ modeRGB: modeRGB, modeAlpha: modeAlpha }};
+                    return this;
+                  }};
+                }}
+              }}
               shimScopeTarget[idName] = __oglShim[idName];
               continue;
             }}

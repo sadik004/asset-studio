@@ -95,14 +95,28 @@ export function RbNavbar({ items, total }: Props) {
             <nav className="hidden items-center gap-1 md:flex">
               {[
                 { href: "/reactbits", label: "Home", exact: true },
-                { href: firstDocHref, label: "Docs", matchPrefix: "/reactbits/" },
+                {
+                  href: firstDocHref,
+                  label: "Docs",
+                  matchPrefix: "/reactbits/",
+                  excludePrefix: "/reactbits/blocks",
+                },
                 { href: "/reactbits#directory", label: "Components" },
+                {
+                  href: "/reactbits/blocks",
+                  label: "Blocks",
+                  matchPrefix: "/reactbits/blocks",
+                },
                 { href: firstBgHref, label: "Backgrounds" },
               ].map((link) => {
                 const isActive = link.exact
                   ? pathname === "/reactbits"
                   : link.matchPrefix
-                  ? pathname?.startsWith(link.matchPrefix)
+                  ? Boolean(
+                      pathname?.startsWith(link.matchPrefix) &&
+                        (!link.excludePrefix ||
+                          !pathname.startsWith(link.excludePrefix))
+                    )
                   : false;
                 return (
                   <Link
@@ -154,6 +168,9 @@ export function RbNavbar({ items, total }: Props) {
           onClick={() => setOpen(false)}
         >
           <div
+            role="dialog"
+            aria-modal="true"
+            aria-label="Search React Bits"
             className="w-full max-w-xl overflow-hidden rounded-2xl border border-[#271E37] bg-[#0D0716] shadow-[0_24px_80px_rgba(0,0,0,0.8),0_0_40px_rgba(82,39,255,0.2)]"
             onClick={(e) => e.stopPropagation()}
           >
@@ -201,11 +218,11 @@ export function RbNavbar({ items, total }: Props) {
                   const active = idx === activeIdx;
                   const meta = RB_CATEGORY_META[item.category];
                   return (
-                    <button
+                    <Link
                       key={item.id}
-                      type="button"
+                      href={`/reactbits/${item.category}/${item.slug}`}
                       onMouseEnter={() => setActiveIdx(idx)}
-                      onClick={() => go(item)}
+                      onClick={() => setOpen(false)}
                       className={`flex w-full items-center justify-between gap-3 rounded-xl px-3 py-2.5 text-left transition ${
                         active
                           ? "bg-[#170D28] text-white ring-1 ring-[#5227FF]/50"
@@ -232,7 +249,7 @@ export function RbNavbar({ items, total }: Props) {
                           active ? "translate-x-0.5 text-[#B84DFF]" : "text-[#9E95B0]/40"
                         }`}
                       />
-                    </button>
+                    </Link>
                   );
                 })
               )}
